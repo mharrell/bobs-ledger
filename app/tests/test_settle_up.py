@@ -28,6 +28,7 @@ from unittest import mock
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, HERE)
 
+import meta  # noqa: E402
 import settle_up  # noqa: E402
 
 
@@ -504,6 +505,10 @@ class TestBuildWalksALog(unittest.TestCase):
                 fh.write("\n".join(self._log()))
             rep = settle_up.build(path, 1)
         self.assertEqual(rep["schema"], settle_up.SCHEMA)
+        self.assertEqual(rep["season"], meta.current_season())
+        self.assertEqual(rep["db_season"], meta.current_season())
+        self.assertEqual(rep["db_patch"],
+                         (meta.manifest(meta.current_season()) or {}).get("patch"))
         self.assertEqual(rep["game"], 1)
         self.assertEqual(rep["phases"], [],
                          "no playable game -> no phases, not a crash")
@@ -614,6 +619,24 @@ class TestTheCoachingKeysInTheReport(unittest.TestCase):
         self.assertIn("not taken", settle_up.render_text(rep))
 
 
+class TestRebuildSeason(unittest.TestCase):
+    def test_an_installed_season_is_used(self):
+        self.assertEqual(settle_up.rebuild_season({"season": 14}),
+                         (14, 14, None))
+
+    def test_a_missing_season_falls_back_with_a_note(self):
+        season, used, note = settle_up.rebuild_season({"season": 99})
+        self.assertEqual(season, 99)
+        self.assertEqual(used, meta.current_season())
+        self.assertIsNotNone(note)
+
+    def test_an_unstamped_save_falls_back_with_a_note(self):
+        season, used, note = settle_up.rebuild_season({})
+        self.assertIsNone(season)
+        self.assertEqual(used, meta.current_season())
+        self.assertIn("predates", note)
+
+
 class TestRebuild(unittest.TestCase):
     """Re-derive a saved replay from its own source log (2026-10-08). The
     store's session/log/game pointer is the whole mechanism; Hearthstone
@@ -693,6 +716,10 @@ class TestRebuild(unittest.TestCase):
             rep, err = settle_up.rebuild(self.rid, root=self.root.name)
         self.assertIsNone(err)
         self.assertEqual(rep, fresh)
+        self.assertIsNone(rep["season"],
+                          "an unstamped save is not claimed as a season")
+        self.assertEqual(rep["db_season"], meta.current_season())
+        self.assertIn("predates season stamping", rep["season_note"])
         b.assert_called_once_with(
             "C:/x/Logs/Hearthstone_2026_01_01/Power.log", 2)
         stored = self.replay_store.load(self.rid, root=self.root.name)
@@ -700,6 +727,36 @@ class TestRebuild(unittest.TestCase):
                          "the rebuild lands under the SAME id")
         self.assertEqual(stored["rep"]["timeline"]["turns"][0]["steps"],
                          [{"k": "buy"}])
+
+
+    def test_a_stamped_save_rebuilds_under_its_own_season(self):
+        import replay_store
+        rep = {"created": "2026-11-24T20:00:00",
+               "session": "Hearthstone_2026_01_01",
+               "log": "Power.log", "game": 1, "hero": "H",
+               "placement": 1, "season": 14, "phases": [],
+               "totals": {}, "timeline": {"turns": []},
+               "timeline_error": None, "caveat": "x"}
+        rid = replay_store.save(rep, root=self.root.name)["id"]
+        seen = {}
+
+        def fake_build(path, game):
+            seen["active"] = meta.active_season()
+            return {"season": meta.active_season(),
+                    "db_season": meta.active_season(),
+                    "db_patch": "37.0.2", "phases": [], "totals": {},
+                    "timeline": {"turns": []},
+                    "timeline_error": None, "caveat": "x"}
+
+        with mock.patch.object(settle_up, "log_path_for",
+                               return_value="C:/x/Power.log"), \
+             mock.patch.object(settle_up, "build",
+                               side_effect=fake_build):
+            fresh, err = settle_up.rebuild(rid, root=self.root.name)
+        self.assertIsNone(err)
+        self.assertEqual(seen["active"], 14)
+        self.assertEqual(fresh["season"], 14)
+        self.assertNotIn("season_note", fresh)
 
 
 class TestACappedLogDoesNotClaimAResult(unittest.TestCase):

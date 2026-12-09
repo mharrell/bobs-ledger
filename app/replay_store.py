@@ -61,6 +61,24 @@ AUTO_PATH = os.path.join(_HERE, ".save_all_replays.json")
 #: Characters that survive a filename on Windows and read well in a dropdown.
 _SAFE = re.compile(r"[^A-Za-z0-9_+-]+")
 
+#: The season-14 snapshot covers 37.0.2 (2026-10-21) through the season 15
+#: launch (2026-12-01). A session outside that window is left UNKNOWN rather
+#: than guessed into a season whose DB may not describe it.
+SEASON_WINDOWS = ((14, "2026-10-21", "2026-12-01"),)
+_SESSION_DAY = re.compile(r"Hearthstone_(\d{4})_(\d{2})_(\d{2})")
+
+
+def season_for_session(session):
+    """The season a session directory's date falls in, or None."""
+    m = _SESSION_DAY.search(session or "")
+    if not m:
+        return None
+    day = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+    for season, start, end in SEASON_WINDOWS:
+        if start <= day < end:
+            return season
+    return None
+
 #: Fixed domain salt for `game_gid`. Not a secret — its job is to make the
 #: hash a one-way commitment rather than a decoding exercise, so a stored id
 #: cannot be walked back to a session-directory name.
@@ -129,6 +147,10 @@ def summary(rep, rid):
         "log": rep.get("log"),
         "game": rep.get("game"),
         "gid": rep.get("gid"),
+        "season": rep.get("season"),
+        "db_season": rep.get("db_season"),
+        "db_patch": rep.get("db_patch"),
+        "season_note": rep.get("season_note"),
     }
 
 
@@ -184,35 +206,34 @@ def rid_for_game(session, log, game, root=None):
 
 
 def backfill(root=None):
-    """Give every stored game its gid, and keep ONE file per game.
+    """Give every stored game its gid and its season, and keep ONE file.
 
-    The one-time migration for stores written before `game_gid` existed —
-    every one of those files carries the pointer in its summary, so the id
-    is computable from the file alone and no log is needed (Hearthstone
-    rotates session logs away; a migration that required them would quietly
-    never run). Idempotent by nature: a store that already carries gids and
-    holds no duplicates is a pass that writes nothing, so this can run at
-    every startup without a marker file.
+    Both are read from the pointer/session the summary already carries, so no
+    log is needed (Hearthstone rotates session logs away). The season comes
+    from the session directory's date and the snapshot windows; a session
+    outside them is left unknown rather than guessed. Idempotent: a store that
+    already carries both writes nothing, so this runs at every startup.
 
-    Within a group of duplicates the NEWEST `created` survives — a later
-    build is a later pipeline's read of the same game — and the others are
-    deleted, which is what "group existing replays by game id and keep one"
-    means on disk. Returns what it did, for the console line.
+    Within a group of duplicates the NEWEST `created` survives — a later build
+    is a later pipeline's read of the same game — and the others are deleted.
+    Returns what it did, for the console line.
     """
     d = store_dir(root)
     try:
         names = [n for n in os.listdir(d)
                  if n.endswith(".json") and not n.endswith(".tmp")]
     except OSError:
-        return {"backfilled": 0, "removed": []}
+        return {"backfilled": 0, "seasons": 0, "removed": []}
     groups = {}
     backfilled = 0
+    seasoned = 0
     for name in names:
         try:
             with open(os.path.join(d, name), encoding="utf-8") as fh:
                 body = json.load(fh)
         except (OSError, ValueError):
             continue
+        changed = False
         gid = body.get("gid")
         if not gid:
             gid = game_gid(body.get("session"), body.get("log"),
@@ -220,6 +241,18 @@ def backfill(root=None):
             if not gid:
                 continue        # no pointer, no identity — left as it is
             body["gid"] = gid
+            changed = True
+            backfilled += 1
+        if body.get("season") is None:
+            inferred = season_for_session(body.get("session"))
+            if inferred is not None:
+                body["season"] = inferred
+                rep = body.get("rep")
+                if isinstance(rep, dict) and rep.get("season") is None:
+                    rep["season"] = inferred
+                changed = True
+                seasoned += 1
+        if changed:
             # Rewrite through the same atomic shape save() uses, so an
             # interrupted backfill cannot leave a half-written file behind.
             tmp = os.path.join(d, name + ".tmp")
@@ -229,7 +262,6 @@ def backfill(root=None):
                 os.replace(tmp, os.path.join(d, name))
             except OSError:
                 continue
-            backfilled += 1
         row = groups.setdefault(gid, [])
         row.append((body.get("created") or "", name[:-len(".json")]))
     removed = []
@@ -243,7 +275,8 @@ def backfill(root=None):
                 removed.append(rid)
             except OSError:
                 pass
-    return {"backfilled": backfilled, "removed": removed}
+    return {"backfilled": backfilled, "seasons": seasoned,
+            "removed": removed}
 
 
 def auto_save_enabled():

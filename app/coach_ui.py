@@ -4467,11 +4467,12 @@ document.querySelectorAll('#tabs .tab').forEach(b =>
   b.onclick = () => showTab(b.dataset.tab));
 function gameLabel(row) {
   const who = row.hero || 'Run';
-  const did = row.placement != null ? ' — ' + row.placement
+  const season = row.season != null ? 'S' + row.season + ' \u00b7 ' : '';
+  const did = row.placement != null ? ' \u2014 ' + row.placement
             + (row.placement === 1 ? 'st' : row.placement === 2 ? 'nd'
              : row.placement === 3 ? 'rd' : 'th') : '';
   const when = (row.created || '').replace('T', ' ');
-  return `${who}${did} · ${row.turns ?? '?'} turns · ${when}`;
+  return `${season}${who}${did} \u00b7 ${row.turns ?? '?'} turns \u00b7 ${when}`;
 }
 let _settleListLoaded = false;
 async function loadSettleList() {

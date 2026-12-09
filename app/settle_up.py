@@ -85,6 +85,7 @@ import datetime
 import glob
 import html
 import json
+import meta
 import os
 import sys
 
@@ -428,9 +429,14 @@ def build(log_path, game_index=1):
     # `placement` is a standing, not a result — and every renderer has to say so
     # instead of printing "finished N".
     ends_at_cap, result_recorded = _log_outcome(lines, game_index, len(bounds))
+    active = meta.active_season()
+    db_patch = (meta.manifest(active) or {}).get("patch")
     return {
         "schema": SCHEMA,
         "created": datetime.datetime.now().isoformat(timespec="seconds"),
+        "season": active,
+        "db_season": active,
+        "db_patch": db_patch,
         "session": session,
         "log": log_name,
         "game": game_index,
@@ -480,6 +486,27 @@ def log_path_for(session, log):
     return None
 
 
+def rebuild_season(rep):
+    """The season a stored review should be rebuilt with.
+
+    Returns (game season, DB season actually used, note). A note is only
+    present when the game's own season cannot be used: the save predates
+    season stamping, or its season is not installed. The note is shown with
+    the review; the game season stays the GAME's season, never the DB's.
+    """
+    season = rep.get("season")
+    current = meta.current_season()
+    if season is not None and meta.has_season(season):
+        return season, season, None
+    if season is not None:
+        return (season, current,
+                f"the season {season} DB is not installed; reviewed with "
+                f"the season {current} DB")
+    return (None, current,
+            "this save predates season stamping; reviewed with the season "
+            f"{current} DB")
+
+
 def rebuild(rid, root=None):
     """Re-derive one stored replay from its own source log (2026-10-08).
 
@@ -507,7 +534,16 @@ def rebuild(rid, root=None):
         return (None, "the session log for this replay is gone — "
                       "Hearthstone rotates its logs, so older games may "
                       "not be rebuildable")
-    fresh = build(path, game)
+    season, used, note = rebuild_season(rep)
+    if note is None:
+        with meta.use_season(season):
+            fresh = build(path, game)
+    else:
+        fresh = build(path, game)
+        fresh["season"] = season
+        fresh["db_season"] = used
+        fresh["db_patch"] = (meta.manifest(used) or {}).get("patch")
+        fresh["season_note"] = note
     replay_store.save(fresh, rid=rid, root=root)
     return fresh, None
 

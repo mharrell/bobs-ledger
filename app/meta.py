@@ -142,6 +142,11 @@ def _active_season():
     return getattr(_LOCAL, "season", None) or current_season()
 
 
+def active_season():
+    """The season THIS thread is reading (current unless use_season)."""
+    return _active_season()
+
+
 @contextlib.contextmanager
 def use_season(season):
     """Read one installed season in THIS thread, restoring the previous one.

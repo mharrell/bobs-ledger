@@ -5,6 +5,7 @@ import os
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, HERE)
@@ -224,7 +225,7 @@ class TestBackfill(unittest.TestCase):
         first = replay_store.backfill(root=self.root.name)
         self.assertEqual(first["backfilled"], 1)
         second = replay_store.backfill(root=self.root.name)
-        self.assertEqual(second, {"backfilled": 0, "removed": []})
+        self.assertEqual(second, {"backfilled": 0, "seasons": 0, "removed": []})
 
     def test_a_file_with_no_pointer_is_left_alone(self):
         body = {"id": "pointless", "hero": "H", "created": "x"}
@@ -232,14 +233,42 @@ class TestBackfill(unittest.TestCase):
                   encoding="utf-8") as fh:
             json.dump(body, fh)
         out = replay_store.backfill(root=self.root.name)
-        self.assertEqual(out, {"backfilled": 0, "removed": []})
+        self.assertEqual(out, {"backfilled": 0, "seasons": 0, "removed": []})
         with open(os.path.join(self.root.name, "pointless.json"),
                   encoding="utf-8") as fh:
             self.assertEqual(json.load(fh), body)
 
     def test_an_absent_store_is_nothing_to_do(self):
         self.assertEqual(replay_store.backfill(root=self.root.name),
-                         {"backfilled": 0, "removed": []})
+                         {"backfilled": 0, "seasons": 0, "removed": []})
+
+    def test_a_legacy_session_date_gets_its_season(self):
+        with mock.patch.object(replay_store, "SEASON_WINDOWS",
+                               ((14, "2026-01-01", "2026-01-03"),)):
+            self._write_legacy("s14", "Hearthstone_2026_01_01", 1,
+                               "2026-01-01T10:00:00")
+            out = replay_store.backfill(root=self.root.name)
+        self.assertEqual(out["seasons"], 1)
+        rows = replay_store.list(root=self.root.name)
+        self.assertEqual(rows[0]["season"], 14)
+
+
+
+class TestSeasonForSession(unittest.TestCase):
+    def test_a_session_inside_a_window(self):
+        with mock.patch.object(replay_store, "SEASON_WINDOWS",
+                               ((14, "2026-01-01", "2026-01-03"),)):
+            self.assertEqual(
+                replay_store.season_for_session("Hearthstone_2026_01_01"), 14)
+
+    def test_a_session_outside_every_window_is_none(self):
+        with mock.patch.object(replay_store, "SEASON_WINDOWS",
+                               ((14, "2026-01-01", "2026-01-02"),)):
+            self.assertIsNone(
+                replay_store.season_for_session("Hearthstone_2026_01_02"))
+
+    def test_a_non_session_name_is_none(self):
+        self.assertIsNone(replay_store.season_for_session("Hearthstone_x"))
 
 
 if __name__ == "__main__":
