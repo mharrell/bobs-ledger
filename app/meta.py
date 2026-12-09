@@ -1,52 +1,203 @@
-r"""Lazy, cached accessors for the curated meta DB — the ONE place that opens
-meta/*.json.
+r"""Lazy, cached accessors for the curated, versioned meta DB.
 
-Before consolidation every module hand-rolled its own loader (35+ raw
-json.load sites, six naming schemes, three different missing-file behaviors —
-analysis/code_audit_2026-09-04.md §2). Rules here:
+The DB is a tree of **season snapshots**, not one flat directory:
 
-  - lazy: nothing touches disk until an accessor is called (the old eager
-    import-time CARDS/COMPS load made `import meta` fail for tools whose
-    checkout lacked the DBs);
-  - cached: the DBs only change on a patch (patch_notes.py --apply,
-    extend_pool.py --apply) — standalone processes, so a within-process stale
-    cache is not a real scenario;
-  - forgiving: a missing or corrupt file yields an empty collection (with a
-    one-line warning), never a crash — a corrupt comp DB must not kill the
-    live loop;
-  - shared: accessors return the cached object. Callers must not mutate it
-    (value functions and the UI only read; filter_* builds new dicts).
+    meta/current.json                 # {"season": 14, ...} — the only pointer
+    meta/seasons/14/season.json       # manifest: season, patch, mechanics, dates
+    meta/seasons/14/minions.json ...  # that season's data, guides, inputs
+    meta/seasons/15/...
+
+Rules here:
+
+  - **current by default**: every accessor reads the season named by
+    `current.json` (or the highest valid season, loudly, if the pointer is
+    missing). The live process resolves the current season once at start — the
+    same "meta changes need a restart" contract as before.
+  - **old seasons are explicit**: `use_season(n)` is a THREAD-LOCAL override
+    for rebuilding a saved game against the season it was played in; it never
+    changes what the live thread reads. `_raw(name, season=n)` is the explicit
+    form for tools.
+  - **lazy**: nothing touches disk until an accessor is called.
+  - **cached**: cache keys include the season, so switching seasons cannot
+    serve another season's row. `reset()` clears the pointer, manifests and
+    data caches (tests and the cutover tool).
+  - **forgiving**: a missing file yields an empty collection (a season may
+    legitimately omit a mechanic it does not have); a corrupt file also warns,
+    but neither ever crashes — and neither silently falls back to the old flat
+    `meta/*.json` layout. A corrupt season DB must not kill the live loop.
+  - **shared**: accessors return the cached object. Callers must not mutate it.
 
 Accessors:
-    minions()  -> list of minion records (meta/minions.json)
-    spells()   -> list of tavern-spell records (meta/tavern_spells.json)
-    comps()    -> dict slug -> comp record (meta/comps.json)
-    cards()    -> dict card id -> card record (meta/cards.json)
+    minions()  -> list of minion records
+    spells()   -> list of tavern-spell records
+    comps()    -> dict slug -> comp record
+    cards()    -> dict card id -> card record
     trinkets() / heroes() -> list of records
     items(name) -> list form of any meta file (a dict-of-records is tolerated)
 """
+import contextlib
 import functools
 import json
 import os
 import sys
+import threading
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
+_META = os.path.join(_HERE, "meta")
+_SEASONS = os.path.join(_META, "seasons")
+_POINTER = os.path.join(_META, "current.json")
+_LOCAL = threading.local()
 
 
-@functools.lru_cache(maxsize=None)
-def _raw(name):
-    path = os.path.join(_HERE, "meta", name)
+def _warn(message):
+    print(f"meta: {message}", file=sys.stderr)
+
+
+def _season_number(value):
     try:
-        with open(path, encoding="utf-8") as f:
-            return json.load(f)
-    except (OSError, ValueError) as e:
-        print(f"meta: {name} unreadable ({e}) — continuing without it",
-              file=sys.stderr)
+        return int(value)
+    except (TypeError, ValueError):
         return None
 
 
-def _items(name):
-    data = _raw(name)
+def has_season(season):
+    """True when `season` has a directory and a readable manifest."""
+    n = _season_number(season)
+    return n is not None and os.path.isfile(
+        os.path.join(_SEASONS, str(n), "season.json"))
+
+
+@functools.lru_cache(maxsize=None)
+def manifest(season):
+    """One season's manifest dict, or None when it is missing/corrupt."""
+    n = _season_number(season)
+    if n is None:
+        return None
+    path = os.path.join(_SEASONS, str(n), "season.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError) as e:
+        _warn(f"season {n} manifest unreadable ({e})")
+        return None
+    return data if isinstance(data, dict) else None
+
+
+@functools.lru_cache(maxsize=1)
+def current_season():
+    """The season in `meta/current.json`, or the highest installed one.
+
+    A missing or invalid pointer is a loud warning, never a silent read of the
+    pre-versioning flat `meta/*.json` files. The highest valid season keeps a
+    dev checkout usable while the pointer is being written.
+    """
+    try:
+        with open(_POINTER, encoding="utf-8") as f:
+            data = json.load(f)
+        n = _season_number(data.get("season"))
+        if n is not None and has_season(n):
+            return n
+        _warn(f"current.json names season {data.get('season')!r}, "
+              "which is not installed")
+    except (OSError, ValueError) as e:
+        _warn(f"current.json unreadable ({e})")
+    valid = [_season_number(m.get("season")) for m in seasons()]
+    valid = [n for n in valid if n is not None]
+    if valid:
+        n = max(valid)
+        _warn(f"falling back to the highest installed season: {n}")
+        return n
+    _warn("no season manifests found under meta/seasons")
+    return None
+
+
+@functools.lru_cache(maxsize=1)
+def seasons():
+    """Every installed season manifest, sorted by season number."""
+    out = []
+    try:
+        names = os.listdir(_SEASONS)
+    except OSError:
+        return out
+    for name in names:
+        n = _season_number(name)
+        if n is None:
+            continue
+        m = manifest(n)
+        if m and _season_number(m.get("season")) == n:
+            out.append(m)
+    out.sort(key=lambda m: m["season"])
+    return out
+
+
+def season_dir(season=None):
+    """The directory holding one season's data (default: the active season)."""
+    n = _active_season() if season is None else _season_number(season)
+    if n is None:
+        return os.path.join(_SEASONS, "_missing")
+    return os.path.join(_SEASONS, str(n))
+
+
+def _active_season():
+    return getattr(_LOCAL, "season", None) or current_season()
+
+
+@contextlib.contextmanager
+def use_season(season):
+    """Read one installed season in THIS thread, restoring the previous one.
+
+    The live thread keeps reading the current season; a saved game's rebuild
+    reads the season it was played in. A missing season raises here — callers
+    that want a fallback should check `has_season` and say so visibly.
+    """
+    n = _season_number(season)
+    if n is None or not has_season(n):
+        raise ValueError(f"season {season!r} is not installed")
+    previous = getattr(_LOCAL, "season", None)
+    _LOCAL.season = n
+    try:
+        yield n
+    finally:
+        if previous is None:
+            try:
+                del _LOCAL.season
+            except AttributeError:
+                pass
+        else:
+            _LOCAL.season = previous
+
+
+def reset():
+    """Forget the pointer, manifests and data caches (tests, cutover tools)."""
+    for fn in (current_season, seasons, manifest, _raw_cached):
+        fn.cache_clear()
+
+
+def _raw(name, season=None):
+    s = _active_season() if season is None else _season_number(season)
+    if s is None:
+        _warn(f"{name}: no active season")
+        return None
+    return _raw_cached(name, s)
+
+
+@functools.lru_cache(maxsize=None)
+def _raw_cached(name, season):
+    path = os.path.join(season_dir(season), name)
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        # A season legitimately omits tables for mechanics it does not have
+        # (season 15 has no trinkets); absence is not corruption.
+        return None
+    except (OSError, ValueError) as e:
+        _warn(f"season {season}: {name} unreadable ({e}) — continuing without it")
+        return None
+
+
+def _items(name, season=None):
+    data = _raw(name, season)
     if isinstance(data, list):
         return [d for d in data if isinstance(d, dict)]
     if isinstance(data, dict):
@@ -54,22 +205,22 @@ def _items(name):
     return []
 
 
-def minions():
-    return _items("minions.json")
+def minions(season=None):
+    return _items("minions.json", season)
 
 
-def tokens():
-    """Summoned minions (meta/tokens.json) — NEVER part of the pool.
+def tokens(season=None):
+    """Summoned minions — NEVER part of the pool.
 
     A token is a real minion that is never in the tavern, so it must not be
     draftable; `extend_pool.py` filters it out of `minions()` for that reason.
     This table exists so the rest of the program can still NAME one and know it
     is a minion. See parse_tokens.py for how it is built.
     """
-    return _items("tokens.json")
+    return _items("tokens.json", season)
 
 
-def premium_minions():
+def premium_minions(season=None):
     """Golden variants logged under their own `TB_BaconUps_*` ids.
 
     Battlegrounds golden minions normally log as `<base>_G`, but the Tier-0
@@ -78,124 +229,119 @@ def premium_minions():
     is generated from HearthstoneJSON once; without it the parser calls that
     minion a spell and the review prints the raw id.
     """
-    return _items("premium_minions.json")
+    return _items("premium_minions.json", season)
 
 
-def spells():
-    return _items("tavern_spells.json")
+def spells(season=None):
+    return _items("tavern_spells.json", season)
 
 
-def spell_effects():
+def spell_effects(season=None):
     """Curated per-spell effect reads (the card-text pass), or {}."""
-    return _raw("spell_effects.json") or {}
+    return _raw("spell_effects.json", season) or {}
 
 
-def comps():
+def comps(season=None):
     # Dict of comp dicts; `_`-prefixed keys are file-level notes (e.g.
     # _enable_note) and are stripped here so every consumer can assume
     # dict values (value.py's comp loops crash on a bare string).
-    return {k: v for k, v in (_raw("comps.json") or {}).items()
+    return {k: v for k, v in (_raw("comps.json", season) or {}).items()
             if not k.startswith("_")}
 
 
-def cards():
-    return _raw("cards.json") or {}
+def cards(season=None):
+    return _raw("cards.json", season) or {}
 
 
-def corpus_stats():
+def corpus_stats(season=None):
     """This project's OWN corpus records, per comp / engine / hero / card.
 
     Written by `replay_stats.py --save` from the games played here, so it is the
-    one stats table in `meta/` with a GAMES COUNT — which is what a low-sample
-    flag needs (LIVE_VIEW_DESIGN.md §5: "Define the threshold by games count, not
-    a fixed percent"). The scraped tables (heroes, trinkets) publish a pick rate
-    and no sample size, so no flag is derived from them.
-
-    Shape: {"comps": {name: {...}}, "engines": {...}, "heroes": {...},
-    "cards": {...}}. A missing file is {} — every consumer drops the row it
-    cannot fill rather than showing a zero.
+    one stats table in a season with a GAMES COUNT — which is what a low-sample
+    flag needs (`LIVE_VIEW_DESIGN.md` §5). It is season-scoped: season 14's
+    games are not evidence about season 15.
     """
-    return _raw("corpus_stats.json") or {}
+    return _raw("corpus_stats.json", season) or {}
 
 
-def trinkets():
-    return _items("trinkets.json")
+def trinkets(season=None):
+    return _items("trinkets.json", season)
 
 
-def trinket_effects():
+def trinket_effects(season=None):
     """Curated per-trinket reads (card-text pass phase 2), or {}."""
-    return _raw("trinket_effects.json") or {}
+    return _raw("trinket_effects.json", season) or {}
 
 
-def dark_gifts():
+def dark_gifts(season=None):
     """The Dark Discovery gift pool (name + description), or []."""
-    return _items("dark_gifts.json")
+    return _items("dark_gifts.json", season)
 
 
-def heroes():
-    return _items("heroes.json")
+def heroes(season=None):
+    return _items("heroes.json", season)
 
 
-def hero_powers():
+def hero_powers(season=None):
     """Structured hero-power semantics (dict hero name -> semantics), or {}.
 
     Curated per hero by literally reading the power text; each entry's
     'text' quotes heroes.json so a test can catch semantic drift on a
-    patch. See meta/hero_powers.json.
+    patch. See the season's hero_powers.json.
     """
-    return _raw("hero_powers.json") or {}
+    return _raw("hero_powers.json", season) or {}
 
 
-def engine_recipes():
+def engine_recipes(season=None):
     """Curated hero-power x trinket engine recipes (dict id -> recipe), or {}.
 
     Only confidence == "mechanical" entries may activate anything; see
-    meta/engine_recipes.json and analysis/engine_coaching.md Plan 1.
+    analysis/engine_coaching.md Plan 1.
     """
-    return _raw("engine_recipes.json") or {}
+    return _raw("engine_recipes.json", season) or {}
 
 
-def discover_sources():
-    """Curated reachability table for discover/generator sources
-    (dict key -> source), or {}. See meta/discover_sources.json and
-    analysis/engine_coaching.md Plan 2 Layer A.
+def discover_sources(season=None):
+    """Curated reachability table for discover/generator sources, or {}.
+
+    See analysis/engine_coaching.md Plan 2 Layer A.
     """
-    return _raw("discover_sources.json") or {}
+    return _raw("discover_sources.json", season) or {}
 
 
-def fuel_specs():
-    """Curated body-hunger fuel specs per engine (dict card id -> spec),
-    or {}. See meta/fuel_specs.json and analysis/engine_coaching.md
-    Plan 2 Layer B.
+def fuel_specs(season=None):
+    """Curated body-hunger fuel specs per engine (dict card id -> spec), or {}.
+
+    See analysis/engine_coaching.md Plan 2 Layer B.
     """
-    return _raw("fuel_specs.json") or {}
+    return _raw("fuel_specs.json", season) or {}
 
 
-def pool_sizes():
+def pool_sizes(season=None):
     """Shared-pool copy counts per tavern tier, or {} without the file.
 
-    meta/pool.json carries {"tiers": {"1": 18, ...}} — the counts drift by
+    `pool.json` carries {"tiers": {"1": 18, ...}} — the counts drift by
     season, so they live with the other patch data. Callers fall back to
     pool.py's built-in table when this is empty."""
-    data = _raw("pool.json") or {}
+    data = _raw("pool.json", season) or {}
     tiers = data.get("tiers") or {}
     return {int(t): int(n) for t, n in tiers.items() if str(t).isdigit()}
 
 
-def items(name):
+def items(name, season=None):
     """Records of any meta file as a list (dict-of-records tolerated)."""
-    return _items(name)
+    return _items(name, season)
 
 
-def hero_power(hero_name):
+def hero_power(hero_name, season=None):
     """Hero-power text for a hero name, or None.
 
-    Best-effort: exact (case-insensitive) name match against meta/heroes.json.
+    Best-effort: exact (case-insensitive) name match against heroes.json.
     Skin display names that don't match exactly return None.
     """
     if not hero_name:
         return None
-    for h in heroes():
+    for h in heroes(season):
         if (h.get("name") or "").lower() == hero_name.lower():
             return h.get("hero_power")
     return None

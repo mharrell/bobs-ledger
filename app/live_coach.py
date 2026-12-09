@@ -163,7 +163,7 @@ def _load_baseline():
     global _BASELINE
     if _BASELINE is None:
         try:
-            with open(os.path.join(_HERE, "meta", "turn_baseline.json"),
+            with open(os.path.join(meta.season_dir(), "turn_baseline.json"),
                       encoding="utf-8") as f:
                 _BASELINE = json.load(f)
         except OSError:

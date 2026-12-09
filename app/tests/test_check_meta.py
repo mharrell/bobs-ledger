@@ -24,7 +24,7 @@ class TestCheckMeta(unittest.TestCase):
         import json
         import shutil
         import tempfile
-        comps_path = os.path.join(HERE, "meta", "comps.json")
+        comps_path = os.path.join(HERE, "meta", "seasons", "14", "comps.json")
         with open(comps_path, encoding="utf-8") as f:
             comps = json.load(f)
         for c in comps.values():
@@ -35,9 +35,9 @@ class TestCheckMeta(unittest.TestCase):
             self.fail("no Elemental comp found to corrupt — fixture stale")
         with tempfile.TemporaryDirectory() as tmp:
             shutil.copytree(os.path.join(HERE, "meta"), os.path.join(tmp, "meta"))
-            for fn in ("check_meta.py", "tribes.py"):
+            for fn in ("check_meta.py", "tribes.py", "meta.py"):
                 shutil.copy(os.path.join(HERE, fn), os.path.join(tmp, fn))
-            with open(os.path.join(tmp, "meta", "comps.json"), "w",
+            with open(os.path.join(tmp, "meta", "seasons", "14", "comps.json"), "w",
                       encoding="utf-8") as f:
                 json.dump(comps, f, indent=2, ensure_ascii=False)
             r = subprocess.run(
@@ -61,15 +61,15 @@ class TestGuideTierClaim(unittest.TestCase):
         import json
         import shutil
         import tempfile
-        comps_path = os.path.join(HERE, "meta", "comps.json")
+        comps_path = os.path.join(HERE, "meta", "seasons", "14", "comps.json")
         with open(comps_path, encoding="utf-8") as f:
             comps = json.load(f)
         mutate(comps)
         with tempfile.TemporaryDirectory() as tmp:
             shutil.copytree(os.path.join(HERE, "meta"), os.path.join(tmp, "meta"))
-            for fn in ("check_meta.py", "tribes.py"):
+            for fn in ("check_meta.py", "tribes.py", "meta.py"):
                 shutil.copy(os.path.join(HERE, fn), os.path.join(tmp, fn))
-            with open(os.path.join(tmp, "meta", "comps.json"), "w",
+            with open(os.path.join(tmp, "meta", "seasons", "14", "comps.json"), "w",
                       encoding="utf-8") as f:
                 json.dump(comps, f, indent=2, ensure_ascii=False)
             return subprocess.run(

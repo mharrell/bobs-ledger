@@ -193,7 +193,7 @@ class TestWriteNeverTouchesComps(unittest.TestCase):
     """
 
     def test_write_leaves_comps_json_byte_identical(self):
-        comps_path = os.path.join(HERE, "meta", "comps.json")
+        comps_path = os.path.join(HERE, "meta", "seasons", "14", "comps.json")
         with open(comps_path, "rb") as f:
             before = f.read()
         with tempfile.TemporaryDirectory() as td:
@@ -215,7 +215,7 @@ class TestWriteNeverTouchesComps(unittest.TestCase):
 
     def test_promote_is_dry_by_default_in_dry_run_mode(self):
         """--promote --dry-run must print a plan and write nothing at all."""
-        comps_path = os.path.join(HERE, "meta", "comps.json")
+        comps_path = os.path.join(HERE, "meta", "seasons", "14", "comps.json")
         with open(comps_path, "rb") as f:
             before = f.read()
         proc = subprocess.run(

@@ -21,6 +21,7 @@ or with --no-llm, the script only prints the section for manual review.
 import argparse
 import html
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -30,7 +31,7 @@ import requests
 import coach_llm
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-META = os.path.join(_HERE, "meta")
+META = meta_db.season_dir()
 
 # entity_type -> (meta file, field-alias map). The alias map translates the
 # LLM's field names to the actual JSON key in that file.

@@ -12,6 +12,7 @@ Usage:
 """
 import glob
 import json
+import meta as meta_db
 import os
 import sys
 
@@ -20,7 +21,7 @@ from config import HS_LOG_GLOB
 from extract_game import split_game_chunks
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(_HERE, "meta", "turn_baseline.json")
+OUT = os.path.join(meta_db.season_dir(), "turn_baseline.json")
 _LOGS = sorted(glob.glob(HS_LOG_GLOB))
 
 

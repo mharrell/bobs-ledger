@@ -60,7 +60,7 @@ def _db_patch():
     health check that cries wolf trains you to ignore it.
     """
     try:
-        with open(os.path.join(_HERE, "meta", "pool_roster.json"),
+        with open(os.path.join(meta.season_dir(), "pool_roster.json"),
                   encoding="utf-8") as f:
             got = json.load(f).get("patch")
             if got:
@@ -68,7 +68,7 @@ def _db_patch():
     except (OSError, ValueError):
         pass
     try:
-        with open(os.path.join(_HERE, "meta", ".patch_state.json"),
+        with open(os.path.join(meta.season_dir(), ".patch_state.json"),
                   encoding="utf-8") as f:
             return json.load(f).get("last_title") or "?", "patch_state"
     except (OSError, ValueError):
@@ -125,7 +125,7 @@ def check_art():
 def check_roster():
     """Is the log-mined pool current, and does it agree with the registry?"""
     try:
-        with open(os.path.join(_HERE, "meta", "pool_roster.json"),
+        with open(os.path.join(meta.season_dir(), "pool_roster.json"),
                   encoding="utf-8") as f:
             roster = json.load(f)
     except (OSError, ValueError):
@@ -269,7 +269,7 @@ def _gated(script, label, *pre):
 
 def _engine_check():
     try:
-        with open(os.path.join(_HERE, "meta", "engines.json"),
+        with open(os.path.join(meta.season_dir(), "engines.json"),
                   encoding="utf-8") as f:
             eng = json.load(f)
     except (OSError, ValueError):

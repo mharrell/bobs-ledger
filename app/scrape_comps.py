@@ -63,6 +63,7 @@ Usage:
 """
 import argparse
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -70,7 +71,7 @@ import sys
 import requests
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-COMPS_PATH = os.path.join(_HERE, "meta", "comps.json")
+COMPS_PATH = os.path.join(meta_db.season_dir(), "comps.json")
 DEFAULT_CARDS_CACHE = os.path.join(_HERE, ".cards_cache.json")
 
 # Plain curl gets 403; a browser UA is required.
@@ -107,7 +108,7 @@ WIKILINK_RE = re.compile(r"\[\[([^|\]]+)\|\|(\d+)\]\]")
 # deliberately absent: see HAND_ADDED_FIELDS.
 TEXT_FIELDS = ("summary", "when_to_commit", "common_enablers")
 
-MINIONS_PATH = os.path.join(_HERE, "meta", "minions.json")
+MINIONS_PATH = os.path.join(meta_db.season_dir(), "minions.json")
 
 
 def _headers(referer=None):

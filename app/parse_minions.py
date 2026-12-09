@@ -33,6 +33,7 @@ Usage:
 import argparse
 import glob
 import json
+import meta as meta_db
 import os
 import sys
 import re
@@ -41,10 +42,10 @@ import config
 from tribes import normalize, tribes_from_races
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-RAW = os.path.join(_HERE, "meta", "minions_raw.txt")
-OUT = os.path.join(_HERE, "meta", "minions.json")
+RAW = os.path.join(meta_db.season_dir(), "minions_raw.txt")
+OUT = os.path.join(meta_db.season_dir(), "minions.json")
 CARDS = os.path.join(_HERE, ".cards_full.json")
-OVERRIDES = os.path.join(_HERE, "meta", "tribe_overrides.json")
+OVERRIDES = os.path.join(meta_db.season_dir(), "tribe_overrides.json")
 OBSERVED_CACHE = os.path.join(_HERE, ".observed_tribes.json")
 RACES_CACHE = os.path.join(_HERE, ".card_races.json")
 #: The client's log directory, derived from config so the Windows default and

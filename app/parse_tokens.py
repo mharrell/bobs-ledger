@@ -30,11 +30,12 @@ It is NOT kept in the repo — only the ~90 rows derived from it are.
 """
 import argparse
 import json
+import meta as meta_db
 import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "meta", "tokens.json")
+OUT = os.path.join(meta_db.season_dir(), "tokens.json")
 
 #: The id shape that means "summoned/created", not "draftable". Deliberately the
 #: same rule `extend_pool.py` uses to keep tokens OUT of the pool.
@@ -88,9 +89,9 @@ def main():
     ap.add_argument("--apply", action="store_true")
     args = ap.parse_args()
     cards = json.load(open(args.cards, encoding="utf-8"))
-    pool = {m["id"] for m in json.load(open(os.path.join(HERE, "meta", "minions.json"),
+    pool = {m["id"] for m in json.load(open(os.path.join(meta_db.season_dir(), "minions.json"),
                                             encoding="utf-8"))}
-    spells = {s["id"] for s in json.load(open(os.path.join(HERE, "meta",
+    spells = {s["id"] for s in json.load(open(os.path.join(meta_db.season_dir(),
                                                            "tavern_spells.json"),
                                               encoding="utf-8"))}
     rows = build(cards, pool, spells)

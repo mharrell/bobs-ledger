@@ -91,7 +91,7 @@ def _art_counts():
 
 def _db_patch():
     try:
-        with open(os.path.join(_HERE, "meta", "pool_roster.json"),
+        with open(os.path.join(meta.season_dir(), "pool_roster.json"),
                   encoding="utf-8") as f:
             return json.load(f).get("patch") or "?"
     except (OSError, ValueError):

@@ -283,7 +283,7 @@ class TestPruneKeepsProvisional(unittest.TestCase):
         tests here were structurally blind to the AttributeError that
         `--prune` raised the first time it was pointed at the real file.
         """
-        with open(os.path.join(HERE, "meta", "comps.json"),
+        with open(os.path.join(HERE, "meta", "seasons", "14", "comps.json"),
                   encoding="utf-8") as f:
             comps = json.load(f)
         note = comps["_enable_note"]

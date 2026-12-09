@@ -16,6 +16,7 @@ Usage:
 """
 import glob
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -25,7 +26,7 @@ import requests
 from scrape_comps import resolve_comp_id, _headers, YOUTUBE_LINKS_URL
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-COMPS = os.path.join(_HERE, "meta", "comps.json")
+COMPS = os.path.join(meta_db.season_dir(), "comps.json")
 TRANSCRIPTS = os.path.join(_HERE, "transcripts")
 
 

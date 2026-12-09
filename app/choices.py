@@ -100,7 +100,7 @@ def _locked_heroes():
     filtered out of the hero ranking (a recommendation you can't act on is
     worse than none). Edit meta/locked_heroes.json to add more.
     """
-    path = os.path.join(_HERE, "meta", "locked_heroes.json")
+    path = os.path.join(meta.season_dir(), "locked_heroes.json")
     if not os.path.exists(path):
         return set()
     try:

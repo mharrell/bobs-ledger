@@ -16,6 +16,7 @@ Usage:
 """
 import glob
 import json
+import meta as meta_db
 import os
 import sys
 import threading
@@ -216,8 +217,7 @@ def warn_stale_meta(meta_dir=None):
     Silence is the normal case: a DB built more than ten days ago, with no
     patch since, prints nothing. `meta_dir` is injectable for tests.
     """
-    meta_dir = meta_dir or os.path.join(
-        os.path.dirname(os.path.abspath(__file__)), "meta")
+    meta_dir = meta_dir or meta_db.season_dir()
     label, built = None, None
     try:
         with open(os.path.join(meta_dir, "pool_roster.json"),

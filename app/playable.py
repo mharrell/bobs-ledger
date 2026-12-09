@@ -32,13 +32,14 @@ Usage:
 """
 import argparse
 import json
+import meta as meta_db
 import os
 import sys
 
 from tribes import ALL_TRIBES, canon, normalize, parts
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-META = os.path.join(_HERE, "meta")
+META = meta_db.season_dir()
 OUT_OF_PLAY = os.path.join(META, "out_of_play.json")
 ROSTER = os.path.join(META, "pool_roster.json")
 

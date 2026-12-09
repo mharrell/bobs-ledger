@@ -15,6 +15,7 @@ Usage:
 """
 import glob
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -24,7 +25,7 @@ from extract_game import MINION_ID
 from tribes import tribes_from_races
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-POOL = os.path.join(_HERE, "meta", "minions.json")
+POOL = os.path.join(meta_db.season_dir(), "minions.json")
 CARDS = os.path.join(_HERE, ".cards_full.json")
 
 #: Summoned TOKENS and reprints both look like pool cards to the card cache —

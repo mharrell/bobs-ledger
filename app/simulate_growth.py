@@ -34,6 +34,7 @@ Design: analysis/VALUE_FUNCTION.md. Buff magnitudes come from card text in
 """
 import functools
 import json
+import meta as meta_db
 import os
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
@@ -49,7 +50,7 @@ _MULTIPLIERS = {
 
 @functools.lru_cache(maxsize=1)
 def _load_engines():
-    path = os.path.join(_HERE, "meta", "engines.json")
+    path = os.path.join(meta_db.season_dir(), "engines.json")
     with open(path, encoding="utf-8") as f:
         return json.load(f)
 

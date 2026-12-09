@@ -50,12 +50,12 @@ class TestUpload(unittest.TestCase):
     def test_upload_uses_default_repo_and_streams_the_file(self):
         with mock.patch.object(upload_corpus, "put_file",
                                return_value="url") as pf:
-            upload_corpus.upload(os.path.join(HERE, "meta", "comps.json"))
+            upload_corpus.upload(os.path.join(HERE, "meta", "seasons", "14", "comps.json"))
         self.assertEqual(pf.call_args[0][0], "mharrell/hearth-telemetry")
         self.assertTrue(pf.call_args[0][1].startswith("corpus/"))
 
     def test_repo_env_override(self):
-        any_file = os.path.join(HERE, "meta", "comps.json")
+        any_file = os.path.join(HERE, "meta", "seasons", "14", "comps.json")
         with mock.patch.dict(os.environ, {"HEARTH_TELEMETRY_REPO": "me/t"}):
             with mock.patch.object(upload_corpus, "put_file",
                                    return_value="url") as pf:
@@ -126,7 +126,7 @@ class TestUpload(unittest.TestCase):
         self.assertNotIn("x-telemetry-key", headers)
 
     def test_token_env_passed_through(self):
-        any_file = os.path.join(HERE, "meta", "comps.json")
+        any_file = os.path.join(HERE, "meta", "seasons", "14", "comps.json")
         with mock.patch.dict(os.environ, {"GH_TELEMETRY_TOKEN": "t0k"}):
             with mock.patch.object(upload_corpus, "put_file",
                                    return_value="url") as pf:

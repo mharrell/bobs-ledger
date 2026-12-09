@@ -51,6 +51,7 @@ import argparse
 import datetime
 import glob
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -59,7 +60,7 @@ import config
 from tribes import ALL_MARKER, ALL_TRIBES, canon, parts, tribes_from_races
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-ROSTER = os.path.join(_HERE, "meta", "pool_roster.json")
+ROSTER = os.path.join(meta_db.season_dir(), "pool_roster.json")
 #: The client's log directory, derived from config so the Windows default and
 #: the HEARTHSTONE_HOME override apply here too. Still one directory for
 #: callers and for `--logs`; the session-dir shape inside it comes from
@@ -280,13 +281,13 @@ def enrich_from_meta(cards, meta_path=None):
 
     Returns the number of cards whose tribe was widened.
     """
-    path = meta_path or os.path.join(_HERE, "meta", "minions.json")
+    path = meta_path or os.path.join(meta_db.season_dir(), "minions.json")
     try:
         with open(path, encoding="utf-8") as f:
-            meta = json.load(f)
+            rows = json.load(f)
     except (OSError, ValueError):
         return 0
-    known = {m.get("id"): m.get("tribe") for m in meta if m.get("id")}
+    known = {m.get("id"): m.get("tribe") for m in rows if m.get("id")}
     widened = 0
     for cid, card in cards.items():
         meta_tribe = known.get(cid)

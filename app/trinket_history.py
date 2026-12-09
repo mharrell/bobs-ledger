@@ -33,6 +33,7 @@ Usage:
 """
 import argparse
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -40,7 +41,7 @@ import sys
 import requests
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-TRINKETS_PATH = os.path.join(_HERE, "meta", "trinkets.json")
+TRINKETS_PATH = os.path.join(meta_db.season_dir(), "trinkets.json")
 
 API_URL = "https://hsreplay.net/api/v1/battlegrounds/trinkets/"
 PARAMS = {"BattlegroundsMMRPercentile": "ALL",

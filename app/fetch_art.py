@@ -39,6 +39,7 @@ Usage:
 import concurrent.futures as cf
 import glob
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -87,7 +88,7 @@ def _log_ids(limit=3):
 def _pool_ids():
     ids = set()
     for name in ("minions.json", "tavern_spells.json"):
-        path = os.path.join(_HERE, "meta", name)
+        path = os.path.join(meta_db.season_dir(), name)
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 data = json.load(f)

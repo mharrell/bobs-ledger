@@ -6204,7 +6204,7 @@ def _patch_label():
     global _patch_cache
     if _patch_cache is None:
         try:
-            with open(os.path.join(_HERE, "meta", "pool_roster.json"),
+            with open(os.path.join(meta.season_dir(), "pool_roster.json"),
                       encoding="utf-8") as f:
                 _patch_cache = (json.load(f).get("patch") or "").strip()
         except (OSError, ValueError):
@@ -6659,7 +6659,7 @@ def _meta_rows():
 #: The long-form per-comp guides. Written for the player, and until
 #: 2026-10-02 read by nothing at all: 20 files of mined commentary sat in
 #: the release while the panel showed a comp's name, tier and card chips.
-_GUIDE_DIR = os.path.join(_HERE, "meta", "guides")
+_GUIDE_DIR = os.path.join(meta.season_dir(), "guides")
 _GUIDE_SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,63}$")
 
 

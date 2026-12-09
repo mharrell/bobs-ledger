@@ -16,12 +16,13 @@ Output: meta/trinkets.json — a list of {id, name, description, pick_rate,
 avg_placement, placement_distribution, guide}.
 """
 import json
+import meta as meta_db
 import os
 import re
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-RAW = os.path.join(_HERE, "meta", "trinkets_raw.txt")
-OUT = os.path.join(_HERE, "meta", "trinkets.json")
+RAW = os.path.join(meta_db.season_dir(), "trinkets_raw.txt")
+OUT = os.path.join(meta_db.season_dir(), "trinkets.json")
 
 ID_RE = re.compile(r"^BG\d+_MagicItem_\d+$")
 PICK_RE = re.compile(r"^(\d+(?:\.\d+)?)%$")

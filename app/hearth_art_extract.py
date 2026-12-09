@@ -33,6 +33,7 @@ Usage:
 import argparse
 import glob
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -64,7 +65,7 @@ def _meta_ids():
 
     def _load(name, key="id"):
         try:
-            with open(os.path.join(_HERE, "meta", name), encoding="utf-8") as f:
+            with open(os.path.join(meta_db.season_dir(), name), encoding="utf-8") as f:
                 data = json.load(f)
         except (OSError, ValueError):
             return []

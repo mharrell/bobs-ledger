@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "season": 14,
+  "label": "Season 14 (last maintained snapshot: 37.0.2)",
+  "patch": "37.0.2",
+  "started": null,
+  "ended": "2026-12-01",
+  "mechanics": [
+    "trinkets",
+    "dark_gifts"
+  ],
+  "source": "37.0.2 patch notes + hsreplay current-patch API; DB built 2026-11-03, last refreshed 2026-11-17",
+  "created": "2026-12-09",
+  "notes": "Archived before the season 15 cutover. The patch is the last maintained snapshot, not a claim that 37.0.2 was season 14's final patch. Trinkets and Dark Gifts were live mechanics this season."
+}

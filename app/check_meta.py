@@ -22,6 +22,7 @@ Usage: python check_meta.py            # validate meta/
 """
 import argparse
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -30,7 +31,7 @@ from collections import Counter
 from tribes import DISPLAY_TRIBES, normalize
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-META = os.path.join(_HERE, "meta")
+META = meta_db.season_dir()
 
 #: A guide's provenance line states which tier the SOURCE had when it was
 #: written ("Our advice for the published A-tier build (hsreplay tier list,

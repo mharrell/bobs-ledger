@@ -37,6 +37,7 @@ Idempotent: run after patches to pick up new offerings.
 import argparse
 import glob
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -46,8 +47,8 @@ import requests
 from scrape_comps import HEARTHSTONEJSON_URL, _headers, _react_context
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-TRINKETS_PATH = os.path.join(_HERE, "meta", "trinkets.json")
-EFFECTS_PATH = os.path.join(_HERE, "meta", "trinket_effects.json")
+TRINKETS_PATH = os.path.join(meta_db.season_dir(), "trinkets.json")
+EFFECTS_PATH = os.path.join(meta_db.season_dir(), "trinket_effects.json")
 TRINKETS_PAGE = "https://hsreplay.net/battlegrounds/trinkets/{page}/"
 MAGICITEM = re.compile(r"^(?:BG\d+)_MagicItem_\w+$")
 CHOICE_OPT = re.compile(
@@ -201,9 +202,9 @@ def _hsjson_cards(cache_path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hsjson-cache", default=os.path.join(
-        _HERE, "meta", ".trinkets_hsjson_cache.json"))
+        meta_db.season_dir(), ".trinkets_hsjson_cache.json"))
     ap.add_argument("--guides-cache", default=os.path.join(
-        _HERE, "meta", ".trinkets_guides_cache.json"))
+        meta_db.season_dir(), ".trinkets_guides_cache.json"))
     ap.add_argument("--dry-run", action="store_true",
                     help="report without writing")
     args = ap.parse_args()

@@ -24,6 +24,7 @@ win-streak gold, the player rules).
 """
 import glob
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -48,7 +49,7 @@ TECH = re.compile(
 
 def _load_core_ids(here):
     """Card ids (base form) that any comp lists as core or addon."""
-    with open(os.path.join(here, "meta", "comps.json"), encoding="utf-8") as f:
+    with open(os.path.join(meta_db.season_dir(), "comps.json"), encoding="utf-8") as f:
         comps = json.load(f)
     ids = set()
     for comp in comps.values():

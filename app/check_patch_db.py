@@ -24,6 +24,7 @@ Usage:
 import argparse
 import glob
 import json
+import meta as meta_db
 import os
 import re
 import sys
@@ -53,7 +54,7 @@ SECTIONS = [
 
 
 def _load(name):
-    path = os.path.join(_HERE, "meta", name)
+    path = os.path.join(meta_db.season_dir(), name)
     try:
         with open(path, encoding="utf-8") as f:
             return json.load(f)
@@ -137,7 +138,7 @@ def _accepted_gaps():
     working for the next patch instead of being permanently red.
     """
     try:
-        with open(os.path.join(_HERE, "meta", "patch_gaps.json"),
+        with open(os.path.join(meta_db.season_dir(), "patch_gaps.json"),
                   encoding="utf-8") as f:
             doc = json.load(f)
     except (OSError, ValueError):
@@ -166,7 +167,7 @@ def audit(doc_path=None):
     spells = _by_name(_load("tavern_spells.json"))
     heroes = _by_name(_load("heroes.json"))
     try:
-        with open(os.path.join(_HERE, "meta", "out_of_play.json"),
+        with open(os.path.join(meta_db.season_dir(), "out_of_play.json"),
                   encoding="utf-8") as f:
             oop = json.load(f)
     except (OSError, ValueError):
