@@ -1,625 +1,562 @@
 {
-  "BG21_004": {
-    "atk": 4,
-    "health": 6,
-    "name": "Insatiable Ur'zul",
-    "tier": 5,
-    "tribe": "Demon"
-  },
-  "BG23_008": {
-    "atk": 4,
-    "health": 6,
-    "name": "Glowscale",
-    "tier": 5,
-    "tribe": "Naga"
-  },
-  "BG23_017": {
-    "atk": 9,
-    "health": 3,
-    "name": "Sanguine Champion",
-    "tier": 6,
-    "tribe": "Quilboar"
-  },
-  "BG23_318": {
-    "atk": 6,
-    "health": 2,
-    "name": "Leeroy the Reckless",
-    "tier": 5,
-    "tribe": null
-  },
-  "BG24_004": {
-    "atk": 12,
-    "health": 4,
-    "name": "Warpwing",
-    "tier": 6,
-    "tribe": "Dragon"
-  },
-  "BG24_500": {
-    "atk": 3,
-    "health": 2,
-    "name": "Amber Guardian",
-    "tier": 3,
-    "tribe": "Dragon"
-  },
-  "BG25_009": {
-    "atk": 8,
-    "health": 1,
-    "name": "Eternal Summoner",
-    "tier": 6,
-    "tribe": "Undead"
-  },
-  "BG25_010": {
-    "atk": 2,
-    "health": 1,
-    "name": "Handless Forsaken",
-    "tier": 3,
-    "tribe": "Undead"
-  },
-  "BG25_016": {
-    "atk": 3,
-    "health": 4,
-    "name": "Sin'dorei Straight Shot",
-    "tier": 4,
-    "tribe": null
-  },
-  "BG25_354": {
-    "atk": 1,
-    "health": 7,
-    "name": "Titus Rivendare",
-    "tier": 5,
-    "tribe": null
-  },
-  "BG26_148": {
-    "atk": 6,
-    "health": 5,
-    "name": "Scrap Scraper",
-    "tier": 5,
-    "tribe": "Mech"
-  },
-  "BG26_152": {
-    "atk": 4,
-    "health": 6,
-    "name": "Utility Drone",
-    "tier": 6,
-    "tribe": "Mech"
-  },
-  "BG26_174": {
-    "atk": 4,
-    "health": 1,
-    "name": "Soul Rewinder",
-    "tier": 2,
-    "tribe": "Demon"
-  },
-  "BG26_354": {
-    "atk": 6,
-    "health": 6,
-    "name": "Choral Mrrrglr",
-    "tier": 6,
-    "tribe": "Murloc"
-  },
-  "BG26_802": {
-    "atk": 3,
-    "health": 6,
-    "name": "Banana Slamma",
-    "tier": 4,
-    "tribe": "Beast"
-  },
-  "BG26_817": {
-    "atk": 3,
-    "health": 2,
-    "name": "Blade Collector",
-    "tier": 4,
-    "tribe": "Pirate"
-  },
-  "BG26_ICC_901": {
-    "atk": 1,
-    "health": 5,
-    "name": "Drakkari Enchanter",
-    "tier": 5,
-    "tribe": null
-  },
-  "BG26_RLK_119": {
-    "atk": 3,
-    "health": 4,
-    "name": "Drakkari Embalmer",
-    "tier": 4,
-    "tribe": "Undead"
-  },
-  "BG27_556": {
-    "atk": 4,
-    "health": 5,
-    "name": "Diremuck Forager",
-    "tier": 3,
-    "tribe": "Murloc"
-  },
-  "BG28_633": {
-    "atk": 2,
-    "health": 6,
-    "name": "Felboar",
-    "tier": 5,
-    "tribe": "Demon/Quilboar"
-  },
-  "BG29_810": {
-    "atk": 2,
-    "health": 3,
-    "name": "Thousandth Paper Drake",
-    "tier": 2,
-    "tribe": "Dragon"
-  },
-  "BG29_813": {
-    "atk": 2,
-    "health": 3,
-    "name": "Persistent Poet",
-    "tier": 4,
-    "tribe": "Dragon"
-  },
-  "BG31_035": {
-    "atk": 6,
-    "health": 4,
-    "name": "Groundbreaker",
-    "tier": 6,
-    "tribe": "Naga"
-  },
-  "BG31_323": {
-    "atk": 5,
-    "health": 7,
-    "name": "Turbo Hogrider",
-    "tier": 6,
-    "tribe": "Quilboar"
-  },
-  "BG31_326": {
-    "atk": 4,
-    "health": 4,
-    "name": "Gem Rat",
-    "tier": 3,
-    "tribe": "Quilboar"
-  },
-  "BG31_327": {
-    "atk": 4,
-    "health": 5,
-    "name": "Thorned Trailblazer",
-    "tier": 4,
-    "tribe": "Quilboar"
-  },
-  "BG31_835": {
-    "atk": 8,
-    "health": 8,
-    "name": "Deathly Striker",
-    "tier": 6,
-    "tribe": "Undead"
-  },
-  "BG31_843": {
-    "atk": 4,
-    "health": 4,
-    "name": "Meteorite Crasher",
-    "tier": 3,
-    "tribe": "Elemental"
-  },
-  "BG31_920": {
-    "atk": 4,
-    "health": 5,
-    "name": "Darkcrest Strategist",
-    "tier": 5,
-    "tribe": "Naga"
-  },
-  "BG32_324": {
-    "atk": 2,
-    "health": 9,
-    "name": "Drustfallen Butcher",
-    "tier": 5,
-    "tribe": "Undead"
-  },
-  "BG32_821": {
-    "atk": 6,
-    "health": 5,
-    "name": "Felfire Conjurer",
-    "tier": 5,
-    "tribe": "Demon/Dragon"
-  },
-  "BG32_822": {
-    "atk": 8,
-    "health": 5,
-    "name": "Fire-forged Evoker",
-    "tier": 6,
-    "tribe": "Dragon"
-  },
-  "BG32_835": {
-    "atk": 3,
-    "health": 8,
-    "name": "Tranquil Meditative",
-    "tier": 5,
-    "tribe": "Naga"
-  },
-  "BG32_837": {
-    "atk": 4,
-    "health": 9,
-    "name": "Fauna Whisperer",
-    "tier": 6,
-    "tribe": "Naga"
-  },
-  "BG32_842": {
-    "atk": 4,
-    "health": 1,
-    "name": "Glowing Cinder",
-    "tier": 4,
-    "tribe": "Elemental"
-  },
-  "BG32_846": {
-    "atk": 6,
-    "health": 5,
-    "name": "Unleashed Mana Surge",
-    "tier": 6,
-    "tribe": "Elemental"
-  },
-  "BG32_873": {
-    "atk": 4,
-    "health": 8,
-    "name": "Ashen Corruptor",
-    "tier": 4,
-    "tribe": "Demon"
-  },
-  "BG32_880": {
-    "atk": 6,
-    "health": 3,
-    "name": "Friendly Geist",
-    "tier": 4,
-    "tribe": "Undead"
-  },
-  "BG33_318": {
-    "atk": 1,
-    "health": 10,
-    "name": "Bile Spitter",
-    "tier": 5,
-    "tribe": "Murloc"
-  },
-  "BG33_823": {
-    "atk": 4,
-    "health": 5,
-    "name": "Sky Admiral Rogers",
-    "tier": 6,
-    "tribe": "Pirate"
-  },
-  "BG33_825": {
-    "atk": 8,
-    "health": 8,
-    "name": "Proud Privateer",
-    "tier": 5,
-    "tribe": "Pirate"
-  },
-  "BG33_885": {
-    "atk": 4,
-    "health": 9,
-    "name": "Sanguine Refiner",
-    "tier": 5,
-    "tribe": "Quilboar"
-  },
-  "BG33_891": {
-    "atk": 4,
-    "health": 8,
-    "name": "Magicfin Mycologist",
-    "tier": 6,
-    "tribe": "Murloc"
-  },
-  "BG34_140": {
-    "atk": 3,
-    "health": 4,
-    "name": "Expert Aviator",
-    "tier": 2,
-    "tribe": "Murloc"
-  },
-  "BG34_500": {
-    "atk": 4,
-    "health": 5,
-    "name": "Flaming Enforcer",
-    "tier": 4,
-    "tribe": "Demon/Elemental"
-  },
-  "BG34_604": {
-    "atk": 1,
-    "health": 10,
-    "name": "Heroic Underdog",
-    "tier": 4,
-    "tribe": null
-  },
-  "BG34_684": {
-    "atk": 3,
-    "health": 3,
-    "name": "Trench Fighter",
-    "tier": 3,
-    "tribe": "Quilboar"
-  },
-  "BG34_692": {
-    "atk": 3,
-    "health": 10,
-    "name": "Forsaken Weaver",
-    "tier": 6,
-    "tribe": "Undead"
-  },
-  "BG34_858": {
-    "atk": 3,
-    "health": 6,
-    "name": "Air Revenant",
-    "tier": 5,
-    "tribe": "Elemental"
-  },
-  "BG34_925": {
-    "atk": 3,
-    "health": 5,
-    "name": "Seafloor Recruiter",
-    "tier": 4,
-    "tribe": "Naga"
-  },
-  "BG35_155": {
-    "atk": 8,
-    "health": 8,
-    "name": "Twisted Wrathguard",
-    "tier": 6,
-    "tribe": "Demon"
-  },
-  "BG35_342": {
-    "atk": 4,
-    "health": 2,
-    "name": "Falling Sky Golem",
-    "tier": 6,
-    "tribe": "Mech"
-  },
-  "BG35_602": {
-    "atk": 3,
-    "health": 8,
-    "name": "Lurking Leviathan",
-    "tier": 5,
-    "tribe": "Beast"
-  },
-  "BG35_604": {
-    "atk": 4,
-    "health": 6,
-    "name": "Sewer Lord",
-    "tier": 5,
-    "tribe": "Beast"
-  },
-  "BG35_883": {
-    "atk": 6,
-    "health": 6,
-    "name": "Balinda Stonehearth",
-    "tier": 6,
-    "tribe": null
-  },
-  "BG36_201": {
-    "atk": 3,
-    "health": 4,
-    "name": "Lurking Lionfish",
-    "tier": 2,
-    "tribe": "Beast"
-  },
-  "BG36_202": {
-    "atk": 1,
-    "health": 1,
-    "name": "Tasty Lobster",
-    "tier": 3,
-    "tribe": "Beast"
-  },
-  "BG36_204": {
-    "atk": 3,
-    "health": 5,
-    "name": "Headhunter Gryphon",
-    "tier": 4,
-    "tribe": "Beast"
-  },
-  "BG36_208": {
-    "atk": 10,
-    "health": 11,
-    "name": "Deathstrider",
-    "tier": 6,
-    "tribe": "Beast"
-  },
-  "BG36_242": {
-    "atk": 2,
-    "health": 9,
-    "name": "Bronze Timewalker",
-    "tier": 4,
-    "tribe": "Dragon"
-  },
-  "BG36_243": {
-    "atk": 4,
-    "health": 7,
-    "name": "Sky-hatch Runaway",
-    "tier": 4,
-    "tribe": "Dragon"
-  },
-  "BG36_331": {
-    "atk": 3,
-    "health": 6,
-    "name": "Bramble Tunneler",
-    "tier": 4,
-    "tribe": "Quilboar"
-  },
-  "BG36_344": {
-    "atk": 5,
-    "health": 5,
-    "name": "Hooktusk, Master Marauder",
-    "tier": 6,
-    "tribe": "Pirate"
-  },
-  "BG36_351": {
-    "atk": 5,
-    "health": 10,
-    "name": "Moat Custodian",
-    "tier": 6,
-    "tribe": "Elemental"
-  },
-  "BG36_352": {
-    "atk": 3,
-    "health": 9,
-    "name": "Unbound Tempest",
-    "tier": 6,
-    "tribe": "Elemental"
-  },
-  "BG36_506": {
-    "atk": 5,
-    "health": 2,
-    "name": "Drone Duplicator",
-    "tier": 4,
-    "tribe": "Mech"
-  },
-  "BG36_510": {
-    "atk": 3,
-    "health": 5,
-    "name": "Vigilant Bristlemane",
-    "tier": 5,
-    "tribe": "Quilboar"
-  },
-  "BG36_514": {
-    "atk": 7,
-    "health": 7,
-    "name": "Barrier Banshee",
-    "tier": 5,
-    "tribe": "Undead"
-  },
-  "BG36_515": {
-    "atk": 6,
-    "health": 8,
-    "name": "Snazzy Phantom",
-    "tier": 6,
-    "tribe": "Undead"
-  },
-  "BG36_523": {
-    "atk": 7,
-    "health": 5,
-    "name": "Enterprising Escapee",
-    "tier": 5,
-    "tribe": "Pirate"
-  },
-  "BG36_622": {
-    "atk": 6,
-    "health": 3,
-    "name": "Torrential Ruiner",
-    "tier": 6,
-    "tribe": "Naga"
-  },
-  "BG36_640": {
-    "atk": 6,
-    "health": 6,
-    "name": "Gatekeeper Amalgam",
-    "tier": 6,
-    "tribe": null
-  },
-  "BG36_701": {
-    "atk": 5,
-    "health": 5,
-    "name": "Kelp Keeper",
-    "tier": 4,
-    "tribe": "Murloc"
-  },
-  "BG36_704": {
-    "atk": 6,
-    "health": 9,
-    "name": "Shamanic Tidecaller",
-    "tier": 5,
-    "tribe": "Murloc"
-  },
-  "BG36_731": {
-    "atk": 4,
-    "health": 2,
-    "name": "Imp-lusionist",
-    "tier": 4,
-    "tribe": "Demon"
-  },
-  "BG36_760": {
-    "atk": 5,
-    "health": 3,
-    "name": "Captain Cookie",
-    "tier": 4,
-    "tribe": "Murloc/Pirate"
-  },
-  "BG36_762": {
-    "atk": 4,
-    "health": 7,
-    "name": "Devilish Distractor",
-    "tier": 5,
-    "tribe": "Demon"
-  },
-  "BG36_851": {
-    "atk": 8,
-    "health": 8,
-    "name": "Spark Snapper",
-    "tier": 5,
-    "tribe": "Mech"
-  },
-  "BG36_853": {
-    "atk": 5,
-    "health": 5,
-    "name": "Glambot",
-    "tier": 4,
-    "tribe": "Mech"
-  },
-  "BG36_854": {
-    "atk": 2,
-    "health": 1,
-    "name": "Rescue Bot",
-    "tier": 3,
-    "tribe": "Mech"
-  },
-  "BGS_012": {
-    "atk": 3,
-    "health": 6,
-    "name": "Kangor's Apprentice",
-    "tier": 5,
-    "tribe": null
-  },
-  "BGS_041": {
-    "atk": 4,
-    "health": 12,
-    "name": "Kalecgos, Arcane Aspect",
-    "tier": 5,
-    "tribe": "Dragon"
-  },
-  "BGS_104": {
-    "atk": 6,
-    "health": 6,
-    "name": "Nomi, Kitchen Nightmare",
-    "tier": 5,
-    "tribe": "Elemental"
-  },
-  "BGS_115": {
-    "atk": 3,
-    "health": 3,
-    "name": "Sellemental",
-    "tier": 2,
-    "tribe": "Elemental"
-  },
-  "BGS_116": {
-    "atk": 4,
-    "health": 5,
-    "name": "Refreshing Anomaly",
-    "tier": 4,
-    "tribe": "Elemental"
-  },
-  "BGS_123": {
-    "atk": 2,
-    "health": 2,
-    "name": "Tavern Tempest",
-    "tier": 4,
-    "tribe": "Elemental"
-  },
-  "BGS_127": {
-    "atk": 3,
-    "health": 3,
-    "name": "Molten Rock",
-    "tier": 1,
-    "tribe": "Elemental"
-  },
-  "BGS_131": {
-    "atk": 1,
-    "health": 1,
-    "name": "Deadly Spore",
-    "tier": 3,
-    "tribe": null
-  },
-  "BG_LOE_077": {
-    "atk": 2,
-    "health": 4,
-    "name": "Brann Bronzebeard",
-    "tier": 5,
-    "tribe": null
-  }
+ "BG_LOE_077": {
+  "atk": 2,
+  "health": 4,
+  "name": "Brann Bronzebeard",
+  "tier": 5,
+  "tribe": null
+ },
+ "BG35_155": {
+  "atk": 8,
+  "health": 8,
+  "name": "Twisted Wrathguard",
+  "tier": 6,
+  "tribe": "Demon"
+ },
+ "BG37_883": {
+  "atk": 4,
+  "health": 8,
+  "name": "Wave Watcher",
+  "tier": 5,
+  "tribe": "Elemental"
+ },
+ "BG26_354": {
+  "atk": 6,
+  "health": 6,
+  "name": "Choral Mrrrglr",
+  "tier": 6,
+  "tribe": "Murloc"
+ },
+ "BG37_863": {
+  "atk": 4,
+  "health": 6,
+  "name": "Greymist Infiltrator",
+  "tier": 3,
+  "tribe": "Murloc"
+ },
+ "BG37_326": {
+  "atk": 4,
+  "health": 4,
+  "name": "Flying Monkey",
+  "tier": 3,
+  "tribe": "Beast"
+ },
+ "BG30_129": {
+  "atk": 4,
+  "health": 10,
+  "name": "Catacomb Crasher",
+  "tier": 6,
+  "tribe": "Undead"
+ },
+ "BGS_071": {
+  "atk": 3,
+  "health": 2,
+  "name": "Deflect-o-Bot",
+  "tier": 3,
+  "tribe": "Mech"
+ },
+ "BG24_003": {
+  "atk": 4,
+  "health": 12,
+  "name": "Nether Drake",
+  "tier": 5,
+  "tribe": "Dragon"
+ },
+ "BG26_800": {
+  "atk": 4,
+  "health": 1,
+  "name": "Manasaber",
+  "tier": 1,
+  "tribe": "Beast"
+ },
+ "BG26_160": {
+  "atk": 5,
+  "health": 1,
+  "name": "Prickly Piper",
+  "tier": 3,
+  "tribe": "Quilboar"
+ },
+ "BG26_ICC_901": {
+  "atk": 1,
+  "health": 5,
+  "name": "Drakkari Enchanter",
+  "tier": 5,
+  "tribe": null
+ },
+ "BG37_514": {
+  "atk": 5,
+  "health": 3,
+  "name": "Ominous Ooze",
+  "tier": 5,
+  "tribe": "Aberration"
+ },
+ "BG19_010": {
+  "atk": 3,
+  "health": 2,
+  "name": "Sewer Rat",
+  "tier": 2,
+  "tribe": "Beast"
+ },
+ "BG37_521": {
+  "atk": 2,
+  "health": 4,
+  "name": "Sickly Ooze",
+  "tier": 3,
+  "tribe": "Aberration"
+ },
+ "BG32_821": {
+  "atk": 8,
+  "health": 7,
+  "name": "Felfire Conjurer",
+  "tier": 6,
+  "tribe": "Demon/Dragon"
+ },
+ "BGS_126": {
+  "atk": 6,
+  "health": 3,
+  "name": "Wildfire Elemental",
+  "tier": 3,
+  "tribe": "Elemental"
+ },
+ "BG26_523": {
+  "atk": 4,
+  "health": 8,
+  "name": "Tichondrius",
+  "tier": 6,
+  "tribe": "Demon"
+ },
+ "BG32_822": {
+  "atk": 8,
+  "health": 6,
+  "name": "Fire-forged Evoker",
+  "tier": 6,
+  "tribe": "Dragon"
+ },
+ "BG35_604": {
+  "atk": 4,
+  "health": 6,
+  "name": "Sewer Lord",
+  "tier": 5,
+  "tribe": "Beast"
+ },
+ "BG35_433": {
+  "atk": 3,
+  "health": 7,
+  "name": "Redtusk Thornraiser",
+  "tier": 4,
+  "tribe": "Quilboar"
+ },
+ "BG33_826": {
+  "atk": 6,
+  "health": 6,
+  "name": "Wizened Captain",
+  "tier": 6,
+  "tribe": "Pirate"
+ },
+ "BG27_005": {
+  "atk": 1,
+  "health": 4,
+  "name": "Timecap'n Hooktail",
+  "tier": 3,
+  "tribe": "Dragon/Pirate"
+ },
+ "BG37_512": {
+  "atk": 5,
+  "health": 1,
+  "name": "Faceless Necromancer",
+  "tier": 3,
+  "tribe": "Aberration"
+ },
+ "BG32_892": {
+  "atk": 5,
+  "health": 5,
+  "name": "Dream Inquisitor",
+  "tier": 5,
+  "tribe": "Demon"
+ },
+ "BG33_893": {
+  "atk": 3,
+  "health": 7,
+  "name": "Primitive Painter",
+  "tier": 6,
+  "tribe": "Murloc"
+ },
+ "BG31_149": {
+  "atk": 2,
+  "health": 2,
+  "name": "Bubble Gunner",
+  "tier": 1,
+  "tribe": "Murloc"
+ },
+ "BG33_825": {
+  "atk": 8,
+  "health": 8,
+  "name": "Proud Privateer",
+  "tier": 5,
+  "tribe": "Pirate"
+ },
+ "BG36_204": {
+  "atk": 3,
+  "health": 5,
+  "name": "Headhunter Gryphon",
+  "tier": 4,
+  "tribe": "Beast"
+ },
+ "BG37_864": {
+  "atk": 6,
+  "health": 6,
+  "name": "Ambitious Recruit",
+  "tier": 4,
+  "tribe": "Murloc"
+ },
+ "BG30_124": {
+  "atk": 2,
+  "health": 6,
+  "name": "Thundering Abomination",
+  "tier": 5,
+  "tribe": "Undead"
+ },
+ "BG32_873": {
+  "atk": 4,
+  "health": 8,
+  "name": "Ashen Corruptor",
+  "tier": 4,
+  "tribe": "Demon"
+ },
+ "BG35_431": {
+  "atk": 4,
+  "health": 5,
+  "name": "Earthsong Shaman",
+  "tier": 6,
+  "tribe": "Quilboar"
+ },
+ "BG37_318": {
+  "atk": 6,
+  "health": 6,
+  "name": "Eclectic Musician",
+  "tier": 5,
+  "tribe": null
+ },
+ "BGS_078": {
+  "atk": 4,
+  "health": 3,
+  "name": "Monstrous Macaw",
+  "tier": 3,
+  "tribe": "Beast"
+ },
+ "BG34_142": {
+  "atk": 4,
+  "health": 5,
+  "name": "Costume Enthusiast",
+  "tier": 5,
+  "tribe": "Murloc"
+ },
+ "BG24_500": {
+  "atk": 3,
+  "health": 2,
+  "name": "Amber Guardian",
+  "tier": 3,
+  "tribe": "Dragon"
+ },
+ "BG37_051": {
+  "atk": 6,
+  "health": 4,
+  "name": "Underrot Infestor",
+  "tier": 4,
+  "tribe": "Aberration"
+ },
+ "BG37_019": {
+  "atk": 4,
+  "health": 4,
+  "name": "Hammer Hero",
+  "tier": 4,
+  "tribe": "Mech"
+ },
+ "BG26_817": {
+  "atk": 3,
+  "health": 2,
+  "name": "Blade Collector",
+  "tier": 4,
+  "tribe": "Pirate"
+ },
+ "BG37_012": {
+  "atk": 3,
+  "health": 5,
+  "name": "Twilight Traverser",
+  "tier": 4,
+  "tribe": "Dragon"
+ },
+ "BG37_323": {
+  "atk": 4,
+  "health": 8,
+  "name": "Ribbiting Magician",
+  "tier": 5,
+  "tribe": "Beast"
+ },
+ "BG37_034": {
+  "atk": 5,
+  "health": 7,
+  "name": "Voidtouched Geopriestess",
+  "tier": 5,
+  "tribe": "Quilboar"
+ },
+ "BG25_354": {
+  "atk": 1,
+  "health": 7,
+  "name": "Titus Rivendare",
+  "tier": 5,
+  "tribe": null
+ },
+ "BG37_011": {
+  "atk": 5,
+  "health": 7,
+  "name": "Scaled Sovereign",
+  "tier": 6,
+  "tribe": "Dragon"
+ },
+ "BG37_886": {
+  "atk": 7,
+  "health": 7,
+  "name": "Crafty Cookfire",
+  "tier": 4,
+  "tribe": "Elemental"
+ },
+ "BG26_810": {
+  "atk": 2,
+  "health": 5,
+  "name": "Gunpowder Courier",
+  "tier": 4,
+  "tribe": "Pirate"
+ },
+ "BG37_871": {
+  "atk": 5,
+  "health": 4,
+  "name": "Scaretaker",
+  "tier": 4,
+  "tribe": "Undead"
+ },
+ "BG22_402": {
+  "atk": 5,
+  "health": 5,
+  "name": "Mantid Queen",
+  "tier": 6,
+  "tribe": null
+ },
+ "BG31_871": {
+  "atk": 6,
+  "health": 2,
+  "name": "Batty Terrorguard",
+  "tier": 6,
+  "tribe": "Demon"
+ },
+ "BG37_049": {
+  "atk": 4,
+  "health": 9,
+  "name": "Tainted Tormentor",
+  "tier": 5,
+  "tribe": "Aberration"
+ },
+ "BG34_694": {
+  "atk": 5,
+  "health": 3,
+  "name": "Wintergrasp Ghoul",
+  "tier": 5,
+  "tribe": "Undead"
+ },
+ "BG37_006": {
+  "atk": 6,
+  "health": 5,
+  "name": "Nonchalant Napper",
+  "tier": 5,
+  "tribe": "Demon"
+ },
+ "BGS_018": {
+  "atk": 5,
+  "health": 5,
+  "name": "Goldrinn, the Great Wolf",
+  "tier": 6,
+  "tribe": "Beast"
+ },
+ "BG37_888": {
+  "atk": 6,
+  "health": 6,
+  "name": "Desert Duelist",
+  "tier": 6,
+  "tribe": "Elemental"
+ },
+ "BG33_885": {
+  "atk": 4,
+  "health": 9,
+  "name": "Sanguine Refiner",
+  "tier": 5,
+  "tribe": "Quilboar"
+ },
+ "BG35_883": {
+  "atk": 6,
+  "health": 6,
+  "name": "Balinda Stonehearth",
+  "tier": 6,
+  "tribe": null
+ },
+ "BG31_301": {
+  "atk": 5,
+  "health": 6,
+  "name": "Efficient Engineer",
+  "tier": 5,
+  "tribe": "Dragon"
+ },
+ "BG23_318": {
+  "atk": 6,
+  "health": 2,
+  "name": "Leeroy the Reckless",
+  "tier": 5,
+  "tribe": null
+ },
+ "BG33_809": {
+  "atk": 4,
+  "health": 1,
+  "name": "Divine Sparkbot",
+  "tier": 4,
+  "tribe": "Mech"
+ },
+ "BG26_802": {
+  "atk": 3,
+  "health": 6,
+  "name": "Banana Slamma",
+  "tier": 4,
+  "tribe": "Beast"
+ },
+ "BG37_312": {
+  "atk": 3,
+  "health": 5,
+  "name": "Temple Keeper",
+  "tier": 4,
+  "tribe": null
+ },
+ "BG37_510": {
+  "atk": 5,
+  "health": 11,
+  "name": "Merciless Warden",
+  "tier": 6,
+  "tribe": "Aberration"
+ },
+ "BG37_182": {
+  "atk": 3,
+  "health": 10,
+  "name": "Defense Mechanism",
+  "tier": 5,
+  "tribe": "Mech"
+ },
+ "BG36_704": {
+  "atk": 6,
+  "health": 9,
+  "name": "Shamanic Tidecaller",
+  "tier": 5,
+  "tribe": "Murloc"
+ },
+ "BG28_595": {
+  "atk": 8,
+  "health": 8,
+  "name": "Ignition Specialist",
+  "tier": 5,
+  "tribe": "Dragon"
+ },
+ "BG27_556": {
+  "atk": 4,
+  "health": 5,
+  "name": "Diremuck Forager",
+  "tier": 3,
+  "tribe": "Murloc"
+ },
+ "BG37_178": {
+  "atk": 6,
+  "health": 6,
+  "name": "Light Generator",
+  "tier": 6,
+  "tribe": "Mech"
+ },
+ "BG37_022": {
+  "atk": 4,
+  "health": 6,
+  "name": "Gorloc Gardener",
+  "tier": 5,
+  "tribe": "Murloc"
+ },
+ "BG29_813": {
+  "atk": 2,
+  "health": 3,
+  "name": "Persistent Poet",
+  "tier": 4,
+  "tribe": "Dragon"
+ },
+ "BG33_823": {
+  "atk": 4,
+  "health": 5,
+  "name": "Sky Admiral Rogers",
+  "tier": 6,
+  "tribe": "Pirate"
+ },
+ "BG37_038": {
+  "atk": 4,
+  "health": 7,
+  "name": "Brutal Bristlethorn",
+  "tier": 4,
+  "tribe": "Quilboar"
+ },
+ "BG37_016": {
+  "atk": 4,
+  "health": 4,
+  "name": "Effusive Dancer",
+  "tier": 4,
+  "tribe": "Elemental"
+ },
+ "BG37_033": {
+  "atk": 6,
+  "health": 6,
+  "name": "Freedom Fighter",
+  "tier": 5,
+  "tribe": "Pirate"
+ },
+ "BG37_173": {
+  "atk": 4,
+  "health": 8,
+  "name": "Surging Sanctifier",
+  "tier": 6,
+  "tribe": "Mech"
+ },
+ "BG22_403": {
+  "atk": 8,
+  "health": 5,
+  "name": "Young Murk-Eye",
+  "tier": 6,
+  "tribe": "Murloc"
+ },
+ "BG37_052": {
+  "atk": 4,
+  "health": 8,
+  "name": "Shambling Shadowfiend",
+  "tier": 5,
+  "tribe": "Aberration"
+ },
+ "BG23_017": {
+  "atk": 9,
+  "health": 4,
+  "name": "Sanguine Champion",
+  "tier": 6,
+  "tribe": "Quilboar"
+ },
+ "BG36_640": {
+  "atk": 6,
+  "health": 6,
+  "name": "Gatekeeper Amalgam",
+  "tier": 6,
+  "tribe": null
+ },
+ "BG36_854": {
+  "atk": 4,
+  "health": 1,
+  "name": "Rescue Bot",
+  "tier": 4,
+  "tribe": "Mech"
+ }
 }

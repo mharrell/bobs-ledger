@@ -925,5 +925,167 @@
     "note": "Golden a friendly minion — a golden body with no triple needed; per the golden rule it does NOT combine toward a triple."
    }
   ]
+ },
+ "EBG_Spell_014": {
+  "effects": [
+   {
+    "kind": "stats",
+    "atk": 4,
+    "hp": 0,
+    "note": "Give a minion +4 Attack"
+   }
+  ]
+ },
+ "BG37_891": {
+  "effects": [
+   {
+    "kind": "stats",
+    "atk": 3,
+    "hp": 3,
+    "note": "+3/+3; Elemental also gains Taunt"
+   }
+  ]
+ },
+ "BG28_814": {
+  "effects": [
+   {
+    "kind": "stats",
+    "atk": 3,
+    "hp": 3,
+    "recurring": true,
+    "note": "End of turn +3/+3 on a friendly minion"
+   }
+  ]
+ },
+ "BG37_892": {
+  "effects": [
+   {
+    "kind": "stats",
+    "atk": 4,
+    "hp": 4,
+    "note": "+4/+4; Elemental also gains Reborn"
+   }
+  ]
+ },
+ "BG37_900": {
+  "effects": [
+   {
+    "kind": "summon",
+    "atk": 1,
+    "hp": 1,
+    "n": 2,
+    "note": "Undead Deathrattle: two 1/1 Skeletons"
+   }
+  ]
+ },
+ "BG37_320": {
+  "effects": [
+   {
+    "kind": "stats",
+    "atk": 1,
+    "hp": 1,
+    "scope": "type",
+    "note": "Your Beasts +1/+1 this game"
+   }
+  ]
+ },
+ "BG37_893": {
+  "effects": [
+   {
+    "kind": "stats",
+    "atk": 5,
+    "hp": 5,
+    "note": "+5/+5; Elemental also gains Windfury"
+   }
+  ]
+ },
+ "BG33_817": {
+  "effects": [
+   {
+    "kind": "stats",
+    "atk": 4,
+    "hp": 0,
+    "scope": "all",
+    "note": "Divine Shield minions +4 Attack"
+   }
+  ]
+ },
+ "BG37_901": {
+  "effects": [
+   {
+    "kind": "utility",
+    "points": 4,
+    "note": "Cast two random Tavern spells at a minion"
+   }
+  ]
+ },
+ "BG37_894": {
+  "effects": [
+   {
+    "kind": "utility",
+    "points": 8,
+    "note": "Get all four Elemental Invocations"
+   }
+  ]
+ },
+ "BG37_890": {
+  "effects": [
+   {
+    "kind": "stats",
+    "atk": 6,
+    "hp": 6,
+    "note": "+6/+6; Elemental also gains Divine Shield"
+   }
+  ]
+ },
+ "BG37_311": {
+  "effects": [
+   {
+    "kind": "stats",
+    "atk": 2,
+    "hp": 2,
+    "scope": "type",
+    "recurring": true,
+    "note": "Dragons end of turn +2/+2"
+   }
+  ]
+ },
+ "BG31_896": {
+  "effects": [
+   {
+    "kind": "discover",
+    "points": 3,
+    "note": "Discover a Tier 7 minion"
+   }
+  ]
+ },
+ "BG34_272": {
+  "effects": [
+   {
+    "kind": "stats",
+    "atk": 3,
+    "hp": 3,
+    "scope": "all",
+    "note": "+3/+3, repeat per different friendly type"
+   }
+  ]
+ },
+ "BG28_507": {
+  "effects": [
+   {
+    "kind": "utility",
+    "points": 2,
+    "note": "Give a minion Divine Shield"
+   }
+  ]
+ },
+ "BG31_889": {
+  "effects": [
+   {
+    "kind": "utility",
+    "points": 2,
+    "note": "Start of Combat: left-most gains nearest enemy's stats"
+   }
+  ]
  }
 }
