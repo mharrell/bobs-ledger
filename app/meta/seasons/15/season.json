@@ -3,12 +3,12 @@
   "season": 15,
   "label": "Season 15 — Warped Empire",
   "patch": "37.2.1",
-  "started": null,
+  "started": "2026-12-01",
   "ended": null,
   "mechanics": [
     "timewarp"
   ],
-  "source": "forked from season 14",
+  "source": "hsreplay meta-periods 37.2.1 tavern_pool + hearthstonejson; tokens from parse_tokens.py",
   "created": "2026-12-09",
-  "notes": "Forked from season 14; content update in progress."
+  "notes": "Core pool imported: 250 minions, 74 tavern spells, 250 premium mappings, 66 tokens. Timewarp, heroes, comps/guides, rotations and the engines/effects pass are still pending; the season is NOT active."
 }

@@ -1,6 +1,20 @@
 [
  {
   "tier": 1,
+  "id": "BG_CFM_315",
+  "name": "Alleycat",
+  "cost": 3,
+  "tribe": "Beast",
+  "attack": 1,
+  "health": 1,
+  "mechanics": [
+   "BATTLECRY"
+  ],
+  "text": "Battlecry: Summon a 1/1 Cat.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 1,
   "id": "BG32_236",
   "name": "Aureate Laureate",
   "cost": 3,
@@ -11,7 +25,7 @@
    "DIVINE_SHIELD"
   ],
   "text": "Divine Shield\nThis minion is always Golden, but doesn't give a Triple Reward.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -20,28 +34,12 @@
   "cost": 3,
   "tribe": "Murloc",
   "attack": 2,
-  "health": 3,
+  "health": 2,
   "mechanics": [
    "BATTLECRY"
   ],
   "text": "Battlecry: Gain a random Bonus Keyword.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 1,
-  "id": "BG31_803",
-  "name": "Buzzing Vermin",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 1,
-  "health": 1,
-  "mechanics": [
-   "DEATHRATTLE",
-   "TAUNT"
-  ],
-  "text": "[x]Taunt\nDeathrattle: Summon a\n2/2 Beetle.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -56,7 +54,7 @@
    "DIVINE_SHIELD"
   ],
   "text": "[x]Divine Shield\nDeathrattle: Summon a\n1/1 Microbot.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -71,7 +69,21 @@
    "WINDFURY"
   ],
   "text": "Divine Shield\nWindfury",
-  "tribe_src": "log"
+  "tribe_src": "api"
+ },
+ {
+  "tier": 1,
+  "id": "BG37_238",
+  "name": "Cut-rate Crewman",
+  "cost": 3,
+  "tribe": "Pirate",
+  "attack": 2,
+  "health": 2,
+  "mechanics": [
+   "TAUNT"
+  ],
+  "text": "Taunt\nThis costs (2).",
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -85,22 +97,21 @@
    "BATTLECRY"
   ],
   "text": "[x]Battlecry: Give Elementals\nin the Tavern +1/+1\nthis game.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
-  "id": "BG36_921",
-  "name": "Fleeing Fugitive",
+  "id": "BG28_590",
+  "name": "Emerald Proto-Whelp",
   "cost": 3,
-  "tribe": "Naga",
-  "attack": 5,
-  "health": 2,
+  "tribe": "Dragon",
+  "attack": 0,
+  "health": 3,
   "mechanics": [
-   "TRIGGER_VISUAL"
+   "END_OF_TURN_TRIGGER"
   ],
-  "text": "Whenever you cast a spell on this, gain +1 Health.",
-  "tribe_src": "log"
+  "text": "At the end of your turn, gain +1/+1.",
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -115,35 +126,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Start of Combat: If this\nminion is in your hand,\nsummon a copy of it.",
-  "tribe_src": "log"
- },
- {
-  "tier": 1,
-  "id": "BG36_200",
-  "name": "Flittering Bat",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 1,
-  "health": 4,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "Rally: Summon a 1/1 Beast.",
-  "tribe_src": "log"
- },
- {
-  "tier": 1,
-  "id": "BG29_888",
-  "name": "Glim Guardian",
-  "cost": 3,
-  "tribe": "Dragon",
-  "attack": 1,
-  "health": 4,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "Rally: Gain +2 Attack.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -157,7 +140,7 @@
    "DEATHRATTLE"
   ],
   "text": "Deathrattle: Summon\ntwo 1/1 Skeletons.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -170,9 +153,8 @@
   "mechanics": [
    "BATTLECRY"
   ],
-  "text": "Battlecry: Give your Deity +2/+2.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "Battlecry: Give your\nDeity +2/+1.",
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -187,36 +169,21 @@
    "MAGNETIC"
   ],
   "text": "[x]Magnetic\nAt the end of your turn,\ngain +1 Health.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
-  "id": "BG23_000",
-  "name": "Mini-Myrmidon",
+  "id": "BG26_800",
+  "name": "Manasaber",
   "cost": 3,
-  "tribe": "Naga",
-  "attack": 1,
-  "health": 4,
+  "tribe": "Beast",
+  "attack": 4,
+  "health": 1,
   "mechanics": [
-   "BACON_SPELLCRAFT_ID",
-   "TRIGGER_VISUAL"
+   "DEATHRATTLE"
   ],
-  "text": "Spellcraft: Give a minion +2 Attack until next turn.",
-  "tribe_src": "log"
- },
- {
-  "tier": 1,
-  "id": "BGS_127",
-  "name": "Molten Rock",
-  "cost": 3,
-  "tribe": "Elemental",
-  "attack": 3,
-  "health": 3,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]After you play an\nElemental, gain\n+1 Health.",
-  "tribe_src": "log"
+  "text": "Deathrattle: Summon two 0/1 Cublings with Taunt.",
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -230,7 +197,22 @@
    "BATTLECRY"
   ],
   "text": "Battlecry: The next\nTavern spell you buy\ncosts (1) less.",
-  "tribe_src": "log"
+  "tribe_src": "api"
+ },
+ {
+  "tier": 1,
+  "id": "BG37_400",
+  "name": "Patron Gatherer",
+  "cost": 3,
+  "tribe": null,
+  "attack": 2,
+  "health": 3,
+  "mechanics": [
+   "BACON_MISSION",
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Mission: Fill your warband\nto give your minions\n+2/+1 permanently.",
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -244,7 +226,7 @@
    "BATTLECRY"
   ],
   "text": "Battlecry: Get 2\nBlood Gems.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -259,19 +241,7 @@
    "TAUNT"
   ],
   "text": "Taunt\nReborn",
-  "tribe_src": "log"
- },
- {
-  "tier": 1,
-  "id": "BG33_140",
-  "name": "River Skipper",
-  "cost": 3,
-  "tribe": "Murloc",
-  "attack": 1,
-  "health": 1,
-  "mechanics": [],
-  "text": "When you sell this, get a random Tier 1 minion.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -282,36 +252,11 @@
   "attack": 3,
   "health": 3,
   "mechanics": [
+   "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "Once this reaches 6 Attack, gain Divine Shield.",
-  "tribe_src": "log"
- },
- {
-  "tier": 1,
-  "id": "BG26_135",
-  "name": "Southsea Busker",
-  "cost": 3,
-  "tribe": "Pirate",
-  "attack": 3,
-  "health": 1,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "Battlecry: Gain\n1 Gold next turn.",
-  "tribe_src": "log"
- },
- {
-  "tier": 1,
-  "id": "BG36_345",
-  "name": "Suspicious Prisonguard",
-  "cost": 3,
-  "tribe": null,
-  "attack": 3,
-  "health": 3,
-  "mechanics": [],
-  "text": "Activate (1): Give another minion +3/+3.",
-  "tribe_src": null
+  "text": "[x]Mission: Once this reaches\n6 Attack, gain Divine\nShield permanently.",
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -325,7 +270,7 @@
    "BACON_RALLY"
   ],
   "text": "[x]Rally: This plays a Blood\nGem on itself.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -339,7 +284,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "After you play a Demon, deal 1 damage to your hero and gain +2/+2.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 1,
@@ -350,9 +295,23 @@
   "attack": 3,
   "health": 2,
   "mechanics": [],
-  "text": "When you sell this, get a 0/2 Tentacle with Taunt.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "When you sell this, get a 1/1 Tentacle.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 2,
+  "id": "BG37_314",
+  "name": "Ambitious Cannoneer",
+  "cost": 3,
+  "tribe": "Pirate",
+  "attack": 1,
+  "health": 7,
+  "mechanics": [
+   "BACON_MISSION",
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Mission: End your turn with\nthis at 7 Attack or higher\nto increase your maximum\nGold by 1.",
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -366,7 +325,23 @@
    "AURA"
   ],
   "text": "[x]Has +3/+2 for each other\nAncestral Automaton you've\nsummoned this game\n(wherever this is).",
-  "tribe_src": "log"
+  "tribe_src": "api"
+ },
+ {
+  "tier": 2,
+  "id": "BG_BOT_911",
+  "name": "Annoy-o-Module",
+  "cost": 3,
+  "tribe": "Mech",
+  "attack": 2,
+  "health": 4,
+  "mechanics": [
+   "DIVINE_SHIELD",
+   "MAGNETIC",
+   "TAUNT"
+  ],
+  "text": "Magnetic\nDivine Shield\nTaunt",
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -380,22 +355,7 @@
    "BATTLECRY"
   ],
   "text": "[x]Battlecry: Get a Lockbox.\nIf you already have one,\nit opens 1 turn sooner\ninstead.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG34_170t2",
-  "name": "Blue Volumizer",
-  "cost": 3,
-  "tribe": "Mech",
-  "attack": 1,
-  "health": 3,
-  "mechanics": [
-   "MAGNETIC"
-  ],
-  "text": "[x]Magnetic. The first time this is\nplayed or Magnetized, your\nVolumizers have +3 Health this\n     game (wherever they are).",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -407,63 +367,22 @@
   "health": 4,
   "mechanics": [],
   "text": "Activate (0): Discard a card to give your Deity +2/+2.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
-  "id": "BGS_034",
-  "name": "Bronze Warden",
-  "cost": 3,
-  "tribe": "Dragon",
-  "attack": 2,
-  "health": 1,
-  "mechanics": [
-   "DIVINE_SHIELD",
-   "REBORN"
-  ],
-  "text": "Divine Shield\nReborn",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG36_342",
-  "name": "Clever Castaway",
-  "cost": 3,
-  "tribe": "Pirate",
-  "attack": 2,
-  "health": 3,
-  "mechanics": [],
-  "text": "Activate (2): Discover a Tavern spell.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG31_320",
-  "name": "Crater Miner",
+  "id": "BG35_432",
+  "name": "Bristleback Bully",
   "cost": 3,
   "tribe": "Quilboar",
-  "attack": 2,
+  "attack": 3,
   "health": 2,
   "mechanics": [
-   "CHOOSE_ONE"
+   "DEATHRATTLE",
+   "TAUNT"
   ],
-  "text": "Choose One - Get 2 Blood Gems; or Get a Gem Day.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG36_360t3",
-  "name": "Dark Paradox",
-  "cost": 3,
-  "tribe": "All",
-  "attack": 6,
-  "health": 2,
-  "mechanics": [],
-  "text": "Whenever you play a card, gain +2 Health.",
-  "auto_added": "36.6.1 DB update (patch article + carddef id check)",
-  "tribe_src": "log"
+  "text": "[x]Taunt\nDeathrattle: Get a\nBlood Gem that also gives\na Quilboar Taunt.",
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -475,7 +394,7 @@
   "health": 4,
   "mechanics": [],
   "text": "Activate (2): Steal the highest-Attack minion in the Tavern.",
-  "tribe_src": null
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -490,36 +409,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Battlecry and Start of Combat: Give your\nother Dragons +1/+1.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG25_008",
-  "name": "Eternal Knight",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 4,
-  "health": 2,
-  "mechanics": [
-   "AURA",
-   "InvisibleDeathrattle"
-  ],
-  "text": "[x]Has +4/+2 for each friendly\nEternal Knight that died this\n  game (wherever this is).",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG34_140",
-  "name": "Expert Aviator",
-  "cost": 3,
-  "tribe": "Murloc",
-  "attack": 3,
-  "health": 4,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "[x]Rally: Summon the highest-\nAttack minion from your\n  hand for this combat only.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -531,37 +421,64 @@
   "health": 3,
   "mechanics": [],
   "text": "[x]When you sell this, give\nyour minions +1 Attack.\nImprove your future\nBallers.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
-  "id": "BG31_801",
-  "name": "Forest Rover",
+  "id": "BG30_103",
+  "name": "Free Travel Winner",
   "cost": 3,
-  "tribe": "Beast",
+  "tribe": null,
+  "attack": 2,
+  "health": 2,
+  "mechanics": [
+   "BACON_MISSION",
+   "TRIGGER_VISUAL"
+  ],
+  "text": "Mission: Once this minion survives combat, get a Triple Reward.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 2,
+  "id": "BG37_009",
+  "name": "Future Fighter",
+  "cost": 3,
+  "tribe": "Dragon",
+  "attack": 2,
+  "health": 2,
+  "mechanics": [
+   "END_OF_TURN_TRIGGER"
+  ],
+  "text": "At the end of your turn, reduce the cost of the next Battlecry minion you buy by (1).",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 2,
+  "id": "BG37_005",
+  "name": "Hardy Felhound",
+  "cost": 3,
+  "tribe": "Demon",
   "attack": 1,
-  "health": 1,
+  "health": 4,
   "mechanics": [
-   "BATTLECRY",
-   "DEATHRATTLE"
+   "KEYWORD_RESILIENT"
   ],
-  "text": "[x]Battlecry: Your Beetles\nhave +2/+1 this game.\nDeathrattle: Summon a\n2/2 Beetle.",
-  "tribe_src": "log"
+  "text": "Resilient",
+  "tribe_src": "api"
  },
  {
   "tier": 2,
-  "id": "BG34_170t3",
-  "name": "Green Volumizer",
+  "id": "BG37_031",
+  "name": "Hostile Haggler",
   "cost": 3,
-  "tribe": "Mech",
+  "tribe": "Pirate",
   "attack": 3,
-  "health": 3,
+  "health": 4,
   "mechanics": [
-   "MAGNETIC"
+   "TRIGGER_VISUAL"
   ],
-  "text": "[x]Magnetic. The first time this is\nplayed or Magnetized, your\nVolumizers have +1/+1 this\n     game (wherever they are).",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "At the start of your turn, reduce the cost of two random cards in the Tavern by (1).",
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -576,21 +493,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Start of Combat: For the rest of this combat, your Beasts have +1 Attack.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG32_237",
-  "name": "Intrepid Botanist",
-  "cost": 3,
-  "tribe": null,
-  "attack": 3,
-  "health": 4,
-  "mechanics": [
-   "CHOOSE_ONE"
-  ],
-  "text": "[x]Choose One - Your Tavern\nspells give an extra\n+1 Attack this game;\nor +1 Health.",
-  "tribe_src": null
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -604,33 +507,7 @@
    "BATTLECRY"
   ],
   "text": "Battlecry: Add a Fodder to your next 3 Refreshes.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG23_009",
-  "name": "Lava Lurker",
-  "cost": 3,
-  "tribe": "Naga",
-  "attack": 2,
-  "health": 5,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]The first Spellcraft spell\n played from hand on this\neach turn is permanent.\n(1 left!)",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG36_201",
-  "name": "Lurking Lionfish",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 3,
-  "health": 4,
-  "mechanics": [],
-  "text": "Activate (2): Choose a card in the Tavern. Replace it with a Fishbait for your left-most Beast to attack.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -644,50 +521,21 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Whenever you play or\nMagnetize a Mech,\ngive it +3/+1.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
-  "id": "BG32_170",
-  "name": "Metallic Hunter",
+  "id": "BG26_159",
+  "name": "Moon-Bacon Jazzer",
   "cost": 3,
-  "tribe": "Mech",
-  "attack": 4,
-  "health": 2,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "[x]Deathrattle: Get a\nPointy Arrow.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG23_357",
-  "name": "Mind Muck",
-  "cost": 3,
-  "tribe": "Demon",
-  "attack": 3,
-  "health": 2,
+  "tribe": "Quilboar",
+  "attack": 2,
+  "health": 3,
   "mechanics": [
    "BATTLECRY"
   ],
-  "text": "[x]Battlecry: Choose a friendly\nDemon. It consumes a\nminion in the Tavern\nto gain its stats.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG27_023",
-  "name": "Murcules",
-  "cost": 3,
-  "tribe": "Murloc",
-  "attack": 5,
-  "health": 3,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever this kills a minion, give a minion in your hand +3/+3.",
-  "tribe_src": "log",
-  "auto_added": "37.0.2 DB update (log-mined pool + hearthstonejson)"
+  "text": "[x]Battlecry: Your Blood\nGems give an extra\n+1 Health this game.",
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -701,21 +549,22 @@
    "BATTLECRY"
   ],
   "text": "[x]Battlecry: Your Undead\nhave +1 Attack this game\n(wherever they are).",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
-  "id": "BG27_002",
-  "name": "Oozeling Gladiator",
+  "id": "BG37_001",
+  "name": "Obsessive Artisan",
   "cost": 3,
   "tribe": null,
-  "attack": 2,
-  "health": 2,
+  "attack": 4,
+  "health": 4,
   "mechanics": [
-   "BATTLECRY"
+   "BACON_MISSION",
+   "TRIGGER_VISUAL"
   ],
-  "text": "Battlecry: Get two Slimy Shields that give\n+1/+1 and Taunt.",
-  "tribe_src": null
+  "text": "Mission: Buy 5 cards to Discover a Tier 4 minion. (5 left!)",
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -729,36 +578,21 @@
    "END_OF_TURN_TRIGGER"
   ],
   "text": "[x]When you sell this,\nDiscover a Tier 1 minion.\n(Improves each turn!)",
-  "tribe_src": null
+  "tribe_src": "api"
  },
  {
   "tier": 2,
-  "id": "BG33_430",
-  "name": "Prodigious Tusker",
+  "id": "BG37_041",
+  "name": "Patrolling Gargoyle",
   "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 2,
-  "health": 5,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever another friendly minion attacks, this plays a Blood Gem on it.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG34_170t",
-  "name": "Red Volumizer",
-  "cost": 3,
-  "tribe": "Mech",
+  "tribe": "Undead",
   "attack": 3,
-  "health": 1,
+  "health": 3,
   "mechanics": [
-   "MAGNETIC"
+   "BATTLECRY"
   ],
-  "text": "[x]Magnetic. The first time this is\nplayed or Magnetized, your\nVolumizers have +3 Attack this\n     game (wherever they are).",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "Battlecry: Get an Unholy Ritual.",
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -772,7 +606,7 @@
    "BACON_RALLY"
   ],
   "text": "Rally: Get a Blood Gem.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -787,7 +621,7 @@
    "REBORN"
   ],
   "text": "Reborn\nDeathrattle: Give a friendly Undead +1/+2.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -799,21 +633,33 @@
   "health": 3,
   "mechanics": [],
   "text": "[x]When you sell this,\nget a 3/3 Elemental.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
-  "id": "BG23_002",
-  "name": "Shell Collector",
+  "id": "BG19_010",
+  "name": "Sewer Rat",
   "cost": 3,
-  "tribe": "Naga",
-  "attack": 4,
-  "health": 3,
+  "tribe": "Beast",
+  "attack": 3,
+  "health": 2,
   "mechanics": [
-   "BATTLECRY"
+   "DEATHRATTLE"
   ],
-  "text": "Battlecry: Get a Tavern Coin.",
-  "tribe_src": "log"
+  "text": "[x]Deathrattle: Summon a\n2/3 Turtle with Taunt.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 2,
+  "id": "BG32_860",
+  "name": "Shoalfin Mystic",
+  "cost": 3,
+  "tribe": "Murloc",
+  "attack": 3,
+  "health": 3,
+  "mechanics": [],
+  "text": "[x]When you sell this,\nyour Tavern spells give an\n   extra +1/+1 this game.",
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -825,7 +671,7 @@
   "health": 4,
   "mechanics": [],
   "text": "[x]When you sell this, give\nyour minions +1 Health.\nImprove your future\nBallers.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -839,21 +685,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "After your hero takes damage, rewind it and give this +2 Health.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG32_235",
-  "name": "Surfing Sylvar",
-  "cost": 3,
-  "tribe": "Pirate",
-  "attack": 1,
-  "health": 2,
-  "mechanics": [
-   "END_OF_TURN_TRIGGER"
-  ],
-  "text": "[x]At the end of your turn, give\nadjacent minions +1 Attack.\nRepeat for each friendly\nGolden minion.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -865,7 +697,7 @@
   "health": 2,
   "mechanics": [],
   "text": "When you sell this,\nget a random Murloc.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -879,37 +711,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "This permanently keeps Bonus Keywords and stats gained in combat.",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG31_924",
-  "name": "Thaumaturgist",
-  "cost": 3,
-  "tribe": "Naga",
-  "attack": 1,
-  "health": 2,
-  "mechanics": [
-   "BACON_SPELLCRAFT_ID",
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]Spellcraft: Give a minion\n+1/+1 until next turn.\n(Improved by every 3 spells\n        you've cast this game!)",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG29_810",
-  "name": "Thousandth Paper Drake",
-  "cost": 3,
-  "tribe": "Dragon",
-  "attack": 2,
-  "health": 3,
-  "mechanics": [
-   "START_OF_COMBAT",
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]Start of Combat: Give\nyour left-most Dragon\n+1/+2 and Windfury.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -922,25 +724,8 @@
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "Deathrattle: Summon a 0/2 Tentacle with Taunt. Give your minions +1 Attack.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG36_101",
-  "name": "Unwilling Slacker",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 1,
-  "health": 1,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Get a random 1-Cost Tavern spell.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "auto_updated": "2026-10-01 tier 2->3 (log pool dump, 3 sessions, Data 36600/36601)",
-  "tribe_src": "log"
+  "text": "[x]Deathrattle: Summon a\n1/1 Tentacle. Give your\nminions +1 Attack.",
+  "tribe_src": "api"
  },
  {
   "tier": 2,
@@ -955,7 +740,33 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Taunt\nWhenever this takes damage, give a minion in your hand +2/+1.",
-  "tribe_src": "log"
+  "tribe_src": "api"
+ },
+ {
+  "tier": 2,
+  "id": "BG36_100",
+  "name": "Wandering Willbreaker",
+  "cost": 3,
+  "tribe": "Aberration",
+  "attack": 1,
+  "health": 3,
+  "mechanics": [],
+  "text": "When you sell this, get 2 random Tavern spells. When you cast one, discard the other.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 2,
+  "id": "BG37_325",
+  "name": "Young Mukla",
+  "cost": 3,
+  "tribe": "Beast",
+  "attack": 1,
+  "health": 1,
+  "mechanics": [
+   "BATTLECRY"
+  ],
+  "text": "Battlecry: Get 2 Tavern Dish Bananas.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -966,10 +777,8 @@
   "attack": 2,
   "health": 2,
   "mechanics": [],
-  "text": "Activate (0): Discard a card to get a random Tavern spell.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "auto_updated": "2026-10-01 stats 3/4->2/2 (log pool dump, Data=36601)",
-  "tribe_src": "log"
+  "text": "[x]Activate (0): Discard a\ncard to get a random\nTavern spell.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -984,7 +793,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Magnetic\nAt the start of your turn,\ngain 1 Gold.",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1000,52 +809,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Taunt\nStart of Combat: Give another\n friendly Dragon +2/+2\nand Divine Shield.",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG_BOT_911",
-  "name": "Annoy-o-Module",
-  "cost": 3,
-  "tribe": "Mech",
-  "attack": 2,
-  "health": 4,
-  "mechanics": [
-   "DIVINE_SHIELD",
-   "MAGNETIC",
-   "TAUNT"
-  ],
-  "text": "Magnetic\nDivine Shield\nTaunt",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG34_170",
-  "name": "Auto Accelerator",
-  "cost": 3,
-  "tribe": "Mech",
-  "attack": 3,
-  "health": 3,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "Battlecry: Get a random Magnetic Volumizer.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 3,
-  "id": "BG33_830",
-  "name": "Azsharan Cutlassier",
-  "cost": 3,
-  "tribe": "Pirate",
-  "attack": 6,
-  "health": 4,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "[x]Battlecry: Your Tavern\nspells give an extra\n+1 Attack this game.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1059,232 +823,38 @@
    "BACON_RALLY"
   ],
   "text": "Rally: Your Tavern spells give an extra +1 Health this game.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG36_507",
-  "name": "Breakout Mastermind",
-  "cost": 3,
-  "tribe": "Murloc",
-  "attack": 5,
-  "health": 5,
-  "mechanics": [],
-  "text": "Activate (2): Get a random Murloc.",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG34_683",
-  "name": "Briarback Drummer",
-  "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 5,
-  "health": 3,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "Battlecry: Get a Blood Gem Barrage.",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG30_125",
-  "name": "Cadaver Caretaker",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 3,
-  "health": 3,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Summon three 1/1 Skeletons.",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG36_360t6",
-  "name": "Dark Paradox",
-  "cost": 3,
-  "tribe": "All",
-  "attack": 4,
-  "health": 4,
-  "mechanics": [],
-  "text": "[x]Has +4/+4 for each\nBattlecry you've triggered\nthis game (wherever\nthis is).",
-  "auto_added": "36.6.1 DB update (patch article + carddef id check)",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG36_113",
-  "name": "Drifting Sacrifice",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 2,
-  "health": 1,
-  "mechanics": [
-   "REBORN",
-   "DEATHRATTLE"
-  ],
-  "text": "Reborn. Deathrattle: Give your Deity +2/+1.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG36_112",
-  "name": "Fetid Corroder",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 3,
-  "health": 3,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "Battlecry: Get a Sludge Corrosion.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG27_000",
-  "name": "Iron Groundskeeper",
-  "cost": 3,
-  "tribe": null,
-  "attack": 2,
-  "health": 2,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "Battlecry: Get 2 copies of Fortify.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": null
- },
- {
-  "tier": 3,
-  "id": "BG28_582",
-  "name": "Mangled Bandit",
-  "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 3,
-  "health": 3,
-  "mechanics": [],
-  "text": "Activate (0): Discard a card to get 3 Blood Gems.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG34_405",
-  "name": "Relentless Deflector",
+  "id": "BG37_180",
+  "name": "Bot Launcher",
   "cost": 3,
   "tribe": "Mech",
-  "attack": 5,
-  "health": 4,
+  "attack": 3,
+  "health": 1,
   "mechanics": [
-   "AURA",
-   "AVENGE"
-  ],
-  "text": "Has Taunt while this has Divine Shield. Avenge (3): Gain Divine Shield.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 3,
-  "id": "BG32_860",
-  "name": "Shoalfin Mystic",
-  "cost": 3,
-  "tribe": "Murloc",
-  "attack": 4,
-  "health": 4,
-  "mechanics": [],
-  "text": "[x]When you sell this,\nyour Tavern spells give an\n   extra +1/+1 this game.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 3,
-  "id": "BG36_108",
-  "name": "Vicious Mindslasher",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 1,
-  "health": 2,
-  "mechanics": [
+   "BACON_MISSION",
+   "DIVINE_SHIELD",
    "TRIGGER_VISUAL"
   ],
-  "text": "Whenever you cast a Tavern spell, give this and your Deity +1/+3.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "auto_updated": "2026-10-01 stats 3/1->1/2 (log pool dump, Data=36601)",
-  "tribe_src": "log"
- },
- {
-  "tier": 2,
-  "id": "BG36_100",
-  "name": "Wandering Willbreaker",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 1,
-  "health": 3,
-  "mechanics": [],
-  "text": "When you sell this, get 2 random Tavern spells. When you play one, discard the other.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "auto_updated": "2026-10-01 tier 3->2 (log pool dump, 4 sessions, Data 36600/36601)",
-  "tribe_src": "log"
+  "text": "[x]Divine Shield. Mission: Once\n5 friendly minions lose\nDivine Shield, get two random\n      Magnetic Mechs. (5 left!)",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BGFYM_011",
-  "name": "Y'Shaarj",
+  "id": "BG37_042",
+  "name": "Crypt Crawler",
   "cost": 3,
-  "tribe": "Aberration",
-  "attack": 1,
-  "health": 1,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deity. Deathrattle: Summon your first 2 Aberrations that died this combat with their maximum stats (except Deities).",
-  "auto_added": "36.6.1 DB update (patch article + carddef id check)",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BGFYM_000",
-  "name": "C'Thun",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 1,
-  "health": 1,
-  "mechanics": [],
-  "text": "Deity. After this awakens, give this minion's stats split amongst your other minions.",
-  "auto_added": "36.6.1 DB update (patch article + log entityName/cardId)",
-  "tribe_src": "article"
- },
- {
-  "tier": 3,
-  "id": "BG36_369",
-  "name": "Greedy Conniver",
-  "cost": 3,
-  "tribe": "Pirate",
-  "attack": 7,
-  "health": 7,
-  "mechanics": [],
-  "text": "If this is Golden when you sell it, Discover a Tier 7 minion.",
-  "auto_added": "36.6.1 DB update (patch article + log entityName/cardId)",
-  "auto_updated": "2026-10-01 tribe Aberration->Pirate (log pool dump, 2 sessions; article lists it under non-Aberration new minions \u2014 DB mis-encode)",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_508",
-  "name": "Cagey Conjurer",
-  "cost": 3,
-  "tribe": "Naga",
+  "tribe": "Undead",
   "attack": 5,
-  "health": 3,
-  "mechanics": [],
-  "text": "[x]Activate (1): Cast 2\nrandom Tavern spells\n  (targets this if possible).",
-  "tribe_src": "log"
+  "health": 6,
+  "mechanics": [
+   "BACON_MISSION",
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Mission: Once 18 friendly\nminions die, your Undead have\n+10 Attack this game, wherever\nthey are. (18 left!)",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1298,22 +868,7 @@
    "VENOMOUS"
   ],
   "text": "Venomous",
-  "tribe_src": null
- },
- {
-  "tier": 3,
-  "id": "BG23_004",
-  "name": "Deep-Sea Angler",
-  "cost": 3,
-  "tribe": "Naga",
-  "attack": 2,
-  "health": 3,
-  "mechanics": [
-   "BACON_SPELLCRAFT_ID",
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]Spellcraft: Give a minion\n+2/+6 and Taunt\nuntil next turn.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1328,21 +883,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Divine Shield\nWhenever you summon a Mech\nduring combat, gain +2 Attack\nand Divine Shield.",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG33_155",
-  "name": "Devout Hellcaller",
-  "cost": 3,
-  "tribe": "Demon",
-  "attack": 4,
-  "health": 4,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "After another friendly Demon deals damage, gain +2/+2 permanently.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1355,62 +896,149 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "Start of Combat: When you have space, summon the highest-Attack Murloc from your hand\nfor this combat only.",
-  "tribe_src": "log"
+  "text": "[x]Once you have space each\ncombat, summon the highest-\nAttack Murloc from your hand\nfor this combat only.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
   "id": "BG28_303",
   "name": "Disguised Graverobber",
   "cost": 3,
-  "tribe": null,
+  "tribe": "Undead",
   "attack": 4,
   "health": 4,
   "mechanics": [
    "BATTLECRY"
   ],
   "text": "Battlecry: Destroy a friendly Undead to get\na plain copy of it.",
-  "tribe_src": null
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG33_323",
-  "name": "Dustbone Devastator",
+  "id": "BG37_887",
+  "name": "Driftaway Djinni",
   "cost": 3,
-  "tribe": "Undead",
+  "tribe": "Elemental",
+  "attack": 6,
+  "health": 5,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "Whenever a friendly minion gains a Bonus Keyword, gain +3/+4.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG36_113",
+  "name": "Drifting Sacrifice",
+  "cost": 3,
+  "tribe": "Aberration",
   "attack": 2,
+  "health": 1,
+  "mechanics": [
+   "DEATHRATTLE",
+   "REBORN",
+   "TAUNT"
+  ],
+  "text": "[x]Taunt, Reborn\nDeathrattle: Give your\nDeity +2/+1.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG37_050",
+  "name": "Erupting Eyestalk",
+  "cost": 3,
+  "tribe": "Aberration",
+  "attack": 1,
   "health": 6,
   "mechanics": [
-   "BACON_RALLY"
+   "TRIGGER_VISUAL"
   ],
-  "text": "Rally: Your Undead have\n+1 Attack this game (wherever they are).",
-  "tribe_src": "log"
+  "text": "Whenever you summon an Aberration, give this and your Deity +2/+1.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG36_346",
-  "name": "Fruit Vendor",
+  "id": "BG37_512",
+  "name": "Faceless Necromancer",
   "cost": 3,
-  "tribe": null,
-  "attack": 3,
-  "health": 6,
-  "mechanics": [],
-  "text": "Activate (1): Get 2\nTavern Dish Bananas.",
-  "tribe_src": null
+  "tribe": "Aberration",
+  "attack": 5,
+  "health": 1,
+  "mechanics": [
+   "REBORN"
+  ],
+  "text": "[x]Reborn\nActivate (0): Discard a card to\ngive your left-most Aberration\nReborn until next turn.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG31_326",
-  "name": "Gem Rat",
+  "id": "BG30_123",
+  "name": "Fearless Foodie",
   "cost": 3,
   "tribe": "Quilboar",
+  "attack": 2,
+  "health": 4,
+  "mechanics": [
+   "CHOOSE_ONE"
+  ],
+  "text": "Choose One - Your Blood Gems give an extra +1/+1 this game; or Get 4 Blood Gems.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG37_326",
+  "name": "Flying Monkey",
+  "cost": 3,
+  "tribe": "Beast",
   "attack": 4,
   "health": 4,
   "mechanics": [
-   "END_OF_TURN_TRIGGER"
+   "DEATHRATTLE"
   ],
-  "text": "At the end of your turn,\nget a Gem Day.",
-  "tribe_src": "log"
+  "text": "Deathrattle: Get 2 Tavern Dish Bananas.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG37_870",
+  "name": "Graveyard Skulker",
+  "cost": 3,
+  "tribe": "Undead",
+  "attack": 5,
+  "health": 5,
+  "mechanics": [],
+  "text": "Activate (0): Destroy another friendly Undead to gain 2 Gold.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG37_322",
+  "name": "Great Wolf Cub",
+  "cost": 3,
+  "tribe": "Beast",
+  "attack": 4,
+  "health": 5,
+  "mechanics": [
+   "BATTLECRY"
+  ],
+  "text": "Battlecry: Get a Goldrinn's Blessing.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG37_863",
+  "name": "Greymist Infiltrator",
+  "cost": 3,
+  "tribe": "Murloc",
+  "attack": 4,
+  "health": 6,
+  "mechanics": [
+   "BACON_MISSION",
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Mission: Once this takes\n20 damage, get a Big\nBrann Play. (20 left!)",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1424,19 +1052,52 @@
    "DEATHRATTLE"
   ],
   "text": "Deathrattle: Summon a 2/1 Hand with Reborn.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG36_240",
-  "name": "Hired Mount",
+  "id": "BG37_008",
+  "name": "Imp-erial",
   "cost": 3,
-  "tribe": "Dragon",
-  "attack": 3,
+  "tribe": "Demon",
+  "attack": 4,
+  "health": 6,
+  "mechanics": [
+   "BACON_MISSION",
+   "KEYWORD_RESILIENT",
+   "TAUNT",
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Taunt, Resilient\nMission: Once this is attacked\n5 times, get a random\nGolden Demon. (5 left!)",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG32_237",
+  "name": "Intrepid Botanist",
+  "cost": 3,
+  "tribe": null,
+  "attack": 4,
   "health": 5,
-  "mechanics": [],
-  "text": "Activate (2): Get a random Chromadrake.",
-  "tribe_src": "log"
+  "mechanics": [
+   "CHOOSE_ONE"
+  ],
+  "text": "[x]Choose One - Your Tavern\nspells give an extra\n+2 Attack this game;\nor +2 Health.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG27_000",
+  "name": "Iron Groundskeeper",
+  "cost": 3,
+  "tribe": null,
+  "attack": 2,
+  "health": 2,
+  "mechanics": [
+   "BATTLECRY"
+  ],
+  "text": "Battlecry: Get 2 copies\nof Fortify.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1450,7 +1111,7 @@
    "DEATHRATTLE"
   ],
   "text": "[x]Deathrattle: Get a Lockbox.\nIf you already have one,\nit opens 1 turn sooner\ninstead.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1464,35 +1125,33 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Two Refreshes each turn cost Health instead of Gold. (2 left!)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG35_140",
-  "name": "Mama Mrrglton",
+  "id": "BG28_582",
+  "name": "Mangled Bandit",
   "cost": 3,
-  "tribe": "Murloc",
-  "attack": 4,
-  "health": 2,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "[x]Battlecry: Give your other\nMurlocs +3 Attack.\n(Improved by each Mrrglton\n    you played this game!)",
-  "tribe_src": "log"
+  "tribe": "Quilboar",
+  "attack": 3,
+  "health": 3,
+  "mechanics": [],
+  "text": "Activate (0): Discard a card to get 3 Blood Gems.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG31_843",
-  "name": "Meteorite Crasher",
+  "id": "BGS_078",
+  "name": "Monstrous Macaw",
   "cost": 3,
-  "tribe": "Elemental",
+  "tribe": "Beast",
   "attack": 4,
-  "health": 4,
+  "health": 3,
   "mechanics": [
-   "TRIGGER_VISUAL"
+   "BACON_RALLY"
   ],
-  "text": "After you sell an Elemental, gain +4/+4.",
-  "tribe_src": "log"
+  "text": "[x]Rally: Trigger your\nleft-most Deathrattle\n  (except this minion's).",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1506,40 +1165,42 @@
    "DEATHRATTLE"
   ],
   "text": "Deathrattle: Give a different friendly Undead Reborn.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG35_141",
-  "name": "Papa Mrrglton",
-  "cost": 3,
-  "tribe": "Murloc",
-  "attack": 2,
-  "health": 4,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "[x]Battlecry: Give your other\nMurlocs +3 Health.\n(Improved by each Mrrglton\n    you played this game!)",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG36_509",
-  "name": "Private Investigator",
+  "id": "BG25_032",
+  "name": "Peggy Sturdybone",
   "cost": 3,
   "tribe": "Pirate",
+  "attack": 2,
+  "health": 2,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Whenever a card is added to\nyour hand, give another\nfriendly Pirate +2/+2.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG26_160",
+  "name": "Prickly Piper",
+  "cost": 3,
+  "tribe": "Quilboar",
   "attack": 5,
-  "health": 6,
-  "mechanics": [],
-  "text": "Activate (1): Gain 2 Gold next turn.",
-  "tribe_src": "log"
+  "health": 1,
+  "mechanics": [
+   "DEATHRATTLE"
+  ],
+  "text": "[x]Deathrattle: Your Blood\nGems give an extra\n+1 Attack this game.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
   "id": "BG_DEEP_015",
   "name": "Prosthetic Hand",
   "cost": 3,
-  "tribe": "Mech/Undead",
+  "tribe": "Undead/Mech",
   "attack": 3,
   "health": 1,
   "mechanics": [
@@ -1547,78 +1208,61 @@
    "REBORN"
   ],
   "text": "Magnetic, Reborn\nCan Magnetize to\nMechs or Undead.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG36_854",
-  "name": "Rescue Bot",
+  "id": "BG37_018",
+  "name": "Prototype Builder",
   "cost": 3,
   "tribe": "Mech",
-  "attack": 2,
+  "attack": 1,
   "health": 1,
-  "mechanics": [
-   "DEATHRATTLE",
-   "TAUNT"
-  ],
-  "text": "[x]Taunt\nDeathrattle: Get a\nRepair Job.",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG29_816",
-  "name": "Roaring Recruiter",
-  "cost": 3,
-  "tribe": "Dragon",
-  "attack": 2,
-  "health": 8,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "Whenever another friendly Dragon attacks, give it +3/+1.",
-  "tribe_src": "log"
+  "text": "[x]Once you have space each\ncombat, summon an Ancestral\nAutomaton. Give it this\n   minion's Bonus Keywords.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG32_841",
-  "name": "Sand Swirler",
+  "id": "BG31_300",
+  "name": "Reverber Drake",
   "cost": 3,
-  "tribe": "Elemental",
-  "attack": 3,
+  "tribe": "Dragon",
+  "attack": 2,
   "health": 2,
   "mechanics": [
    "BATTLECRY"
   ],
-  "text": "[x]Battlecry: Your Elementals\ngive an extra +2 Attack\nthis game.",
-  "tribe_src": "log"
+  "text": "[x]Battlecry: Cast Echoing\nRoar on a friendly Dragon.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG36_330",
-  "name": "Sly Infiltrator",
+  "id": "BG37_232",
+  "name": "Ruthless Pursuer",
   "cost": 3,
-  "tribe": "Quilboar",
+  "tribe": "Pirate",
   "attack": 4,
-  "health": 5,
-  "mechanics": [
-   "CHOOSE_ONE"
-  ],
-  "text": "Choose One - Gain 2 free Refreshes; or Get 3 Blood Gems.",
-  "tribe_src": "log"
+  "health": 3,
+  "mechanics": [],
+  "text": "[x]When you sell this, Refresh\nthe Tavern with two extra\nBounties that cost (1).",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG25_806",
-  "name": "Sly Raptor",
+  "id": "BG37_521",
+  "name": "Sickly Ooze",
   "cost": 3,
-  "tribe": "Beast",
-  "attack": 1,
-  "health": 3,
+  "tribe": "Aberration",
+  "attack": 2,
+  "health": 4,
   "mechanics": [
-   "DEATHRATTLE"
+   "BACON_RALLY"
   ],
-  "text": "Deathrattle: Summon a random Beast. Set its stats to 6/6.",
-  "tribe_src": "log"
+  "text": "Rally: Get a Growing Ooze.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1632,21 +1276,48 @@
    "CHOOSE_ONE"
   ],
   "text": "[x]Choose One - Give a Beast\n+1/+1 and Reborn; or\n+4 Attack and Windfury.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG36_202",
-  "name": "Tasty Lobster",
+  "id": "BG37_862",
+  "name": "Squirky",
   "cost": 3,
-  "tribe": "Beast",
+  "tribe": "Murloc",
+  "attack": 4,
+  "health": 3,
+  "mechanics": [],
+  "text": "Activate (0): Choose a Tavern spell in your hand that gives stats. It gives an extra +3/+3.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG32_235",
+  "name": "Surfing Sylvar",
+  "cost": 3,
+  "tribe": "Pirate",
   "attack": 2,
-  "health": 1,
+  "health": 4,
   "mechanics": [
-   "DEATHRATTLE"
+   "END_OF_TURN_TRIGGER"
   ],
-  "text": "Deathrattle: Give a random friendly Beast +2/+1. Improve your future Tasty Lobsters.",
-  "tribe_src": "log"
+  "text": "[x]At the end of your turn, give\nadjacent minions +2 Attack.\nRepeat for each friendly\nGolden minion.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 3,
+  "id": "BG37_037",
+  "name": "Tenacious Thorn-witch",
+  "cost": 3,
+  "tribe": "Quilboar",
+  "attack": 3,
+  "health": 3,
+  "mechanics": [
+   "BACON_MISSION",
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Mission: Once 8 spells are\ncast on this, your Blood Gems\ngive an extra +2/+3\nthis game. (8 left!)",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1660,7 +1331,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Whenever you cast a\nTavern spell, give your\nminions +1 Attack.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1674,7 +1345,7 @@
    "DEATHRATTLE"
   ],
   "text": "Deathrattle: Add a Fodder to your next 3 Refreshes.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1685,24 +1356,25 @@
   "attack": 5,
   "health": 5,
   "mechanics": [
+   "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Once this deals 35 damage,\nget a Golden Touch.\n(35 left!)",
-  "tribe_src": "log"
+  "text": "[x]Mission: Once this deals\n35 damage, get a Golden\nTouch. (35 left!)",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
-  "id": "BG34_684",
-  "name": "Trench Fighter",
+  "id": "BG37_015",
+  "name": "Tsunami Surfer",
   "cost": 3,
-  "tribe": "Quilboar",
+  "tribe": "Elemental",
   "attack": 3,
   "health": 3,
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "At the end of your turn, get a Gem Confiscation.",
-  "tribe_src": "log"
+  "text": "[x]At the end of your turn,\nget a random Elemental\nInvocation.",
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1716,22 +1388,7 @@
    "DEATHRATTLE"
   ],
   "text": "[x]Deathrattle: After the Tavern\nis Refreshed this game,\ngive a random minion\nin it +4/+4.",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG23_007",
-  "name": "Waverider",
-  "cost": 3,
-  "tribe": "Naga",
-  "attack": 2,
-  "health": 6,
-  "mechanics": [
-   "BACON_SPELLCRAFT_ID",
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]Spellcraft: Give a minion\n+2/+2. If it's a Naga,\nalso give it Windfury\nuntil next turn.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 3,
@@ -1745,48 +1402,35 @@
    "TRIGGER_VISUAL"
   ],
   "text": "After this attacks and\nkills a minion, deal\nexcess damage to an adjacent enemy.",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG36_207",
-  "name": "Wolf Pup",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 3,
-  "health": 6,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "Rally: Give your other minions +4/+1.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BG35_921",
-  "name": "Abyssal Bruiser",
+  "id": "BG37_864",
+  "name": "Ambitious Recruit",
   "cost": 3,
-  "tribe": "Naga",
-  "attack": 2,
-  "health": 1,
-  "mechanics": [
-   "AURA",
-   "DIVINE_SHIELD"
-  ],
-  "text": "[x]Divine Shield\nHas +2/+1 for each\nTavern spell you've\ncast this game.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_181",
-  "name": "Air Baller",
-  "cost": 3,
-  "tribe": "Elemental",
+  "tribe": "Murloc",
   "attack": 6,
   "health": 6,
-  "mechanics": [],
-  "text": "When you sell this, give\nyour minions +2/+2.\nImprove your future\nBallers.",
-  "tribe_src": "log"
+  "mechanics": [
+   "BATTLECRY"
+  ],
+  "text": "[x]Battlecry: Give a minion in\nyour hand +6/+6.\n(Improved by Tavern spells\n  you've cast this turn!)",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG32_332",
+  "name": "Apprentice of Sefin",
+  "cost": 3,
+  "tribe": "Murloc",
+  "attack": 4,
+  "health": 4,
+  "mechanics": [
+   "END_OF_TURN_TRIGGER"
+  ],
+  "text": "At the end of your turn, gain +2/+2 and a random Bonus Keyword.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -1800,7 +1444,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]After your hero takes\ndamage, rewind it and\ngive minions in the Tavern\n+1/+2 this turn.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -1815,7 +1459,7 @@
    "MAGNETIC"
   ],
   "text": "[x]Magnetic\nDeathrattle: Summon an\n  Ancestral Automaton.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -1829,7 +1473,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]After you summon a\nBeast in combat,\ndouble its Attack.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -1843,7 +1487,7 @@
    "BACON_RALLY"
   ],
   "text": "[x]Rally: Get a random Bounty.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -1855,7 +1499,7 @@
   "health": 2,
   "mechanics": [],
   "text": "Also damages the enemies next to whomever this attacks.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -1870,7 +1514,7 @@
    "WINDFURY"
   ],
   "text": "Windfury\nRally: This plays a\nBlood Gem on all your\nother minions.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -1886,21 +1530,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Taunt\nStart of Combat: Deal 3 damage to all other minions.",
-  "tribe_src": null
- },
- {
-  "tier": 4,
-  "id": "BG36_331",
-  "name": "Bramble Tunneler",
-  "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 3,
-  "health": 6,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "Rally: Get a random Choose One card.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -1912,49 +1542,21 @@
   "health": 6,
   "mechanics": [],
   "text": "While this is in your hand, after you play a Murloc, gain +6/+6.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BG36_242",
-  "name": "Bronze Timewalker",
+  "id": "BG37_038",
+  "name": "Brutal Bristlethorn",
   "cost": 3,
-  "tribe": "Dragon",
+  "tribe": "Quilboar",
   "attack": 4,
-  "health": 5,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "Rally: Get a random Chromadrake.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_211",
-  "name": "Cage Gnawer",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 2,
   "health": 7,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "Whenever a friendly Beast attacks, give your Beasts +2/+1.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_760",
-  "name": "Captain Cookie",
-  "cost": 3,
-  "tribe": "Murloc/Pirate",
-  "attack": 5,
-  "health": 3,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Get a Chef's Choice.",
-  "tribe_src": "log"
+  "text": "[x]After you spend 5 Gold,\ngain a random Bonus\nKeyword until next turn.\n(5 left!)",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -1968,22 +1570,46 @@
    "BATTLECRY"
   ],
   "text": "Battlecry: Choose a friendly Mech. Discover a Mech to Magnetize to it.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BG34_171",
-  "name": "Conveyor Construct",
+  "id": "BG37_886",
+  "name": "Crafty Cookfire",
   "cost": 3,
-  "tribe": "Mech",
-  "attack": 5,
-  "health": 2,
+  "tribe": "Elemental",
+  "attack": 7,
+  "health": 7,
   "mechanics": [
-   "DEATHRATTLE"
+   "BACON_MISSION",
+   "TRIGGER_VISUAL"
   ],
-  "text": "Deathrattle: Get a random Magnetic Volumizer.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "[x]Mission: Once friendly\nminions gain Bonus Keywords\n8 times, get an Elemental of\nSurprise. (8 left!)",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG37_231",
+  "name": "Crooked Banker",
+  "cost": 3,
+  "tribe": "Pirate",
+  "attack": 5,
+  "health": 6,
+  "mechanics": [],
+  "text": "Activate (1): Reduce the cost of cards in the Tavern by (1).",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG37_321",
+  "name": "Cunning Chameleon",
+  "cost": 3,
+  "tribe": "Beast",
+  "attack": 9,
+  "health": 3,
+  "mechanics": [],
+  "text": "Activate (2): Discover a Deathrattle minion. Copy its Deathrattle until next turn.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -1997,35 +1623,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Whenever you discard a card, give this and your Deity +4/+4.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_360t5",
-  "name": "Dark Paradox",
-  "cost": 3,
-  "tribe": "All",
-  "attack": 2,
-  "health": 6,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "Rally: Get a random minion of your most common type.",
-  "auto_added": "36.6.1 DB update (patch article + carddef id check)",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_511",
-  "name": "Dead Bellringer",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 3,
-  "health": 6,
-  "mechanics": [],
-  "text": "Activate (1): Give a different friendly Undead Reborn. Then destroy it to gain +4/+4.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2040,21 +1638,38 @@
    "DEATHRATTLE"
   ],
   "text": "Battlecry and Deathrattle: Get a Deepwater Clan.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BG36_506",
-  "name": "Drone Duplicator",
+  "id": "BG33_809",
+  "name": "Divine Sparkbot",
   "cost": 3,
   "tribe": "Mech",
-  "attack": 5,
-  "health": 2,
+  "attack": 4,
+  "health": 1,
   "mechanics": [
-   "DIVINE_SHIELD"
+   "DEATHRATTLE",
+   "DIVINE_SHIELD",
+   "TAUNT"
   ],
-  "text": "Divine Shield. Activate (1): The next Magnzetization to this minion this turn happens an extra time.",
-  "tribe_src": "log"
+  "text": "Taunt, Divine Shield Deathrattle: Get a Sanctify.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG37_016",
+  "name": "Effusive Dancer",
+  "cost": 3,
+  "tribe": "Elemental",
+  "attack": 4,
+  "health": 4,
+  "mechanics": [
+   "BATTLECRY",
+   "DEATHRATTLE"
+  ],
+  "text": "Battlecry and Deathrattle: Get a random Elemental Invocation.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2068,7 +1683,7 @@
    "BATTLECRY"
   ],
   "text": "[x]Battlecry: After the Tavern\nis Refreshed this game,\ngive a random minion\nin it +10/+10.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2083,21 +1698,7 @@
    "MAGNETIC"
   ],
   "text": "Magnetic\nYour Tavern spells give\nan extra +1/+1.",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG30_123",
-  "name": "Fearless Foodie",
-  "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 2,
-  "health": 4,
-  "mechanics": [
-   "CHOOSE_ONE"
-  ],
-  "text": "Choose One - Your Blood Gems give an extra +1/+1 this game; or Get 4 Blood Gems.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2108,51 +1709,22 @@
   "attack": 4,
   "health": 2,
   "mechanics": [],
-  "text": "When you sell this, get 2 random Aberrations. When you play one, discard the other.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "[x]When you sell this, get 2\nrandom Aberrations.\nWhen you play one,\ndiscard the other.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
   "id": "BG34_500",
   "name": "Flaming Enforcer",
   "cost": 3,
-  "tribe": "Demon/Elemental",
+  "tribe": "Elemental/Demon",
   "attack": 4,
   "health": 5,
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
   "text": "[x]At the end of your turn,\nconsume the highest-Health\nminion in the Tavern to\ngain its stats.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG32_880",
-  "name": "Friendly Geist",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 6,
-  "health": 3,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "[x]Deathrattle: Your Tavern\nspells give an extra\n+1 Attack this game.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_764",
-  "name": "Gearfin",
-  "cost": 3,
-  "tribe": "Mech/Murloc",
-  "attack": 6,
-  "health": 5,
-  "mechanics": [
-   "END_OF_TURN_TRIGGER"
-  ],
-  "text": "At the end of your turn, get two 1-Cost Tavern spells.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2167,36 +1739,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Divine Shield. Whenever a\nBlood Gem is played on this,\nthis plays a Blood Gem on a\n  different friendly minion.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 4,
-  "id": "BG36_853",
-  "name": "Glambot",
-  "cost": 3,
-  "tribe": "Mech",
-  "attack": 5,
-  "health": 5,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]Whenever you cast a spell\non a Mech, Magnetize a\n5/5 Satellite to it.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG32_842",
-  "name": "Glowing Cinder",
-  "cost": 3,
-  "tribe": "Elemental",
-  "attack": 4,
-  "health": 1,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "[x]Deathrattle: Your\nElementals give an extra\n+2 Health this game.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2212,8 +1755,21 @@
    "TAUNT"
   ],
   "text": "Taunt\nBattlecry and Deathrattle: Get a Seafood Stew.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG37_327",
+  "name": "Great Direwolf",
+  "cost": 3,
+  "tribe": "Beast",
+  "attack": 6,
+  "health": 6,
+  "mechanics": [
+   "BACON_RALLY"
+  ],
+  "text": "Rally: Get a Goldrinn's Blessing.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2222,12 +1778,26 @@
   "cost": 3,
   "tribe": "Pirate",
   "attack": 2,
-  "health": 6,
+  "health": 5,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Whenever you spend 5 Gold,\ngive your Pirates +2 Attack.\n(5 Gold left!)",
-  "tribe_src": "log"
+  "text": "[x]Whenever you spend 5 Gold,\ngive your Pirates +3/+1.\n(5 Gold left!)",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG37_019",
+  "name": "Hammer Hero",
+  "cost": 3,
+  "tribe": "Mech",
+  "attack": 4,
+  "health": 4,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]After a friendly minion loses\nDivine Shield, give your\nminions +1/+1. After you\n       Magnetize, improve this.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2241,7 +1811,7 @@
    "BACON_RALLY"
   ],
   "text": "Rally: Get a random Beast.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2256,69 +1826,7 @@
    "STEALTH"
   ],
   "text": "Stealth\nRally: Gain the target's Attack.",
-  "tribe_src": null
- },
- {
-  "tier": 4,
-  "id": "BG36_372",
-  "name": "Holy Vanguard",
-  "cost": 3,
-  "tribe": null,
-  "attack": 10,
-  "health": 10,
-  "mechanics": [
-   "DIVINE_SHIELD"
-  ],
-  "text": "Divine Shield. Has +15/+15 while you have 15 or less Health.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "auto_updated": "2026-10-01 stats 5/5->10/10 (log pool dump, Data=36601)",
-  "tribe_src": null
- },
- {
-  "tier": 5,
-  "id": "BG30_121",
-  "name": "Hot-Air Surveyor",
-  "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 3,
-  "health": 7,
-  "mechanics": [
-   "AURA"
-  ],
-  "text": "Blood Gems played\nfrom your hand cast an extra time.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG32_341",
-  "name": "Humon'gozz",
-  "cost": 3,
-  "tribe": null,
-  "attack": 5,
-  "health": 5,
-  "mechanics": [
-   "AURA",
-   "DIVINE_SHIELD"
-  ],
-  "text": "[x]Divine Shield\nYour Tavern spells give\nan extra +1/+2.",
-  "tribe_src": null
- },
- {
-  "tier": 4,
-  "id": "BG31_812",
-  "name": "Ichoron the Protector",
-  "cost": 3,
-  "tribe": "Elemental",
-  "attack": 3,
-  "health": 1,
-  "mechanics": [
-   "DIVINE_SHIELD",
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Divine Shield\nWhenever you play an Elemental, give it Divine Shield until next turn.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2332,7 +1840,7 @@
    "DEATHRATTLE"
   ],
   "text": "Deathrattle: Get a Methodical Madness.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2346,47 +1854,7 @@
    "BATTLECRY"
   ],
   "text": "[x]Battlecry: Discover a\nDemon. Deal damage to\n   your hero equal to its Tier.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_701",
-  "name": "Kelp Keeper",
-  "cost": 3,
-  "tribe": "Murloc",
-  "attack": 5,
-  "health": 5,
-  "mechanics": [],
-  "text": "Activate (1): Trigger a friendly minion's Battlecry.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG35_881",
-  "name": "Leyline Surfacer",
-  "cost": 3,
-  "tribe": "Elemental",
-  "attack": 4,
-  "health": 6,
-  "mechanics": [
-   "BATTLECRY",
-   "DEATHRATTLE"
-  ],
-  "text": "Battlecry and Deathrattle: Get an Arcane Absorption.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_180",
-  "name": "Living Prison",
-  "cost": 3,
-  "tribe": "Elemental",
-  "attack": 4,
-  "health": 5,
-  "mechanics": [],
-  "text": "Activate (1): Gain the stats of the next minion you buy this turn.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2395,26 +1863,12 @@
   "cost": 3,
   "tribe": "Pirate",
   "attack": 3,
-  "health": 2,
+  "health": 4,
   "mechanics": [
    "BATTLECRY"
   ],
-  "text": "[x]Battlecry: Give a Pirate\n+1 Health. (Improved by\neach Gold you spent\nthis turn!)",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_524",
-  "name": "Maritime Extortionist",
-  "cost": 3,
-  "tribe": "Pirate",
-  "attack": 7,
-  "health": 7,
-  "mechanics": [
-   "AURA"
-  ],
-  "text": "[x]Has +7/+7 for each\nGolden minion you've\nplayed this game\n(wherever this is).",
-  "tribe_src": "log"
+  "text": "[x]Battlecry: Give a Pirate\n+2 Health. (Improved by\neach Gold you spent\nthis turn!)",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2428,7 +1882,7 @@
    "BATTLECRY"
   ],
   "text": "Battlecry: Destroy a friendly Undead to Discover an Undead.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2439,55 +1893,36 @@
   "attack": 6,
   "health": 2,
   "mechanics": [],
-  "text": "Activate (0): Discard a card to get a random Aberration.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "Activate (0): Discard a\ncard to get a random\nAberration.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BG27_080",
-  "name": "Motley Phalanx",
+  "id": "BG37_110",
+  "name": "Ossifier",
   "cost": 3,
-  "tribe": "All",
-  "attack": 3,
+  "tribe": "Undead",
+  "attack": 4,
+  "health": 4,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Whenever you cast a spell\non this, summon a 1/1\nSkeleton. (3 times\nper turn.)",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG37_007",
+  "name": "Pain Promoter",
+  "cost": 3,
+  "tribe": "Demon",
+  "attack": 6,
   "health": 3,
   "mechanics": [
-   "DEATHRATTLE",
-   "TAUNT"
+   "AURA"
   ],
-  "text": "[x]Taunt\nDeathrattle: Give a friendly\nminion of each type\n  +3/+3 permanently.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_115",
-  "name": "Nightmare Corroder",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 4,
-  "health": 5,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Get a Sludge Corrosion.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "auto_updated": "2026-10-01 stats 7/4->4/5 (log pool dump, Data=36601)",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_114",
-  "name": "Parasitic Fleshling",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 4,
-  "health": 6,
-  "mechanics": [
-   "END_OF_TURN_TRIGGER"
-  ],
-  "text": "At the end of your turn, give your left-most minion +2/+2. (Improved by each card you've discarded this game!)",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "Has +1/+2 for each damage your hero has taken this game (wherever this is).",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2502,7 +1937,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Divine Shield. Adjacent\nDragons permanently keep\nBonus Keywords and stats\ngained in combat.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2516,50 +1951,51 @@
    "DEATHRATTLE"
   ],
   "text": "[x]Deathrattle: Your Undead have\n+2 Attack this game, wherever\nthey are. (+4 if triggered\noutside combat!)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BG34_682",
-  "name": "Razorfen Flapper",
+  "id": "BG35_433",
+  "name": "Redtusk Thornraiser",
   "cost": 3,
   "tribe": "Quilboar",
-  "attack": 6,
-  "health": 2,
+  "attack": 3,
+  "health": 7,
   "mechanics": [
-   "DEATHRATTLE"
+   "END_OF_TURN_TRIGGER"
   ],
-  "text": "Deathrattle: Get a Blood Gem Barrage.",
-  "tribe_src": "log"
+  "text": "At the end of your turn, get a Blood Gem that also gives a Quilboar Reborn.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BGS_116",
-  "name": "Refreshing Anomaly",
+  "id": "BG23_016",
+  "name": "Reef Explorer",
   "cost": 3,
-  "tribe": "Elemental",
-  "attack": 4,
-  "health": 5,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "[x]Battlecry: Gain 2\nfree Refreshes.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG33_319",
-  "name": "Rimescale Priestess",
-  "cost": 3,
-  "tribe": "Naga",
+  "tribe": null,
   "attack": 3,
   "health": 3,
   "mechanics": [
-   "BACON_SPELLCRAFT_ID",
-   "TRIGGER_VISUAL"
+   "BATTLECRY"
   ],
-  "text": "Spellcraft: Get a random Tavern spell that gives stats.",
-  "tribe_src": "log"
+  "text": "Battlecry: Discover a minion of a type you don't control.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG36_854",
+  "name": "Rescue Bot",
+  "cost": 3,
+  "tribe": "Mech",
+  "attack": 4,
+  "health": 1,
+  "mechanics": [
+   "BATTLECRY",
+   "DEATHRATTLE",
+   "TAUNT"
+  ],
+  "text": "[x]Taunt\nBattlecry and Deathrattle:\nGet a Repair Job.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2574,36 +2010,48 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Start of Combat: Cast Shiny Ring twice.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BG36_362",
-  "name": "Sacrificial Wrathguard",
+  "id": "BG37_039",
+  "name": "Saronite Colossus",
+  "cost": 3,
+  "tribe": "Undead",
+  "attack": 4,
+  "health": 6,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Whenever you would summon\nan excess minion, give your\nhighest-Health minion\n+10/+10.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG37_871",
+  "name": "Scaretaker",
+  "cost": 3,
+  "tribe": "Undead",
+  "attack": 5,
+  "health": 4,
+  "mechanics": [],
+  "text": "Activate (1): Cast Unholy Ritual on another Undead.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG32_891",
+  "name": "Shadowdancer",
   "cost": 3,
   "tribe": "Demon",
-  "attack": 6,
+  "attack": 4,
   "health": 3,
   "mechanics": [
-   "DEATHRATTLE"
+   "DEATHRATTLE",
+   "TAUNT"
   ],
-  "text": "[x]Deathrattle: Give minions in\nthe Tavern +2/+1 this\ngame. Activate (1):\nImprove this.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG34_925",
-  "name": "Seafloor Recruiter",
-  "cost": 3,
-  "tribe": "Naga",
-  "attack": 3,
-  "health": 5,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "Rally: Cast Chef's Choice on the minion to the right.",
-  "tribe_src": "log"
+  "text": "[x]Taunt\nDeathrattle: Get a Staff\nof Enrichment.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2618,58 +2066,8 @@
    "DIVINE_SHIELD",
    "WINDFURY"
   ],
-  "text": "[x]Divine Shield, Windfury\nRally: Remove Reborn and\n Taunt from the target.",
-  "tribe_src": null
- },
- {
-  "tier": 4,
-  "id": "BG36_243",
-  "name": "Sky-hatch Runaway",
-  "cost": 3,
-  "tribe": "Dragon",
-  "attack": 4,
-  "health": 7,
-  "mechanics": [],
-  "text": "Activate (1): Trigger a friendly minion's Rally.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_332",
-  "name": "Snare Trapper",
-  "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 4,
-  "health": 4,
-  "mechanics": [
-   "CHOOSE_ONE"
-  ],
-  "text": "Choose One - Get a random Quilboar; or Increase your maximum Gold by 1.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_206",
-  "name": "Snarky Shark",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 4,
-  "health": 5,
-  "mechanics": [],
-  "text": "When you sell this, Refresh the Tavern with a Fishbait. Your left-most Beast attacks it.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_503",
-  "name": "Soulkeeping Jailer",
-  "cost": 3,
-  "tribe": "Demon",
-  "attack": 3,
-  "health": 5,
-  "mechanics": [],
-  "text": "Activate (2): Your Demons each consume a random minion in the Tavern to gain its stats.",
-  "tribe_src": "log"
+  "text": "Divine Shield, Windfury\nRally: Remove all\nBonus Keywords from the target.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2683,21 +2081,34 @@
    "BATTLECRY"
   ],
   "text": "Battlecry: Get a random Elemental.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BG31_327",
-  "name": "Thorned Trailblazer",
+  "id": "BG37_312",
+  "name": "Temple Keeper",
   "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 4,
+  "tribe": null,
+  "attack": 3,
   "health": 5,
+  "mechanics": [],
+  "text": "[x]Activate (0): Give\nanother minion 2 random\nBonus Keywords until\nnext turn.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG37_304",
+  "name": "Timeless Mount",
+  "cost": 3,
+  "tribe": "Dragon",
+  "attack": 4,
+  "health": 6,
   "mechanics": [
-   "TRIGGER_VISUAL"
+   "BACON_RALLY",
+   "DEATHRATTLE"
   ],
-  "text": "One Choose One card each turn has both effects combined. (1 left!)",
-  "tribe_src": "log"
+  "text": "Deathrattle and Rally:\nGet an Echoing Roar.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
@@ -2709,35 +2120,63 @@
   "health": 6,
   "mechanics": [],
   "text": "If you lost your last combat, this minion sells for 5 Gold.",
-  "tribe_src": null
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BG36_703",
-  "name": "Twilight Tidehunter",
+  "id": "BG37_012",
+  "name": "Twilight Traverser",
   "cost": 3,
-  "tribe": "Murloc",
+  "tribe": "Dragon",
   "attack": 3,
-  "health": 7,
+  "health": 5,
   "mechanics": [
-   "TRIGGER_VISUAL"
+   "END_OF_TURN_TRIGGER"
   ],
-  "text": "Whenever you cast a spell on this, give the left-most minion in your hand +9/+9.",
-  "tribe_src": "log"
+  "text": "At the end of your turn, get a random Chromadrake.",
+  "tribe_src": "api"
  },
  {
   "tier": 4,
-  "id": "BG26_505",
-  "name": "Zesty Shaker",
+  "id": "BG37_330",
+  "name": "U'cha the Mighty",
   "cost": 3,
-  "tribe": "Naga",
+  "tribe": "Beast",
+  "attack": 4,
+  "health": 4,
+  "mechanics": [
+   "DEATHRATTLE"
+  ],
+  "text": "[x]Deathrattle: Summon a\n2/2 Monkey. (Improved\nby each Tavern spell you've\ncast this game!)",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG37_051",
+  "name": "Underrot Infestor",
+  "cost": 3,
+  "tribe": "Aberration",
   "attack": 6,
+  "health": 4,
+  "mechanics": [
+   "DEATHRATTLE"
+  ],
+  "text": "[x]Deathrattle: Summon two\n1/1 Tentacles. Give them\nthis minion's Attack.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG37_054",
+  "name": "Vindictive Preacher",
+  "cost": 3,
+  "tribe": "Aberration",
+  "attack": 2,
   "health": 7,
   "mechanics": [
-   "TRIGGER_VISUAL"
+   "AVENGE"
   ],
-  "text": "[x]Once per turn, when a\nSpellcraft spell is played on\n this, get a new copy of it.",
-  "tribe_src": "log"
+  "text": "Avenge (3): Give your Deity +7/+7.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -2751,36 +2190,21 @@
    "TRIGGER_VISUAL"
   ],
   "text": "After you spend 7 Gold, cast Easterly Winds.\n(7 left!)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG36_514",
-  "name": "Barrier Banshee",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 7,
-  "health": 7,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "After a friendly minion is Reborn, gain Divine Shield and +7/+7.",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG33_318",
-  "name": "Bile Spitter",
+  "id": "BG37_023",
+  "name": "Bloodfin Scholar",
   "cost": 3,
   "tribe": "Murloc",
-  "attack": 1,
-  "health": 10,
+  "attack": 6,
+  "health": 8,
   "mechanics": [
-   "BACON_RALLY",
-   "VENOMOUS"
+   "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]Venomous\nRally: Give another friendly\nMurloc Venomous.",
-  "tribe_src": "log"
+  "text": "[x]At the end of your turn, cast a\ncopy of the left-most Tavern\nspell in your hand (targets\nthis if possible).",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -2794,36 +2218,7 @@
    "AURA"
   ],
   "text": "Your Battlecries trigger twice.",
-  "tribe_src": null
- },
- {
-  "tier": 5,
-  "id": "BG35_123",
-  "name": "Cataclysmic Harbinger",
-  "cost": 3,
-  "tribe": null,
-  "attack": 6,
-  "health": 10,
-  "mechanics": [
-   "END_OF_TURN_TRIGGER"
-  ],
-  "text": "[x]At the end of your turn,\nget a copy of the last\nTavern spell you cast.",
-  "tribe_src": null
- },
- {
-  "tier": 5,
-  "id": "BG28_741",
-  "name": "Charging Czarina",
-  "cost": 3,
-  "tribe": "Mech",
-  "attack": 4,
-  "health": 1,
-  "mechanics": [
-   "DIVINE_SHIELD",
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]Divine Shield\nWhenever you cast a Tavern\nspell, give your minions with\n   Divine Shield +4 Attack.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -2839,94 +2234,36 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Divine Shield\nStart of Combat: Gain the\nAttack of the highest-Attack\nminion in your hand.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG35_142",
-  "name": "Cousin Errgl",
+  "id": "BG37_035",
+  "name": "Dauntless Adventurer",
   "cost": 3,
-  "tribe": "Murloc",
-  "attack": 5,
-  "health": 5,
-  "mechanics": [
-   "END_OF_TURN_TRIGGER"
-  ],
-  "text": "[x]At the end of your turn,\nget a Mama Mrrglton or a\nPapa Mrrglton.",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG26_162",
-  "name": "Dancing Barnstormer",
-  "cost": 3,
-  "tribe": "Elemental",
+  "tribe": "Quilboar",
   "attack": 4,
   "health": 4,
   "mechanics": [
-   "BATTLECRY",
-   "DEATHRATTLE"
+   "BATTLECRY"
   ],
-  "text": "[x]Battlecry and Deathrattle:\nGive Elementals in the\nTavern +8/+8 this\ngame.",
-  "tribe_src": "log"
+  "text": "[x]Battlecry: This plays 2 Blood\nGems on a friendly Quilboar.\n(Improved by each different Bonus\nKeyword in your warband!)",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG36_360t4",
-  "name": "Dark Paradox",
+  "id": "BG37_182",
+  "name": "Defense Mechanism",
   "cost": 3,
-  "tribe": "All",
-  "attack": 8,
-  "health": 4,
+  "tribe": "Mech",
+  "attack": 3,
+  "health": 10,
   "mechanics": [
-   "DIVINE_SHIELD"
-  ],
-  "text": "Divine Shield. This minion's Divine Shield takes 3 hits to break.",
-  "auto_added": "36.6.1 DB update (patch article + carddef id check)",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG31_920",
-  "name": "Darkcrest Strategist",
-  "cost": 3,
-  "tribe": "Naga",
-  "attack": 4,
-  "health": 5,
-  "mechanics": [
-   "END_OF_TURN_TRIGGER",
-   "BACON_SPELLCRAFT_ID",
+   "TAUNT",
    "TRIGGER_VISUAL"
   ],
-  "text": "Spellcraft: Get a random Tier 1 Naga. (Improves each turn!)",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG36_102",
-  "name": "De-volition-ist",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 4,
-  "health": 8,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "After this attacks, deal damage equal to this minion's Attack to the highest-Health enemy minion.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG36_621",
-  "name": "Deft Deserter",
-  "cost": 3,
-  "tribe": "Demon",
-  "attack": 8,
-  "health": 8,
-  "mechanics": [],
-  "text": "Activate (1): Give all minions in the Tavern +8/+8 and Taunt, Divine Shield, or Windfury.",
-  "tribe_src": "log"
+  "text": "[x]Taunt\nWhenever this is attacked,\ngive a different friendly\nminion Divine Shield.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -2934,13 +2271,13 @@
   "name": "Devilish Distractor",
   "cost": 3,
   "tribe": "Demon",
-  "attack": 4,
-  "health": 7,
+  "attack": 5,
+  "health": 8,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "Whenever you cast a spell on this, give minions in the Tavern +2/+2 this game.",
-  "tribe_src": "log"
+  "text": "Whenever you cast a spell on this, give minions in the Tavern +1/+1 this game.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -2955,7 +2292,7 @@
    "DEATHRATTLE"
   ],
   "text": "Battlecry and Deathrattle: Get a random Chromadrake.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -2969,129 +2306,54 @@
    "AURA"
   ],
   "text": "Your end of turn effects trigger twice.",
-  "tribe_src": null
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG32_324",
-  "name": "Drustfallen Butcher",
+  "id": "BG32_892",
+  "name": "Dream Inquisitor",
   "cost": 3,
-  "tribe": "Undead",
-  "attack": 2,
-  "health": 7,
-  "mechanics": [
-   "AVENGE"
-  ],
-  "text": "Avenge (3): Get a Butchering.",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG31_824",
-  "name": "Dual-Wield Corsair",
-  "cost": 3,
-  "tribe": "Pirate",
-  "attack": 4,
-  "health": 5,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]Whenever you spend 5 Gold,\ngive two friendly Pirates\n+4/+5. (5 Gold left!)",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG32_231",
-  "name": "Elite Navigator",
-  "cost": 3,
-  "tribe": "Pirate",
+  "tribe": "Demon",
   "attack": 5,
   "health": 5,
   "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "Battlecry: Make a friendly Pirate from Tier 4 or below Golden.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 5,
-  "id": "BG36_523",
-  "name": "Enterprising Escapee",
-  "cost": 3,
-  "tribe": "Pirate",
-  "attack": 7,
-  "health": 5,
-  "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]After you spend 5 Gold, get\na Lockbox. If you already have\none, it opens 1 turns sooner\ninstead. (5 Gold left!)",
-  "tribe_src": "log"
+  "text": "[x]Whenever you cast a Tavern\nspell, deal 1 damage to\nyour hero and give your\nDemons +1/+1.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG36_318",
-  "name": "Faceless Converter",
+  "id": "BG37_318",
+  "name": "Eclectic Musician",
   "cost": 3,
-  "tribe": "Aberration",
-  "attack": 5,
-  "health": 5,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Give your Deity +1/+1. (Improved by each Tavern spell you've cast this game!)",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG28_633",
-  "name": "Felboar",
-  "cost": 3,
-  "tribe": "Demon/Quilboar",
-  "attack": 2,
-  "health": 6,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]After you cast 3 spells,\nconsume a minion in the\nTavern to gain its stats.\n(3 left!)",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG32_821",
-  "name": "Felfire Conjurer",
-  "cost": 3,
-  "tribe": "Demon/Dragon",
+  "tribe": null,
   "attack": 6,
-  "health": 5,
+  "health": 6,
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]At the end of your turn,\nyour Tavern spells give\nan extra +1/+1\nthis game.",
-  "tribe_src": "log"
+  "text": "At the end of your turn, give a friendly minion of each type +3/+3 and improve this.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG35_882",
-  "name": "Firelands Fugitive",
+  "id": "BG31_301",
+  "name": "Efficient Engineer",
   "cost": 3,
-  "tribe": "Elemental",
+  "tribe": "Dragon",
   "attack": 5,
-  "health": 7,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "Battlecry: Get a Conflagration.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
+  "health": 6,
+  "mechanics": [],
+  "text": "Activate (1): Trigger another friendly minion's end of turn effects.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
   "id": "BG32_820",
   "name": "Firescale Hoarder",
   "cost": 3,
-  "tribe": "Dragon/Naga",
+  "tribe": "Naga/Dragon",
   "attack": 5,
   "health": 5,
   "mechanics": [
@@ -3099,7 +2361,36 @@
    "DEATHRATTLE"
   ],
   "text": "Battlecry and Deathrattle: Get a Shiny Ring.",
-  "tribe_src": "log"
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG37_033",
+  "name": "Freedom Fighter",
+  "cost": 3,
+  "tribe": "Pirate",
+  "attack": 6,
+  "health": 6,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Whenever you buy a card\nthat costs (2) or less, give\n  your Pirates +4/+4.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BGS_121",
+  "name": "Gentle Djinni",
+  "cost": 3,
+  "tribe": "Elemental",
+  "attack": 5,
+  "health": 6,
+  "mechanics": [
+   "DEATHRATTLE",
+   "TAUNT"
+  ],
+  "text": "[x]Taunt\nDeathrattle: Get a random\nElemental.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3113,38 +2404,21 @@
    "DEATHRATTLE"
   ],
   "text": "Deathrattle: Summon\n2 random Deathrattle minions.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG23_008",
-  "name": "Glowscale",
+  "id": "BG37_022",
+  "name": "Gorloc Gardener",
   "cost": 3,
-  "tribe": "Naga",
+  "tribe": "Murloc",
   "attack": 4,
   "health": 6,
   "mechanics": [
-   "BACON_SPELLCRAFT_ID",
-   "TAUNT",
    "TRIGGER_VISUAL"
   ],
-  "text": "Taunt\nSpellcraft: Give a minion Divine Shield until next turn.",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG36_210",
-  "name": "Hoarding Hyena",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 4,
-  "health": 6,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "Rally: Summon a Tasty Lobster.",
-  "tribe_src": "log"
+  "text": "[x]After you play 3 minions,\nget a random Tier 3\nTavern spell. (3 left!)",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3157,39 +2431,64 @@
   "mechanics": [
    "BATTLECRY"
   ],
-  "text": "Battlecry: Give your other minions +3/+2. (Improved by each different Bonus Keyword in your warband!)",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
+  "text": "[x]Battlecry: Give your other\nminions +3/+2. Repeat for\neach different Bonus Keyword\nin your warband.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG36_364",
-  "name": "Hopebringer",
+  "id": "BGFYM_005",
+  "name": "Harbinger Aph'lass",
   "cost": 3,
-  "tribe": "Dragon",
+  "tribe": "Aberration",
   "attack": 3,
-  "health": 3,
-  "mechanics": [
-   "START_OF_COMBAT"
-  ],
-  "text": "Start of Combat: Give your minions +3/+3. (Permanently improves after a friendly minion loses Divine Shield!)",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG21_004",
-  "name": "Insatiable Ur'zul",
-  "cost": 3,
-  "tribe": "Demon",
-  "attack": 4,
   "health": 6,
   "mechanics": [
-   "TAUNT",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Taunt. After you play a\nDemon, consume a random\nminion in the Tavern to gain\nits stats.",
-  "tribe_src": "log"
+  "text": "Whenever you discard a card, give your Deity +1/+1 and improve this.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG33_888",
+  "name": "Hog Watcher",
+  "cost": 3,
+  "tribe": "Quilboar",
+  "attack": 5,
+  "health": 5,
+  "mechanics": [
+   "BATTLECRY"
+  ],
+  "text": "[x]Battlecry: Get a Blood\nGem that also gives a\n  Quilboar Divine Shield.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG28_595",
+  "name": "Ignition Specialist",
+  "cost": 3,
+  "tribe": "Dragon",
+  "attack": 8,
+  "health": 8,
+  "mechanics": [
+   "END_OF_TURN_TRIGGER"
+  ],
+  "text": "[x]At the end of your turn, get\n2 random Tavern spells.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG34_175",
+  "name": "Junk Jouster",
+  "cost": 3,
+  "tribe": "Mech",
+  "attack": 5,
+  "health": 5,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "After you Magnetize a minion, give your minions +5/+5.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3203,7 +2502,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]After you trigger a Battlecry,\ngive your Dragons +2/+2.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3217,7 +2516,7 @@
    "DEATHRATTLE"
   ],
   "text": "[x]Deathrattle: Summon plain\ncopies of your first 2 Mechs\nthat died this combat.",
-  "tribe_src": "override"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3231,22 +2530,7 @@
    "DEATHRATTLE"
   ],
   "text": "Deathrattle: Destroy the minion that killed this.",
-  "tribe_src": null
- },
- {
-  "tier": 5,
-  "id": "BG36_848",
-  "name": "Lichling Hoarder",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 5,
-  "health": 10,
-  "mechanics": [
-   "AVENGE"
-  ],
-  "text": "Avenge (4): Get a plain copy of a different minion that started in your warband this combat.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3260,8 +2544,22 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Whenever you cast a Tavern spell, give Elementals in the Tavern +3/+3 this game.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG37_324",
+  "name": "Loti, Devilsaur Form",
+  "cost": 3,
+  "tribe": "Beast",
+  "attack": 10,
+  "health": 10,
+  "mechanics": [
+   "BACON_MISSION",
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Mission: Once this deals\n60 damage, get a random\n  Tier 7 minion. (60 left!)",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3270,12 +2568,12 @@
   "cost": 3,
   "tribe": "Beast",
   "attack": 3,
-  "health": 9,
+  "health": 8,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "Whenever you summon a Beast, give it +3 Attack and improve this permanently.",
-  "tribe_src": "log"
+  "text": "Whenever you summon a Beast, give it +2 Attack and improve this permanently.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3288,82 +2586,52 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "Whenever you discard a card, give your other minions +3/+3.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "Whenever you discard a card, give your other minions +4/+4.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG36_320",
-  "name": "Mysterious K'Thir",
+  "id": "BG24_003",
+  "name": "Nether Drake",
   "cost": 3,
-  "tribe": "Aberration",
-  "attack": 8,
-  "health": 8,
+  "tribe": "Dragon",
+  "attack": 4,
+  "health": 12,
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "At the end of your turn, discard your 3 left-most Tavern spells. Gain +8/+8 for each discarded.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "[x]At the end of your turn,\ngive your Dragons +2/+2\nand improve this.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG36_300",
-  "name": "N'raqi Frostcaller",
+  "id": "BG37_006",
+  "name": "Nonchalant Napper",
   "cost": 3,
-  "tribe": "Aberration",
+  "tribe": "Demon",
   "attack": 6,
-  "health": 3,
-  "mechanics": [],
-  "text": "Activate (0): Discard a card for your Tavern spells to give an extra +1/+1 this game.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG36_103",
-  "name": "N'raqi Sapper",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 6,
-  "health": 3,
+  "health": 5,
   "mechanics": [
-   "BATTLECRY",
-   "DEATHRATTLE"
-  ],
-  "text": "Battlecry and Deathrattle: Get an Energizing Chamber.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG32_111",
-  "name": "Nightmare Par-tea Guest",
-  "cost": 3,
-  "tribe": "All",
-  "attack": 3,
-  "health": 3,
-  "mechanics": [
-   "BATTLECRY",
-   "DEATHRATTLE"
-  ],
-  "text": "Battlecry and Deathrattle: Get a Misplaced Tea Set.",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BGS_104",
-  "name": "Nomi, Kitchen Nightmare",
-  "cost": 3,
-  "tribe": "Elemental",
-  "attack": 6,
-  "health": 6,
-  "mechanics": [
+   "KEYWORD_RESILIENT",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]After you play an Elemental,\ngive Elementals in the\nTavern +4/+4 this game.",
-  "tribe_src": "override"
+  "text": "Resilient\nWhenever this is attacked,\nget a random Tavern spell.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG37_514",
+  "name": "Ominous Ooze",
+  "cost": 3,
+  "tribe": "Aberration",
+  "attack": 5,
+  "health": 3,
+  "mechanics": [
+   "BATTLECRY",
+   "DEATHRATTLE"
+  ],
+  "text": "Battlecry and Deathrattle: Get a Growing Ooze.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3378,7 +2646,7 @@
    "DISCOVER"
   ],
   "text": "Battlecry: If you control another Murloc, Discover a Murloc.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3392,7 +2660,7 @@
    "AURA"
   ],
   "text": "Your Bounties cast twice.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3400,28 +2668,27 @@
   "name": "Razorfen Vineweaver",
   "cost": 3,
   "tribe": "Quilboar",
-  "attack": 5,
-  "health": 5,
+  "attack": 4,
+  "health": 4,
   "mechanics": [
    "BACON_RALLY"
   ],
-  "text": "Rally: This plays 3 permanent Blood Gems on itself.",
-  "tribe_src": "log"
+  "text": "Rally: This plays 4 permanent Blood Gems on itself.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG36_366",
-  "name": "Resourceful Robot",
+  "id": "BG37_323",
+  "name": "Ribbiting Magician",
   "cost": 3,
-  "tribe": "Mech",
+  "tribe": "Beast",
   "attack": 4,
   "health": 8,
   "mechanics": [
-   "END_OF_TURN_TRIGGER"
+   "AVENGE"
   ],
-  "text": "At the end of your turn, Magnetize a random Volumizer to this. Get a copy of it.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "Avenge (4): Your Tavern spells give an extra +1/+2 this game.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3435,7 +2702,7 @@
    "BATTLECRY"
   ],
   "text": "Battlecry: Discover a Tavern spell.",
-  "tribe_src": null
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3449,7 +2716,7 @@
    "BACON_RALLY"
   ],
   "text": "[x]Rally: Your Blood Gems\ngive an extra +1/+1\nthis game.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3463,7 +2730,7 @@
    "DEATHRATTLE"
   ],
   "text": "Deathrattle: Get a random Magnetic Mech.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3477,7 +2744,21 @@
    "DEATHRATTLE"
   ],
   "text": "[x]Deathrattle: Summon two\nSewer Rats that summon\n 2/3 Turtles with Taunt.",
-  "tribe_src": "log"
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG37_876",
+  "name": "Shackled Shade",
+  "cost": 3,
+  "tribe": "Undead",
+  "attack": 4,
+  "health": 8,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]Whenever a friendly\nDeathrattle minion dies, your\nUndead have +2 Attack this\n       game (wherever they are).",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3491,7 +2772,19 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Whenever you cast a spell on a Murloc, give Murlocs in your hand and board +3/+4.",
-  "tribe_src": "log"
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG37_052",
+  "name": "Shambling Shadowfiend",
+  "cost": 3,
+  "tribe": "Aberration",
+  "attack": 4,
+  "health": 8,
+  "mechanics": [],
+  "text": "[x]Activate (0): Discard a card\nand its neighbors. Gain 1\nGold for each discarded.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3506,108 +2799,75 @@
    "DEATHRATTLE"
   ],
   "text": "Battlecry and Deathrattle: Get a random Bounty.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG31_925",
-  "name": "Showy Cyclist",
+  "id": "BG37_049",
+  "name": "Tainted Tormentor",
   "cost": 3,
-  "tribe": "Naga",
+  "tribe": "Aberration",
   "attack": 4,
-  "health": 2,
+  "health": 9,
   "mechanics": [
-   "DEATHRATTLE",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Deathrattle: Give all your\nNaga +2/+1. (Improved\nby every 3 spells you've\ncast this game!)",
-  "tribe_src": "log"
+  "text": "[x]Whenever you summon an\nAberration, give it +3 Attack.\n(Improved by each card you've\ndiscarded this game!)",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG36_851",
-  "name": "Spark Snapper",
+  "id": "BG26_867",
+  "name": "Three Lil' Quilboar",
   "cost": 3,
-  "tribe": "Mech",
-  "attack": 8,
-  "health": 8,
+  "tribe": "Quilboar",
+  "attack": 3,
+  "health": 3,
   "mechanics": [
-   "TRIGGER_VISUAL"
+   "DEATHRATTLE"
   ],
-  "text": "[x]Whenever you play a Mech,\nMagnetize a 2/2\nSatellite to it and\nimprove this.",
-  "auto_updated": "2026-10-01 stats 5/5->6/8 (log pool dump, Data=36601)",
-  "tribe_src": "log"
+  "text": "[x]Deathrattle: This plays\n3 Blood Gems on all your\nQuilboar.",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
-  "id": "BG26_523",
-  "name": "Tichondrius",
+  "id": "BG37_013",
+  "name": "Thunder Knight",
   "cost": 3,
-  "tribe": "Demon",
-  "attack": 4,
-  "health": 4,
+  "tribe": "Elemental",
+  "attack": 5,
+  "health": 5,
+  "mechanics": [],
+  "text": "When you sell this, get a Command the Elements.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG30_124",
+  "name": "Thundering Abomination",
+  "cost": 3,
+  "tribe": "Undead",
+  "attack": 2,
+  "health": 6,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "After your hero takes damage, give your Demons +4/+4.",
-  "tribe_src": "log"
+  "text": "[x]Whenever you summon an\nUndead, gain +2/+2\npermanently. (+6/+6\nif it doesn't fit!)",
+  "tribe_src": "api"
  },
  {
   "tier": 5,
   "id": "BG25_354",
   "name": "Titus Rivendare",
   "cost": 3,
-  "tribe": "All",
+  "tribe": null,
   "attack": 1,
   "health": 7,
   "mechanics": [
    "AURA"
   ],
   "text": "Your Deathrattles trigger an extra time.",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG32_835",
-  "name": "Tranquil Meditative",
-  "cost": 3,
-  "tribe": "Naga",
-  "attack": 3,
-  "health": 8,
-  "mechanics": [
-   "BACON_SPELLCRAFT_ID",
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]Spellcraft: Your Tavern\nspells give an extra\n+1/+1 this game.",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG31_809",
-  "name": "Turquoise Skitterer",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 5,
-  "health": 5,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "[x]Deathrattle: Your Beetles\nhave +5/+5 this game.\nSummon a 2/2 Beetle.",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BG36_510",
-  "name": "Vigilant Bristlemane",
-  "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 3,
-  "health": 5,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]Whenever you cast a spell\non this, it plays a Blood Gem\non adjacent minions.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 5,
@@ -3621,36 +2881,105 @@
    "BATTLECRY"
   ],
   "text": "[x]Battlecry: Give minions in\nthe Tavern from Tier 3\nand below +3/+3\nthis game.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
-  "tier": 6,
-  "id": "BG36_367",
-  "name": "Auto Reveille",
+  "tier": 5,
+  "id": "BG37_034",
+  "name": "Voidtouched Geopriestess",
   "cost": 3,
-  "tribe": "Mech",
-  "attack": 6,
-  "health": 6,
+  "tribe": "Quilboar",
+  "attack": 5,
+  "health": 7,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "After you buy 3 cards, get a random Magnetic Volumizer. (3 left!)",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "[x]Whenever a friendly minion\ngains a Bonus Keyword, this\nplays 2 Blood Gems on\nall your minions.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG37_883",
+  "name": "Wave Watcher",
+  "cost": 3,
+  "tribe": "Elemental",
+  "attack": 4,
+  "health": 8,
+  "mechanics": [
+   "END_OF_TURN_TRIGGER"
+  ],
+  "text": "[x]At the end of your turn, give\nyour Elementals +3/+3.\nRepeat for each different Bonus\nKeyword in your warband.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 5,
+  "id": "BG34_694",
+  "name": "Wintergrasp Ghoul",
+  "cost": 3,
+  "tribe": "Undead",
+  "attack": 5,
+  "health": 3,
+  "mechanics": [
+   "DEATHRATTLE"
+  ],
+  "text": "Deathrattle: Get a Tomb Turning.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
   "id": "BG35_883",
   "name": "Balinda Stonehearth",
   "cost": 3,
-  "tribe": "All",
+  "tribe": null,
   "attack": 6,
   "health": 6,
   "mechanics": [
    "AURA"
   ],
   "text": "[x]Your spells that target\nfriendly minions cast\ntwice.",
-  "tribe_src": "log"
+  "tribe_src": "api"
+ },
+ {
+  "tier": 6,
+  "id": "BG31_871",
+  "name": "Batty Terrorguard",
+  "cost": 3,
+  "tribe": "Demon",
+  "attack": 6,
+  "health": 2,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "[x]After you cast a Tavern spell,\nanother friendly Demon\nconsumes a minion in the\n  Tavern to gain its stats.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 6,
+  "id": "BG33_884",
+  "name": "Bloodsnout Warlord",
+  "cost": 3,
+  "tribe": "Quilboar",
+  "attack": 5,
+  "health": 5,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "Whenever a friendly Rally minion attacks, this plays 3 Blood Gems on all your minions.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 6,
+  "id": "BG30_129",
+  "name": "Catacomb Crasher",
+  "cost": 3,
+  "tribe": "Undead",
+  "attack": 4,
+  "health": 10,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "Whenever you would summon an excess minion, give your minions +2/+2 permanently.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -3665,53 +2994,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Start of Combat: Gain\nthe stats of all the\nminions in your hand.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG36_241",
-  "name": "Crimson Vindicator",
-  "cost": 3,
-  "tribe": "Dragon",
-  "attack": 9,
-  "health": 7,
-  "mechanics": [
-   "BACON_RALLY",
-   "DIVINE_SHIELD",
-   "WINDFURY"
-  ],
-  "text": "Divine Shield. Windfury.\nRally: Cast Mighty Dragonbreath.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG36_360t9",
-  "name": "Dark Paradox",
-  "cost": 3,
-  "tribe": "All",
-  "attack": 10,
-  "health": 2,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Summon a Golem with this minion's stats.",
-  "auto_added": "36.6.1 DB update (patch article + carddef id check)",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG36_104",
-  "name": "Dark Puppeteer",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 8,
-  "health": 4,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Your Tavern spells give an extra +4 Health this game.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -3726,93 +3009,64 @@
    "DEATHRATTLE"
   ],
   "text": "[x]Avenge (4): Get a random\nUndead. Deathrattle:\nSummon it from your hand\nfor this combat only.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 6,
-  "id": "BG36_208",
-  "name": "Deathstrider",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 10,
-  "health": 11,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]After a friendly Rally\nminion attacks, trigger your\nleft-most Deathrattle.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG26_175",
-  "name": "Elemental of Surprise",
+  "id": "BG37_888",
+  "name": "Desert Duelist",
   "cost": 3,
   "tribe": "Elemental",
-  "attack": 8,
-  "health": 8,
-  "mechanics": [
-   "DIVINE_SHIELD"
-  ],
-  "text": "Divine Shield\nThis minion can triple with any Elemental.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG36_733",
-  "name": "Eredar Escapist",
-  "cost": 3,
-  "tribe": "Demon",
-  "attack": 5,
-  "health": 10,
+  "attack": 6,
+  "health": 6,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]After your hero takes 5\ndamage, get a copy of\nCorrupted Cupcakes.\n(5 left!)",
-  "tribe_src": "log"
+  "text": "Whenever a friendly minion gains a Bonus Keyword, give your minions +6/+6.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
-  "id": "BG25_009",
-  "name": "Eternal Summoner",
+  "id": "BG35_431",
+  "name": "Earthsong Shaman",
   "cost": 3,
-  "tribe": "Undead",
-  "attack": 8,
-  "health": 1,
-  "mechanics": [
-   "DEATHRATTLE",
-   "REBORN"
-  ],
-  "text": "[x]Reborn. Deathrattle:\nSummon 1 Eternal Knight.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG35_342",
-  "name": "Falling Sky Golem",
-  "cost": 3,
-  "tribe": "Mech",
+  "tribe": "Quilboar",
   "attack": 4,
-  "health": 2,
+  "health": 5,
   "mechanics": [
-   "AURA",
-   "DIVINE_SHIELD"
+   "END_OF_TURN_TRIGGER",
+   "WINDFURY"
   ],
-  "text": "Divine Shield. Has +4/+2 for each Deathrattle you've triggered this game (wherever this is).",
-  "tribe_src": "log"
+  "text": "[x]Windfury. At the end of your\nturn, this plays a Blood Gem on\nyour minions. Repeat for each\n    Bonus Keyword this has.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
-  "id": "BG32_837",
-  "name": "Fauna Whisperer",
+  "id": "BG37_328",
+  "name": "Elder Moonbeast",
   "cost": 3,
-  "tribe": "Naga",
-  "attack": 4,
+  "tribe": "Beast",
+  "attack": 9,
   "health": 9,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "Whenever you cast a spell on this, give your Beasts +2/+2 this game (wherever they are).",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 6,
+  "id": "BG32_821",
+  "name": "Felfire Conjurer",
+  "cost": 3,
+  "tribe": "Demon/Dragon",
+  "attack": 8,
+  "health": 7,
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]At the end of your turn,\ncast Natural Blessing on\nadjacent minions.",
-  "tribe_src": "log"
+  "text": "[x]At the end of your turn,\nyour Tavern spells give\nan extra +1/+1\nthis game.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -3826,8 +3080,8 @@
    "START_OF_COMBAT",
    "TRIGGER_VISUAL"
   ],
-  "text": "Start of Combat: Give your Dragons +2/+2. Improves permanently after you cast a Tavern spell.",
-  "tribe_src": "log"
+  "text": "[x]Start of Combat: Give your\nDragons +2/+2.\nImproves permanently after\n    you cast a Tavern spell.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -3840,8 +3094,8 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "After you cast a Tavern spell, your Undead have +3 Attack this game (wherever they are).",
-  "tribe_src": "log"
+  "text": "[x]After you cast a Tavern\nspell, your Undead have\n+3 Attack this game\n(wherever they are).",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -3855,67 +3109,21 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Whenever you cast a spell on this, it casts Misplaced Tea Set.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
-  "tier": 5,
+  "tier": 6,
   "id": "BGS_018",
   "name": "Goldrinn, the Great Wolf",
   "cost": 3,
   "tribe": "Beast",
-  "attack": 7,
-  "health": 7,
+  "attack": 5,
+  "health": 5,
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "Deathrattle: Your Beasts have +7/+7 until next turn.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG31_035",
-  "name": "Groundbreaker",
-  "cost": 3,
-  "tribe": "Naga",
-  "attack": 6,
-  "health": 4,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]After you play a Naga, gain\n+1/+1. (Improved by\nevery 3 spells you've cast\nthis game!)",
-  "tribe_src": "log"
- },
- {
-  "tier": 5,
-  "id": "BGFYM_005",
-  "name": "Harbinger Aph'lass",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 3,
-  "health": 6,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever you discard a card, give your Deity +2/+1 and improve this.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG36_849",
-  "name": "Heroic Broodmother",
-  "cost": 3,
-  "tribe": "Dragon",
-  "attack": 7,
-  "health": 7,
-  "mechanics": [
-   "BACON_RALLY",
-   "DIVINE_SHIELD",
-   "START_OF_COMBAT"
-  ],
-  "text": "Rally: Gain Divine Shield. Start of Combat: Attack immediately.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "[x]Deathrattle: Your Beasts\nhave +5/+5 this game\n(wherever they are).",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -3923,70 +3131,71 @@
   "name": "Hooktusk, Master Marauder",
   "cost": 3,
   "tribe": "Pirate",
-  "attack": 5,
-  "health": 5,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]After you Discover a card,\ngive your Pirates +1/+1.\n(Improved by Golden minions\n   you played this game!)",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG28_595",
-  "name": "Ignition Specialist",
-  "cost": 3,
-  "tribe": "Dragon",
   "attack": 8,
   "health": 8,
   "mechanics": [
-   "END_OF_TURN_TRIGGER"
-  ],
-  "text": "[x]At the end of your turn, get\n2 random Tavern spells.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG33_891",
-  "name": "Magicfin Mycologist",
-  "cost": 3,
-  "tribe": "Murloc",
-  "attack": 4,
-  "health": 8,
-  "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Once per turn, after you\nbuy a Tavern spell, get a\n1/1 Murloc and teach\nit that spell. (1 left!)",
-  "tribe_src": "log"
+  "text": "[x]After you Discover a card,\ngive your other Pirates +2/+2.\n(Improved by Golden minions\n   you played this game!)",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
-  "id": "BG36_351",
-  "name": "Moat Custodian",
+  "id": "BG37_014",
+  "name": "Land Upheaver",
   "cost": 3,
   "tribe": "Elemental",
-  "attack": 5,
-  "health": 10,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "[x]Rally: Your Elementals\ngive an extra +2/+2\nthis game.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BGS_040",
-  "name": "Nadina the Red",
-  "cost": 3,
-  "tribe": null,
   "attack": 8,
-  "health": 4,
+  "health": 3,
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "Deathrattle: Give 3 friendly Dragons Divine Shield.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": null
+  "text": "[x]Deathrattle: Give your\nElementals +2/+2.\n(Improved by each Elemental\n  you played this game!)",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 6,
+  "id": "BG37_178",
+  "name": "Light Generator",
+  "cost": 3,
+  "tribe": "Mech",
+  "attack": 6,
+  "health": 6,
+  "mechanics": [
+   "TRIGGER_VISUAL"
+  ],
+  "text": "After a friendly minion loses Divine Shield, your Tavern spells give an extra +1 Attack this game.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 6,
+  "id": "BG22_402",
+  "name": "Mantid Queen",
+  "cost": 3,
+  "tribe": null,
+  "attack": 5,
+  "health": 5,
+  "mechanics": [
+   "START_OF_COMBAT",
+   "TRIGGER_VISUAL",
+   "VENOMOUS"
+  ],
+  "text": "[x]Venomous. Start of Combat:\nFor each of your minion types,\ngain +5/+5 and a random\nBonus Keyword.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 6,
+  "id": "BG37_510",
+  "name": "Merciless Warden",
+  "cost": 3,
+  "tribe": "Aberration",
+  "attack": 5,
+  "health": 11,
+  "mechanics": [
+   "AVENGE"
+  ],
+  "text": "[x]Avenge (4): Deal damage\nequal to this minion's\nAttack to the highest-Health\nenemy minion.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -3995,27 +3204,12 @@
   "cost": 3,
   "tribe": "Murloc",
   "attack": 3,
-  "health": 8,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "After you play a card from Tier 3 or below, give your Murlocs +3/+3.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG36_209",
-  "name": "Ravaging Scorpid",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 6,
   "health": 7,
   "mechanics": [
-   "DEATHRATTLE",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]After a friendly minion attacks,\nyour Beetles have +5/+5 this\ngame. Deathrattle: Summon\na 2/2 Beetle.",
-  "tribe_src": "log"
+  "text": "After you play a card from Tier 3 or below, give your Murlocs +4/+4.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -4029,22 +3223,22 @@
    "BATTLECRY",
    "DEATHRATTLE"
   ],
-  "text": "Battlecry and Deathrattle: Your Blood Gems give an extra +2/+1 this game.",
-  "tribe_src": "log"
+  "text": "[x]Battlecry and Deathrattle:\nYour Blood Gems give an\nextra +1/+1 this game.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
-  "id": "BG36_343",
-  "name": "Silent Deliverer",
+  "id": "BG37_011",
+  "name": "Scaled Sovereign",
   "cost": 3,
-  "tribe": "Pirate",
-  "attack": 7,
+  "tribe": "Dragon",
+  "attack": 5,
   "health": 7,
   "mechanics": [
-   "BATTLECRY"
+   "TRIGGER_VISUAL"
   ],
-  "text": "[x]Battlecry: Get a random\nGolden minion from Tier 4.\nIt doesn’t give a Triple\nReward.",
-  "tribe_src": "log"
+  "text": "[x]Activate (2): Cast\n Dragonstorm. After you play\na Dragon, refresh this.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -4058,21 +3252,21 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]After you spend\n9 Gold, get a random\nBounty. (9 Gold left!)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 6,
-  "id": "BG36_515",
-  "name": "Snazzy Phantom",
+  "id": "BG37_173",
+  "name": "Surging Sanctifier",
   "cost": 3,
-  "tribe": "Undead",
-  "attack": 6,
+  "tribe": "Mech",
+  "attack": 4,
   "health": 8,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "After a friendly minion is Reborn, give stats equal to its Attack to your right-most Undead.",
-  "tribe_src": "log"
+  "text": "After you cast a spell on this, cast Sanctify.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -4085,37 +3279,23 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "Whenever a card is added to your hand, give your Deity +3/+4.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
+  "text": "Whenever a card is added to your hand, give your Deity +4/+5.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
-  "id": "BG36_622",
-  "name": "Torrential Ruiner",
+  "id": "BG26_523",
+  "name": "Tichondrius",
   "cost": 3,
-  "tribe": "Naga",
-  "attack": 6,
-  "health": 3,
+  "tribe": "Demon",
+  "attack": 4,
+  "health": 8,
   "mechanics": [
+   "END_OF_TURN_TRIGGER",
    "TRIGGER_VISUAL"
   ],
-  "text": "Whenever you cast a spell on a Naga, give your minions +2/+3.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG31_323",
-  "name": "Turbo Hogrider",
-  "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 5,
-  "health": 7,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]After you play a Choose One\ncard, this plays a Blood\nGem on all your other\nQuilboar.",
-  "tribe_src": "log"
+  "text": "[x]After your hero takes\ndamage, give your Demons\n+2/+2. At the end of\n    your turn, improve this.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -4129,35 +3309,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "After you sell a minion, add a Fodder to your\nnext Refresh.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG36_356",
-  "name": "Tyrael",
-  "cost": 3,
-  "tribe": null,
-  "attack": 10,
-  "health": 10,
-  "mechanics": [],
-  "text": "Activate (1): Set another minion's stats to 50/50.",
-  "tribe_src": null
- },
- {
-  "tier": 6,
-  "id": "BG31_810",
-  "name": "Ultraviolet Ascendant",
-  "cost": 3,
-  "tribe": "Elemental",
-  "attack": 8,
-  "health": 8,
-  "mechanics": [
-   "START_OF_COMBAT",
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Start of Combat: Give your other Elementals +4/+4. (Improves after you play an Elemental!)",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -4171,74 +3323,21 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]After you play 3 Elementals,\ngain the stats of the highest-\nHealth minion in the\nTavern. (3 left!)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 6,
-  "id": "BG32_846",
-  "name": "Unleashed Mana Surge",
+  "id": "BG33_826",
+  "name": "Wizened Captain",
   "cost": 3,
-  "tribe": "Elemental",
+  "tribe": "Pirate",
   "attack": 6,
-  "health": 9,
+  "health": 6,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "After you play an Elemental, give your Elementals +2/+3.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG26_152",
-  "name": "Utility Drone",
-  "cost": 3,
-  "tribe": "Mech",
-  "attack": 4,
-  "health": 5,
-  "mechanics": [
-   "END_OF_TURN_TRIGGER"
-  ],
-  "text": "At the end of your turn, give your minions +4/+5 for each Magnetization they have.",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 6,
-  "id": "BG36_341",
-  "name": "Veteran Brigand",
-  "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 8,
-  "health": 8,
-  "mechanics": [
-   "CHOOSE_ONE"
-  ],
-  "text": "[x]Choose One - This plays\n3 Blood Gems on all your\nminions; or cast Blood Gem\nBarrage 3 times.",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG36_370",
-  "name": "Victorious Geomant",
-  "cost": 3,
-  "tribe": "Quilboar",
-  "attack": 10,
-  "health": 10,
-  "mechanics": [],
-  "text": "Activate (2): Get 6 Blood Gems. Cast any that can't fit on your left-most minion.",
-  "auto_added": "36.6.1 DB update (log-mined pool)",
-  "tribe_src": "log"
- },
- {
-  "tier": 6,
-  "id": "BG24_004",
-  "name": "Warpwing",
-  "cost": 3,
-  "tribe": "Dragon",
-  "attack": 12,
-  "health": 4,
-  "mechanics": [],
-  "text": "Immune while attacking.",
-  "tribe_src": "log"
+  "text": "Whenever you cast a Tavern spell, give your Pirates +3/+2.",
+  "tribe_src": "api"
  },
  {
   "tier": 6,
@@ -4246,14 +3345,13 @@
   "name": "Young Murk-Eye",
   "cost": 3,
   "tribe": "Murloc",
-  "attack": 9,
-  "health": 6,
+  "attack": 8,
+  "health": 5,
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]At the end of your turn,\ntrigger the Battlecry of\nan adjacent minion.",
-  "auto_added": "36.6.1 DB update (hearthstonejson)",
-  "tribe_src": "hearthstonejson"
+  "text": "[x]At the end of your turn,\ntrigger the Battlecries of\nadjacent minions.",
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4267,7 +3365,7 @@
    "BATTLECRY"
   ],
   "text": "Battlecry: Make a friendly minion from Tier 6 or below Golden.",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4282,7 +3380,7 @@
    "DEATHRATTLE"
   ],
   "text": "[x]Battlecry and Deathrattle:\nGive minions in the Tavern\n+12/+12 this game.",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4296,7 +3394,7 @@
    "END_OF_TURN_TRIGGER"
   ],
   "text": "[x]At the end of your turn,\ngive this minion's stats to\nthe left-most minion in\nyour hand.",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4312,7 +3410,7 @@
    "DEATHRATTLE"
   ],
   "text": "Battlecry, Deathrattle, and Rally: Get a random Tier 6 minion.",
-  "tribe_src": null
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4326,7 +3424,7 @@
    "BACON_RALLY"
   ],
   "text": "[x]Rally: Summon a Golem\nwith this minion's stats to\nattack the target first.",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4340,7 +3438,7 @@
    "BACON_RALLY"
   ],
   "text": "[x]Rally: Deal damage equal\nto this minion's Attack to\nthe target and an adjacent\nminion.",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4354,22 +3452,21 @@
    "TRIGGER_VISUAL"
   ],
   "text": "Whenever you Magnetize to a different minion, it also Magnetizes to this.",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 7,
-  "id": "BG27_514",
-  "name": "Sea Witch Zar'jira",
+  "id": "BG36_111",
+  "name": "Sha of Fear",
   "cost": 3,
-  "tribe": "Naga",
-  "attack": 4,
-  "health": 5,
+  "tribe": "Aberration",
+  "attack": 10,
+  "health": 13,
   "mechanics": [
-   "BACON_SPELLCRAFT_ID",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Spellcraft: Choose a\ndifferent minion in the\n Tavern to get a copy of.",
-  "tribe_src": "hearthstonejson"
+  "text": "Whenever you cast a Tavern spell, give your minions and Deity +3/+3.",
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4383,7 +3480,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]After you summon a different\nminion in combat, give it double\nthis minion's maximum stats.\n(3 times per combat.)",
-  "tribe_src": "hearthstonejson"
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4399,7 +3496,7 @@
    "TRIGGER_VISUAL"
   ],
   "text": "[x]Start of Combat: Destroy the\nminion to the left. Deathrattle:\nSummon an exact copy of it.\n      (Except Stitched Salvager.)",
-  "tribe_src": "log"
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4409,11 +3506,9 @@
   "tribe": "Elemental",
   "attack": 10,
   "health": 10,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]After you buy a minion, give\nit +20/+20 and double its\nstats. (Once per turn.)",
-  "tribe_src": "hearthstonejson"
+  "mechanics": [],
+  "text": "[x]Activate (0): Give the next\nminion you buy this turn\n+20/+20 and double\nits stats.",
+  "tribe_src": "api"
  },
  {
   "tier": 7,
@@ -4427,436 +3522,6 @@
    "BACON_RALLY"
   ],
   "text": "[x]Rally: Give a friendly\nminion of each type\n+10/+10 permanently\nand improve this.",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 2,
-  "id": "BG19_010",
-  "name": "Sewer Rat",
-  "cost": 0,
-  "tribe": "Beast",
-  "attack": 3,
-  "health": 2,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "[x]Deathrattle: Summon a\n2/3 Turtle with Taunt.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "log"
- },
- {
-  "tier": 3,
-  "id": "BG25_003",
-  "name": "Relentless Sentry",
-  "cost": 0,
-  "tribe": "Undead",
-  "attack": 6,
-  "health": 1,
-  "mechanics": [
-   "AVENGE"
-  ],
-  "text": "Avenge (4): Gain Taunt\nand Reborn.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 3,
-  "id": "BG25_005",
-  "name": "Jelly Belly",
-  "cost": 0,
-  "tribe": "Undead",
-  "attack": 2,
-  "health": 3,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "After a friendly minion is Reborn, gain +2/+3 permanently.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 4,
-  "id": "BG26_361",
-  "name": "Plagued Tidewalker",
-  "cost": 0,
-  "tribe": "Murloc/Undead",
-  "attack": 2,
-  "health": 7,
-  "mechanics": [
-   "VENOMOUS"
-  ],
-  "text": "Venomous",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 5,
-  "id": "BG26_537",
-  "name": "Flourishing Frostling",
-  "cost": 0,
-  "tribe": "Elemental",
-  "attack": 2,
-  "health": 1,
-  "mechanics": [
-   "AURA"
-  ],
-  "text": "[x]Has +2/+1 for each\nElemental you played this\n   game (wherever this is).",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 4,
-  "id": "BG26_CFM_636",
-  "name": "Shadow Rager",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 5,
-  "health": 1,
-  "mechanics": [
-   "STEALTH"
-  ],
-  "text": "Stealth",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 3,
-  "id": "BG26_ICC_026",
-  "name": "Grim Necromancer",
-  "cost": 4,
-  "tribe": "Undead",
-  "attack": 2,
-  "health": 4,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "Battlecry: Summon two 1/1 Skeletons.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 2,
-  "id": "BG26_OG_248",
-  "name": "Am'gam Rager",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 1,
-  "health": 5,
-  "mechanics": [],
-  "text": "",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 7,
-  "id": "BG27_513",
-  "name": "Tide Oracle Morgl",
-  "cost": 0,
-  "tribe": "Murloc",
-  "attack": 1,
-  "health": 10,
-  "mechanics": [
-   "POISONOUS"
-  ],
-  "text": "[x]Poisonous. When this\nattacks and kills a minion,\ngive its maximum stats to a\nminion in your hand.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 4,
-  "id": "BG28_306",
-  "name": "Steadfast Spirit",
-  "cost": 0,
-  "tribe": "Undead",
-  "attack": 3,
-  "health": 1,
-  "mechanics": [
-   "DEATHRATTLE",
-   "REBORN"
-  ],
-  "text": "Reborn. Deathrattle: Give your minions +1/+1.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 4,
-  "id": "BG31_826",
-  "name": "Doubloon Grifter",
-  "cost": 0,
-  "tribe": "Pirate",
-  "attack": 6,
-  "health": 6,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever you get 4 Pirates, increase your maximum Gold by 1. (4 left!)",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "log"
- },
- {
-  "tier": 4,
-  "id": "BG33_113",
-  "name": "Campfire Shadow",
-  "cost": 0,
-  "tribe": "Undead",
-  "attack": 4,
-  "health": 2,
-  "mechanics": [
-   "BACON_RALLY"
-  ],
-  "text": "Rally: Get a plain copy of a random enemy minion.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 5,
-  "id": "BG34_694",
-  "name": "Wintergrasp Ghoul",
-  "cost": 0,
-  "tribe": "Undead",
-  "attack": 5,
-  "health": 3,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Get a Tomb Turning.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 2,
-  "id": "BG34_697",
-  "name": "Ghostly Ymirjar",
-  "cost": 0,
-  "tribe": "Undead",
-  "attack": 2,
-  "health": 5,
-  "mechanics": [
-   "AVENGE"
-  ],
-  "text": "Avenge (4): Gain a free Refresh.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 2,
-  "id": "BG36_205",
-  "name": "Fishbait",
-  "cost": 0,
-  "tribe": "Beast",
-  "attack": 0,
-  "health": 1,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "[x]This can't gain stats.\nDeathrattle: Give the minion\nthat killed this +5/+5.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 1,
-  "id": "BG_ICC_094",
-  "name": "Fallen Sun Cleric",
-  "cost": 2,
-  "tribe": "Undead",
-  "attack": 2,
-  "health": 1,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "Battlecry: Give a friendly minion +1/+1.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 1,
-  "id": "BG_RLK_957",
-  "name": "Wailing Banshee",
-  "cost": 1,
-  "tribe": "Undead",
-  "attack": 2,
-  "health": 1,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Give a random friendly Undead +2/+1.",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 3,
-  "id": "BG_ULD_275",
-  "name": "Bone Wraith",
-  "cost": 4,
-  "tribe": "Undead",
-  "attack": 2,
-  "health": 5,
-  "mechanics": [
-   "REBORN",
-   "TAUNT"
-  ],
-  "text": "Taunt\nReborn",
-  "auto_added": "from session logs (extend_pool.py)",
-  "tribe_src": "hearthstonejson"
- },
- {
-  "tier": 5,
-  "id": "BG25_014",
-  "name": "Hungering Abomination",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 4,
-  "health": 5,
-  "mechanics": [
-   "AVENGE"
-  ],
-  "text": "Avenge (1): Gain +1/+2 permanently.",
-  "tribe_src": "hearthstonejson",
-  "auto_added": "from session logs (extend_pool.py)"
- },
- {
-  "tier": 3,
-  "id": "BG26_350",
-  "name": "Bassgill",
-  "cost": 3,
-  "tribe": "Murloc",
-  "attack": 5,
-  "health": 2,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Summon the highest-Health Murloc\nfrom your hand for this combat only.",
-  "tribe_src": "hearthstonejson",
-  "auto_added": "from session logs (extend_pool.py)"
- },
- {
-  "tier": 1,
-  "id": "BG_EX1_170",
-  "name": "Emperor Cobra",
-  "cost": 3,
-  "tribe": "Beast",
-  "attack": 2,
-  "health": 3,
-  "mechanics": [
-   "POISONOUS"
-  ],
-  "text": "Poisonous",
-  "tribe_src": "hearthstonejson",
-  "auto_added": "from session logs (extend_pool.py)"
- },
- {
-  "tier": 4,
-  "id": "BG36_700",
-  "name": "Sewer Escapee",
-  "cost": 3,
-  "tribe": "Murloc",
-  "attack": 4,
-  "health": 5,
-  "mechanics": [],
-  "text": "[x]Activate (1): Give another\nMurloc +7/+7 and a\n  random Bonus Keyword.",
-  "tribe_src": "hearthstonejson",
-  "auto_added": "from session logs (extend_pool.py)"
- },
- {
-  "tier": 1,
-  "id": "BGFYM_002t",
-  "name": "Aberrant Tentacle",
-  "cost": 0,
-  "tribe": "Aberration",
-  "attack": 0,
-  "health": 2,
-  "mechanics": [
-   "TAUNT"
-  ],
-  "text": "Deity-feed token (summoned to hand by the Deity package; the log carries no ATK value for it). Taunt; feeds the Deity when discarded/destroyed by the feed effects.",
-  "tribe_src": "log",
-  "auto_added": "from session logs (2026-09-24 evening review: the player sold one from board and the Sell row printed the raw id)"
- },
- {
-  "tier": 7,
-  "id": "BG36_111",
-  "name": "Sha of Fear",
-  "cost": 3,
-  "tribe": "Aberration",
-  "attack": 9,
-  "health": 12,
-  "text": "Whenever you cast a Tavern spell, give your minions and Deity +4/+3.",
-  "auto_added": "36.6.1 additions 2026-09-27 (hsjson; techLevel 7 — an event-tier Aberration above the tavern 1-6; a known Deity-pool feeder, cf. engines.json discard note)"
- },
- {
-  "tier": 3,
-  "id": "BG26_LOOT_534",
-  "name": "Gilded Gargoyle",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 2,
-  "health": 2,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Add a Coin to your hand.",
-  "tribe_src": "hearthstonejson",
-  "auto_added": "from session logs (extend_pool.py)"
- },
- {
-  "tier": 5,
-  "id": "BG33_111",
-  "name": "Carapace Raiser",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 6,
-  "health": 3,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "[x]Deathrattle: Get a\nHaunted Carapace.",
-  "tribe_src": "hearthstonejson",
-  "auto_added": "from session logs (extend_pool.py)"
- },
- {
-  "tier": 5,
-  "id": "BG33_828",
-  "name": "Ship Master Eudora",
-  "cost": 3,
-  "tribe": "Pirate",
-  "attack": 10,
-  "health": 3,
-  "mechanics": [
-   "DEATHRATTLE"
-  ],
-  "text": "Deathrattle: Give your\nminions +8/+8.\nGolden ones keep it permanently.",
-  "tribe_src": "hearthstonejson",
-  "auto_added": "from session logs (extend_pool.py)"
- },
- {
-  "tier": 5,
-  "id": "BG34_403",
-  "name": "Eternal Tycoon",
-  "cost": 3,
-  "tribe": "Undead",
-  "attack": 4,
-  "health": 8,
-  "mechanics": [
-   "AVENGE"
-  ],
-  "text": "Avenge (5): Summon an Eternal Knight. It attacks immediately.",
-  "tribe_src": "hearthstonejson",
-  "auto_added": "from session logs (extend_pool.py)"
- },
- {
-  "tier": 5,
-  "id": "BG34_Giant_314",
-  "name": "Timewarped Poet",
-  "cost": 3,
-  "tribe": "Dragon",
-  "attack": 6,
-  "health": 7,
-  "mechanics": [
-   "DIVINE_SHIELD",
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]Divine Shield\nAll your Dragons keep\nBonus Keywords and stats\ngained in combat.",
-  "tribe_src": "hearthstonejson",
-  "auto_added": "carried by hand 2026-10-04: granted by Poet Portrait (BG32_MagicItem_364), not a pool minion, so extend_pool's id-shape filter never sees it - carried because it sits on boards and can be sold (the Aberrant Tentacle precedent)"
+  "tribe_src": "api"
  }
 ]
