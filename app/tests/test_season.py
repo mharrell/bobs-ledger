@@ -43,9 +43,13 @@ class TestSeasonTool(unittest.TestCase):
         ]
         for p in self._patches:
             p.start()
+        self._env = mock.patch.dict(os.environ,
+                                    {"HEARTH_META_SEASON": ""})
+        self._env.start()
         meta.reset()
 
     def tearDown(self):
+        self._env.stop()
         for p in reversed(self._patches):
             p.stop()
         meta.reset()

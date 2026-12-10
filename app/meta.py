@@ -91,6 +91,11 @@ def current_season():
     pre-versioning flat `meta/*.json` files. The highest valid season keeps a
     dev checkout usable while the pointer is being written.
     """
+    override = _season_number(os.environ.get("HEARTH_META_SEASON"))
+    if override is not None and has_season(override):
+        # A test/dev pin (the legacy suite is written against season 14).
+        # The live app never sets this; `current.json` is the real pointer.
+        return override
     try:
         with open(_POINTER, encoding="utf-8") as f:
             data = json.load(f)

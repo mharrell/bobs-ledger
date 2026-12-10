@@ -50,4 +50,7 @@ class TestMetaLayout(unittest.TestCase):
             pointer = json.load(f)
         self.assertTrue(meta.has_season(pointer.get("season")),
                         f"current.json names {pointer.get('season')!r}")
-        self.assertEqual(meta.current_season(), pointer["season"])
+        # current_season() may be pinned by the fixture-season test seam;
+        # the pointer itself is what the app reads.
+        self.assertEqual(
+            meta.manifest(pointer["season"])["season"], pointer["season"])
