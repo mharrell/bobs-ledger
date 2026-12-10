@@ -269,6 +269,11 @@ def _settle_up_in_background(log_path, game_no):
         try:
             import settle_up
             rep = settle_up.build(log_path, game_no)
+            try:
+                import unknown_cards
+                unknown_cards.record_log(log_path)
+            except Exception:  # noqa: BLE001 - tracking must never lose the review
+                pass
             label = (f"Settle up — {rep.get('hero') or 'your game'}"
                      + (f", finished {rep['placement']}"
                         if rep.get("placement") else ""))

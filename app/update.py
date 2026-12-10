@@ -100,6 +100,8 @@ PROTECTED = {"decision_logs", "corpus_out", ".review_cache", ".git",
              # the same class: a player who opted in must stay opted in.
              ".share_consent.json", "session_reports",
              ".save_all_replays.json",
+             # Local unknown-card observations (season cutover tracking).
+             "unknown_cards.json",
              # The Settle Up tab's store — one JSON per game the player chose
              # to keep (`replay_store.DIR_NAME`). It shipped with the other two
              # guards and without this one (2026-10-15), and it is the same

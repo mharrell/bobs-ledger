@@ -47,6 +47,7 @@ analysis/
 # where `sync.py --new` commits untracked files. A bare basename matches at any
 # depth, which is why `.cards_cache.json` survived the move and these did not.
 .cards_cache.json
+unknown_cards.json
 .cards_full.json
 .observed_tribes.json
 .trinkets_hsjson_cache.json

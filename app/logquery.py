@@ -347,17 +347,35 @@ def q_vanish(sess, args):
 
 
 def _meta_ids():
+    """Every card id a season DB can name (pool, tokens, Timewarp, cards)."""
     ids = set()
-    for f, key in (("minions.json", "id"), ("tavern_spells.json", "id"),
-                   ("trinkets.json", "id"), ("comps.json", None)):
-        for row in meta._raw(f) or []:
+
+    def add(data):
+        if isinstance(data, dict):
+            ids.update(k for k in data if isinstance(k, str))
+            rows = list(data.values())
+        else:
+            rows = data or []
+        for row in rows:
             if not isinstance(row, dict):
                 continue
-            if key and row.get(key):
-                ids.add(row[key])
-            for cid in row.get("core", []) + row.get("addons", []):
+            if row.get("id"):
+                ids.add(row["id"])
+            for cid in ((row.get("core") or []) + (row.get("addons") or [])):
                 ids.add(cid)
-    return ids
+
+    for name in ("minions.json", "tavern_spells.json", "trinkets.json",
+                 "tokens.json", "cards.json", "timewarp.json",
+                 "deities.json", "comps.json"):
+        add(meta._raw(name))
+    prem = meta._raw("premium_minions.json") or {}
+    if isinstance(prem, dict):
+        ids.update(prem)
+        for row in prem.values():
+            if isinstance(row, dict):
+                ids.add(row.get("id"))
+                ids.add(row.get("base"))
+    return {i for i in ids if i}
 
 
 def _answered_gaps():

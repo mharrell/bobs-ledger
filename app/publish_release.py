@@ -109,6 +109,7 @@ EXCLUDE_PATHS = {
 }
 
 EXCLUDE_FILES = {".art_miss.json", ".cards_cache.json",
+                 "unknown_cards.json",
                  ".trinkets_hsjson_cache.json", ".trinkets_guides_cache.json",
                  ".cards_full.json", ".observed_tribes.json",
                  ".patch_state.json", ".patch_config.json",
