@@ -3102,7 +3102,7 @@
   "id": "BG36_640",
   "name": "Gatekeeper Amalgam",
   "cost": 3,
-  "tribe": "All",
+  "tribe": null,
   "attack": 6,
   "health": 6,
   "mechanics": [
@@ -3515,7 +3515,7 @@
   "id": "BG34_320",
   "name": "The Last One Standing",
   "cost": 3,
-  "tribe": "All",
+  "tribe": null,
   "attack": 10,
   "health": 10,
   "mechanics": [

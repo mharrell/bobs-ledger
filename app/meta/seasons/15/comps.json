@@ -1,319 +1,333 @@
 {
-  "_enable_note": "Season 15 comps; scraped from the live tier list on 2026-12-09.",
-  "undead-overflow": {
-    "name": "Undead - Overflow",
-    "difficulty": "Medium",
-    "meta_tier": "S",
-    "core": [
-      "BG30_129",
-      "BG25_354",
-      "BG37_871",
-      "BG34_694"
-    ],
-    "addons": [
-      "BG30_124",
-      "BGS_078",
-      "BG35_883"
-    ],
-    "summary": "Overflow your board to scale",
-    "when_to_commit": "Scaretaker + Catacomb Crasher or Wintergrasp Ghoul + Titus Rivendare",
-    "common_enablers": "Scaretaker\r\nWintergrasp Ghoul",
-    "representative_card": "BG30_129",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Undead"
-  },
-  "demons-apm-shop-buff": {
-    "name": "Demons - APM Shop Buff",
-    "difficulty": "Easy",
-    "meta_tier": "S",
-    "core": [
-      "BG37_006",
-      "BG32_892",
-      "BG31_871",
-      "BG32_873",
-      "BG33_825",
-      "BG33_823"
-    ],
-    "addons": [
-      "BG35_155",
-      "BG_LOE_077",
-      "BG26_523",
-      "BG37_022"
-    ],
-    "summary": "Cast spells to consume buffed shop.",
-    "when_to_commit": "Early Sky Admiral Rogers + Proud Privateer or early Nonchalant Napper",
-    "common_enablers": "Sky Admiral Rogers",
-    "representative_card": "BG31_871",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Demon"
-  },
-  "murlocs-apm": {
-    "name": "Murlocs - APM",
-    "difficulty": "Easy",
-    "meta_tier": "S",
-    "core": [
-      "BG37_022",
-      "BG_LOE_077",
-      "BG22_403",
-      "BG37_864",
-      "BG26_354"
-    ],
-    "addons": [
-      "BG27_556",
-      "BG34_142",
-      "BG31_149",
-      "BG36_704",
-      "BG37_863",
-      "BG33_893"
-    ],
-    "summary": "Cast tavern 3 spells to scale Murlocs",
-    "when_to_commit": "Brann Bronzebeard  + Gorloc Gardener",
-    "common_enablers": "Brann Bronzebeard\r\nGorloc Gardener",
-    "representative_card": "BG33_893",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Murloc"
-  },
-  "quilboar-keywords": {
-    "name": "Quilboar - Keywords",
-    "difficulty": "Hard",
-    "meta_tier": "A",
-    "core": [
-      "BG33_885",
-      "BG35_431",
-      "BG37_312",
-      "BG37_034"
-    ],
-    "addons": [
-      "BG26_160",
-      "BG35_433",
-      "BG23_017",
-      "BG37_038",
-      "BG31_301",
-      "BG26_ICC_901"
-    ],
-    "summary": "Play gems end of turn",
-    "when_to_commit": "Gem scaling (Sanguine Refiner) + Voidtouched Geopriestess",
-    "common_enablers": "Gem scaling (Sanguine Refiner)",
-    "representative_card": "BG35_431",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Quilboar"
-  },
-  "dragons-nether-drake": {
-    "name": "Dragons - Nether Drake",
-    "difficulty": "Hard",
-    "meta_tier": "A",
-    "core": [
-      "BG26_ICC_901",
-      "BG24_003",
-      "BG31_301"
-    ],
-    "addons": [
-      "BG37_012",
-      "BG28_595"
-    ],
-    "summary": "Scale Dragons end of turn",
-    "when_to_commit": "Nether Drake + Drakkari Enchanter or Efficient Engineer",
-    "common_enablers": "Nether Drake",
-    "representative_card": "BG24_003",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Dragon"
-  },
-  "aberrations-ooze": {
-    "name": "Aberrations - Ooze",
-    "difficulty": "Medium",
-    "meta_tier": "A",
-    "core": [
-      "BG37_052",
-      "BG37_512",
-      "BG37_051",
-      "BG25_354",
-      "BG37_514"
-    ],
-    "addons": [
-      "BG37_510",
-      "BG37_049",
-      "BG37_521"
-    ],
-    "summary": "Discard oozes to buff abberation",
-    "when_to_commit": "Ooze generation (Ominous Ooze) + discard (Shambling Shadowfiend).",
-    "common_enablers": "Ooze generation (Ominous Ooze",
-    "representative_card": "BG37_514",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Aberration"
-  },
-  "menagerie": {
-    "name": "Menagerie",
-    "difficulty": "Medium",
-    "meta_tier": "A",
-    "core": [
-      "BG_LOE_077",
-      "BG35_883",
-      "BG36_640"
-    ],
-    "addons": [
-      "BG32_821",
-      "BG37_323",
-      "BG37_326"
-    ],
-    "summary": "Cast targetted spells to scale all tribes",
-    "when_to_commit": "Gatekeeper Amalgam + Balinda Stonehearth or spell power (Felfire Conjurer)",
-    "common_enablers": "Spell power (Felfire Conjurer)\r\nGatekeeper Amalgam",
-    "representative_card": "BG36_640",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": null
-  },
-  "dragons-dragonstorm": {
-    "name": "Dragons - Dragonstorm",
-    "difficulty": "Medium",
-    "meta_tier": "B",
-    "core": [
-      "BG31_301",
-      "BG37_012",
-      "BG26_ICC_901",
-      "BG32_821",
-      "BG37_011"
-    ],
-    "addons": [
-      "BG28_595"
-    ],
-    "summary": "Cast Dragonstorm to buff dragons end of turn",
-    "when_to_commit": "Drakkari Enchanter + Twilight Traverser + Efficient Engineer for good econ and triples",
-    "common_enablers": "Twilight Traverser",
-    "representative_card": "BG37_011",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Dragon"
-  },
-  "beasts-goldrinn": {
-    "name": "Beasts - Goldrinn",
-    "difficulty": "Medium",
-    "meta_tier": "B",
-    "core": [
-      "BGS_018",
-      "BG25_354",
-      "BGS_078",
-      "BG26_802",
-      "BG35_604"
-    ],
-    "addons": [
-      "BG36_204",
-      "BG19_010",
-      "BG26_800"
-    ],
-    "summary": "Scale summoned beasts in combat",
-    "when_to_commit": "Goldrinn, the Great Wolf + Monstrous Macaw or Titus Rivendare",
-    "common_enablers": "Headhunter Gryphon\r\nMonstrous Macaw",
-    "representative_card": "BGS_018",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Beast"
-  },
-  "elementals-keyword": {
-    "name": "Elementals - Keyword",
-    "difficulty": "Hard",
-    "meta_tier": "B",
-    "core": [
-      "BG37_888",
-      "BG37_312"
-    ],
-    "addons": [
-      "BG37_883",
-      "BG37_038",
-      "BG37_016",
-      "BG37_886",
-      "BG23_318",
-      "BGS_126",
-      "BG22_402"
-    ],
-    "summary": "Add keywords to scale board",
-    "when_to_commit": "Desert Duelist + Keyword generation (Temple Keeper)",
-    "common_enablers": "Desert Duelist",
-    "representative_card": "BG37_888",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Elemental"
-  },
-  "pirates-apm-bounties": {
-    "name": "Pirates - APM Bounties",
-    "difficulty": "Easy",
-    "meta_tier": "B",
-    "core": [
-      "BG33_823",
-      "BG33_826",
-      "BG_LOE_077",
-      "BG33_825"
-    ],
-    "addons": [
-      "BG26_810",
-      "BG37_033",
-      "BG27_005"
-    ],
-    "summary": "Use infinite money to scale pirates",
-    "when_to_commit": "Sky Admiral Rogers + Proud Privateer infinite gold",
-    "common_enablers": "Sky Admiral Rogers",
-    "representative_card": "BG33_823",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Pirate"
-  },
-  "dragons-apm-evoker": {
-    "name": "Dragons - APM Evoker",
-    "difficulty": "Easy",
-    "meta_tier": "B",
-    "core": [
-      "BG29_813",
-      "BG32_822",
-      "BG33_823",
-      "BG33_825"
-    ],
-    "addons": [
-      "BG_LOE_077",
-      "BG24_500"
-    ],
-    "summary": "Cast spells to scale dragons",
-    "when_to_commit": "Fire-forged Evoker + Sky Admiral Rogers + Proud Privateer",
-    "common_enablers": "Sky Admiral Rogers",
-    "representative_card": "BG32_822",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Dragon"
-  },
-  "eclectic-lightfang": {
-    "name": "Eclectic Lightfang",
-    "difficulty": "Hard",
-    "meta_tier": "B",
-    "core": [
-      "BG26_ICC_901",
-      "BG31_301",
-      "BG37_318"
-    ],
-    "addons": [
-      "BG26_817",
-      "BG37_182"
-    ],
-    "summary": "Scale all tribes end of turn",
-    "when_to_commit": "Eclectic Musician + Drakkari Enchanter or Efficient Engineer",
-    "common_enablers": "Eclectic Musician",
-    "representative_card": "BG37_318",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": null
-  },
-  "mechs-divine-shield": {
-    "name": "Mechs - Divine Shield",
-    "difficulty": "Medium",
-    "meta_tier": "B",
-    "core": [
-      "BG37_173",
-      "BG35_883",
-      "BG37_182",
-      "BGS_071",
-      "BG37_178"
-    ],
-    "addons": [
-      "BG37_019",
-      "BG33_809",
-      "BG36_854"
-    ],
-    "summary": "Play spells to buff Divine Shields",
-    "when_to_commit": "Surging Sanctifier + Light Generator",
-    "common_enablers": "Divine shield midgame (Hammer Hero)",
-    "representative_card": "BG28_741",
-    "source": "hsreplay.net comp pages (scrape_comps.py)",
-    "tribe": "Mech"
-  }
+ "_enable_note": "Season 15 comps; scraped from the live tier list on 2026-12-09.",
+ "undead-overflow": {
+  "name": "Undead - Overflow",
+  "difficulty": "Medium",
+  "meta_tier": "S",
+  "core": [
+   "BG30_129",
+   "BG25_354",
+   "BG37_871",
+   "BG34_694"
+  ],
+  "addons": [
+   "BG30_124",
+   "BGS_078",
+   "BG35_883"
+  ],
+  "summary": "Overflow your board to scale",
+  "when_to_commit": "Scaretaker + Catacomb Crasher or Wintergrasp Ghoul + Titus Rivendare",
+  "common_enablers": "Scaretaker\r\nWintergrasp Ghoul",
+  "representative_card": "BG30_129",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Undead",
+  "how_to_play": "Token-overflow Undead: keep the board wide and keep summoning into a full board so Catacomb Crasher turns every excess summon into +2/+2 permanently. Titus doubles the Tomb Turning and Tentacle deathrattles, Scaretaker's Activate copies Unholy Ritual onto another Undead, and Thundering Abomination is the payoff once the board is full. Balinda doubles the targeted buffs; buy bodies, not raw stats."
+ },
+ "demons-apm-shop-buff": {
+  "name": "Demons - APM Shop Buff",
+  "difficulty": "Easy",
+  "meta_tier": "S",
+  "core": [
+   "BG37_006",
+   "BG32_892",
+   "BG31_871",
+   "BG32_873",
+   "BG33_825",
+   "BG33_823"
+  ],
+  "addons": [
+   "BG35_155",
+   "BG_LOE_077",
+   "BG26_523",
+   "BG37_022"
+  ],
+  "summary": "Cast spells to consume buffed shop.",
+  "when_to_commit": "Early Sky Admiral Rogers + Proud Privateer or early Nonchalant Napper",
+  "common_enablers": "Sky Admiral Rogers",
+  "representative_card": "BG31_871",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Demon",
+  "how_to_play": "The shop is the engine. Cast every cheap Tavern spell so Batty Terrorguard feeds a Tavern minion to a Demon, and let Ashen Corruptor turn hero damage into a Tavern-wide buff; Rogers and Proud Privateer convert the same Gold into doubled Bounties. Tichondrius makes the damage permanent on your Demons, Brann doubles the battlecries, and Twisted Wrathguard keeps Fodder in the next refresh."
+ },
+ "murlocs-apm": {
+  "name": "Murlocs - APM",
+  "difficulty": "Easy",
+  "meta_tier": "S",
+  "core": [
+   "BG37_022",
+   "BG_LOE_077",
+   "BG22_403",
+   "BG37_864",
+   "BG26_354"
+  ],
+  "addons": [
+   "BG27_556",
+   "BG34_142",
+   "BG31_149",
+   "BG36_704",
+   "BG37_863",
+   "BG33_893"
+  ],
+  "summary": "Cast tavern 3 spells to scale Murlocs",
+  "when_to_commit": "Brann Bronzebeard  + Gorloc Gardener",
+  "common_enablers": "Brann Bronzebeard\r\nGorloc Gardener",
+  "representative_card": "BG33_893",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Murloc",
+  "how_to_play": "Cycle cheap minions and Tavern spells: Gorloc Gardener keeps handing you Tier 3 spells, Brann doubles Ambitious Recruit and Bubble Gunner, and Young Murk-Eye re-triggers those battlecries at end of turn. Shamanic Tidecaller turns every Murloc-targeted spell into hand and board stats. The combat payoff is Choral Mrrrglr gaining the hand's stats, with Diremuck Forager and Costume Enthusiast pulling the biggest hand Murloc into the fight."
+ },
+ "quilboar-keywords": {
+  "name": "Quilboar - Keywords",
+  "difficulty": "Hard",
+  "meta_tier": "A",
+  "core": [
+   "BG33_885",
+   "BG35_431",
+   "BG37_312",
+   "BG37_034"
+  ],
+  "addons": [
+   "BG26_160",
+   "BG35_433",
+   "BG23_017",
+   "BG37_038",
+   "BG31_301",
+   "BG26_ICC_901"
+  ],
+  "summary": "Play gems end of turn",
+  "when_to_commit": "Gem scaling (Sanguine Refiner) + Voidtouched Geopriestess",
+  "common_enablers": "Gem scaling (Sanguine Refiner)",
+  "representative_card": "BG35_431",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Quilboar",
+  "how_to_play": "Stack Bonus Keywords so Voidtouched Geopriestess turns each gain into two Blood Gems on the whole board; Earthsong Shaman's end-of-turn Blood Gem repeats for every keyword it has, and Drakkari Enchanter or Efficient Engineer multiply those triggers. Temple Keeper and Brutal Bristlethorn are the keyword sources, while Sanguine Refiner, Prickly Piper and Sanguine Champion permanently fatten the Gems."
+ },
+ "dragons-nether-drake": {
+  "name": "Dragons - Nether Drake",
+  "difficulty": "Hard",
+  "meta_tier": "A",
+  "core": [
+   "BG26_ICC_901",
+   "BG24_003",
+   "BG31_301"
+  ],
+  "addons": [
+   "BG37_012",
+   "BG28_595"
+  ],
+  "summary": "Scale Dragons end of turn",
+  "when_to_commit": "Nether Drake + Drakkari Enchanter or Efficient Engineer",
+  "common_enablers": "Nether Drake",
+  "representative_card": "BG24_003",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Dragon",
+  "how_to_play": "Slow end-of-turn Dragon scaling: Nether Drake gives your Dragons +2/+2 every turn and improves itself, Drakkari Enchanter doubles that trigger, and Efficient Engineer fires it again on demand. Twilight Traverser adds a Chromadrake each turn for another body and effect. Keep the board Dragons and let the compounding buff carry the late game."
+ },
+ "aberrations-ooze": {
+  "name": "Aberrations - Ooze",
+  "difficulty": "Medium",
+  "meta_tier": "A",
+  "core": [
+   "BG37_052",
+   "BG37_512",
+   "BG37_051",
+   "BG25_354",
+   "BG37_514"
+  ],
+  "addons": [
+   "BG37_510",
+   "BG37_049",
+   "BG37_521"
+  ],
+  "summary": "Discard oozes to buff abberation",
+  "when_to_commit": "Ooze generation (Ominous Ooze) + discard (Shambling Shadowfiend).",
+  "common_enablers": "Ooze generation (Ominous Ooze",
+  "representative_card": "BG37_514",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Aberration",
+  "how_to_play": "Discard is the resource: Shambling Shadowfiend discards a card and its neighbours for Gold, and every discard improves Tainted Tormentor's summoned Aberrations. Ominous Ooze and Sickly Ooze generate Growing Oozes, Titus doubles those deathrattles, and Faceless Necromancer gives the left-most Aberration Reborn. Discard the fringe cards, never the engine."
+ },
+ "menagerie": {
+  "name": "Menagerie",
+  "difficulty": "Medium",
+  "meta_tier": "A",
+  "core": [
+   "BG_LOE_077",
+   "BG35_883",
+   "BG36_640"
+  ],
+  "addons": [
+   "BG32_821",
+   "BG37_323",
+   "BG37_326"
+  ],
+  "summary": "Cast targetted spells to scale all tribes",
+  "when_to_commit": "Gatekeeper Amalgam + Balinda Stonehearth or spell power (Felfire Conjurer)",
+  "common_enablers": "Spell power (Felfire Conjurer)\r\nGatekeeper Amalgam",
+  "representative_card": "BG36_640",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": null,
+  "how_to_play": "Keep one minion of each type so the type payoffs stay live. Gatekeeper Amalgam counts as every type and turns a targeted spell into Misplaced Tea Set, Balinda doubles that spell, and Brann doubles the battlecries; Ribbiting Magician improves your Tavern spells and Flying Monkey supplies the bananas. It is a value board, not a single-engine comp."
+ },
+ "dragons-dragonstorm": {
+  "name": "Dragons - Dragonstorm",
+  "difficulty": "Medium",
+  "meta_tier": "B",
+  "core": [
+   "BG31_301",
+   "BG37_012",
+   "BG26_ICC_901",
+   "BG32_821",
+   "BG37_011"
+  ],
+  "addons": [
+   "BG28_595"
+  ],
+  "summary": "Cast Dragonstorm to buff dragons end of turn",
+  "when_to_commit": "Drakkari Enchanter + Twilight Traverser + Efficient Engineer for good econ and triples",
+  "common_enablers": "Twilight Traverser",
+  "representative_card": "BG37_011",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Dragon",
+  "how_to_play": "Scaled Sovereign's Activate casts Dragonstorm and every Dragon you play refreshes it, so the plan is to keep playing Dragons and firing Dragonstorm. Drakkari Enchanter and Efficient Engineer multiply Twilight Traverser's end-of-turn Chromadrakes, and Felfire Conjurer fills the Dragon/Demon slot. The comp is repetition, not one big turn."
+ },
+ "beasts-goldrinn": {
+  "name": "Beasts - Goldrinn",
+  "difficulty": "Medium",
+  "meta_tier": "B",
+  "core": [
+   "BGS_018",
+   "BG25_354",
+   "BGS_078",
+   "BG26_802",
+   "BG35_604"
+  ],
+  "addons": [
+   "BG36_204",
+   "BG19_010",
+   "BG26_800"
+  ],
+  "summary": "Scale summoned beasts in combat",
+  "when_to_commit": "Goldrinn, the Great Wolf + Monstrous Macaw or Titus Rivendare",
+  "common_enablers": "Headhunter Gryphon\r\nMonstrous Macaw",
+  "representative_card": "BGS_018",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Beast",
+  "how_to_play": "Goldrinn's deathrattle gives your Beasts +5/+5 for the rest of the game; Titus doubles it and Monstrous Macaw repeats the key deathrattle. Banana Slamma doubles the Attack of Beasts summoned in combat, while Sewer Lord, Sewer Rat and Manasaber build the summon board. Every combat should leave the Beasts bigger than the last."
+ },
+ "elementals-keyword": {
+  "name": "Elementals - Keyword",
+  "difficulty": "Hard",
+  "meta_tier": "B",
+  "core": [
+   "BG37_888",
+   "BG37_312"
+  ],
+  "addons": [
+   "BG37_883",
+   "BG37_038",
+   "BG37_016",
+   "BG37_886",
+   "BG23_318",
+   "BGS_126",
+   "BG22_402"
+  ],
+  "summary": "Add keywords to scale board",
+  "when_to_commit": "Desert Duelist + Keyword generation (Temple Keeper)",
+  "common_enablers": "Desert Duelist",
+  "representative_card": "BG37_888",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Elemental",
+  "how_to_play": "Desert Duelist is the payoff: every friendly Bonus Keyword gives your minions +6/+6. Temple Keeper, Brutal Bristlethorn, Effusive Dancer and Mantid Queen are the keyword sources; Wave Watcher's end-of-turn buff repeats for each different keyword, and Crafty Cookfire's Mission rewards eight keyword gains. Keep the board wide so each keyword hits more bodies."
+ },
+ "pirates-apm-bounties": {
+  "name": "Pirates - APM Bounties",
+  "difficulty": "Easy",
+  "meta_tier": "B",
+  "core": [
+   "BG33_823",
+   "BG33_826",
+   "BG_LOE_077",
+   "BG33_825"
+  ],
+  "addons": [
+   "BG26_810",
+   "BG37_033",
+   "BG27_005"
+  ],
+  "summary": "Use infinite money to scale pirates",
+  "when_to_commit": "Sky Admiral Rogers + Proud Privateer infinite gold",
+  "common_enablers": "Sky Admiral Rogers",
+  "representative_card": "BG33_823",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Pirate",
+  "how_to_play": "Spend Gold in 5 and 9 chunks so Gunpowder Courier and Sky Admiral Rogers keep firing, then let Wizened Captain and Timecap'n Hooktail turn every Tavern spell into Pirate stats. Proud Privateer doubles the Bounties and Brann doubles the battlecries; Freedom Fighter rewards the cheap buys that keep the cycle going. Buy, cast, repeat."
+ },
+ "dragons-apm-evoker": {
+  "name": "Dragons - APM Evoker",
+  "difficulty": "Easy",
+  "meta_tier": "B",
+  "core": [
+   "BG29_813",
+   "BG32_822",
+   "BG33_823",
+   "BG33_825"
+  ],
+  "addons": [
+   "BG_LOE_077",
+   "BG24_500"
+  ],
+  "summary": "Cast spells to scale dragons",
+  "when_to_commit": "Fire-forged Evoker + Sky Admiral Rogers + Proud Privateer",
+  "common_enablers": "Sky Admiral Rogers",
+  "representative_card": "BG32_822",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Dragon",
+  "how_to_play": "Cast Tavern spells to improve Fire-forged Evoker permanently, then let its start-of-combat Dragon buff carry the fight. Persistent Poet keeps the Bonus Keywords and stats gained in combat on adjacent Dragons, Amber Guardian adds a Divine Shield, and Rogers/Privateer turn the spell spending into Bounties. Keep the Dragons next to the Poet."
+ },
+ "eclectic-lightfang": {
+  "name": "Eclectic Lightfang",
+  "difficulty": "Hard",
+  "meta_tier": "B",
+  "core": [
+   "BG26_ICC_901",
+   "BG31_301",
+   "BG37_318"
+  ],
+  "addons": [
+   "BG26_817",
+   "BG37_182"
+  ],
+  "summary": "Scale all tribes end of turn",
+  "when_to_commit": "Eclectic Musician + Drakkari Enchanter or Efficient Engineer",
+  "common_enablers": "Eclectic Musician",
+  "representative_card": "BG37_318",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": null,
+  "how_to_play": "Eclectic Musician gives a friendly minion of each type +3/+3 at end of turn and improves; Drakkari Enchanter doubles it and Efficient Engineer fires it again. Keep a wide type spread so every end-of-turn has targets, and use Blade Collector and Defense Mechanism as the utility bodies while the stats compound. The classic Lightfang value board."
+ },
+ "mechs-divine-shield": {
+  "name": "Mechs - Divine Shield",
+  "difficulty": "Medium",
+  "meta_tier": "B",
+  "core": [
+   "BG37_173",
+   "BG35_883",
+   "BG37_182",
+   "BGS_071",
+   "BG37_178"
+  ],
+  "addons": [
+   "BG37_019",
+   "BG33_809",
+   "BG36_854"
+  ],
+  "summary": "Play spells to buff Divine Shields",
+  "when_to_commit": "Surging Sanctifier + Light Generator",
+  "common_enablers": "Divine shield midgame (Hammer Hero)",
+  "representative_card": "BG28_741",
+  "source": "hsreplay.net comp pages (scrape_comps.py)",
+  "tribe": "Mech",
+  "how_to_play": "Keep Divine Shields cycling: Defense Mechanism and Deflect-o-Bot re-grant shields, Surging Sanctifier casts Sanctify whenever you target it, and Balinda doubles the targeted spell. Light Generator and Hammer Hero turn each shield loss into permanent Tavern-spell Attack or board stats, while Rescue Bot and Divine Sparkbot refill the board. Attrition, not a single alpha strike."
+ }
 }
