@@ -1,0 +1,1931 @@
+{
+ "_comment": "Timewarped Tavern: on turns 6 (minor) and 9 (major) spend Chronum on these cards, which are not in Bob's Tavern. Imported from the 37.2 card data (BG34_Giant); base cards only, golden variants omitted.",
+ "turns": {
+  "minor": 6,
+  "major": 9
+ },
+ "currency": "Chronum",
+ "cards": [
+  {
+   "id": "BG34_Giant_336",
+   "name": "Timewarped Amalgam",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 9,
+   "tribe": "All",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "After you play a minion,\ngive minions of its type in\nthe Tavern +4/+4 this game."
+  },
+  {
+   "id": "BG34_Giant_596",
+   "name": "Timewarped Archimonde",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "tribe": "Demon",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After your hero takes\ndamage, rewind it and\nreduce the Cost of your next\nTavern spell by (1)."
+  },
+  {
+   "id": "BG34_Giant_801",
+   "name": "Timewarped Astrogill",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "tribe": "Murloc",
+   "mechanics": [],
+   "text": "While this is in your hand, after a different friendly Murloc gains stats, gain +3/+2."
+  },
+  {
+   "id": "BG34_Giant_777",
+   "name": "Timewarped Behemoth",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 9,
+   "health": 11,
+   "tribe": "Elemental",
+   "mechanics": [
+    "TAUNT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Taunt\nAfter you buy an Elemental,\ngain its stats."
+  },
+  {
+   "id": "BG34_Giant_102",
+   "name": "Timewarped Bonker",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 14,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "BACON_RALLY",
+    "WINDFURY"
+   ],
+   "text": "[x]Windfury\nRally: This plays 2\npermanent Blood Gems on\n   all your other minions."
+  },
+  {
+   "id": "BG34_Giant_104",
+   "name": "Timewarped Bristler",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 6,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Deathrattle: Give this\nminion's Blood Gems to\n2 different friendly\nQuilboar."
+  },
+  {
+   "id": "BG34_Giant_618",
+   "name": "Timewarped Caretaker",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "tribe": "Undead",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Deathrattle: Summon five 1/1\nSkeletons. Any that don't fit\ngive your Undead +1 Attack this\n   game (wherever they are)."
+  },
+  {
+   "id": "BG34_Giant_042",
+   "name": "Timewarped Chameleon",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 15,
+   "tribe": "Beast",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Start of Combat: Transform into a copy of the minion to the left of this."
+  },
+  {
+   "id": "BG34_Giant_680",
+   "name": "Timewarped Collector",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 12,
+   "health": 12,
+   "tribe": "Pirate",
+   "mechanics": [
+    "BACON_RALLY",
+    "START_OF_COMBAT"
+   ],
+   "text": "[x]Also damages adjacent\nminions. Rally: If you control\nanother Golden minion, gain\nDivine Shield."
+  },
+  {
+   "id": "BG34_Giant_654",
+   "name": "Timewarped Deadstomper",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 12,
+   "tribe": "Undead/Beast",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you summon a minion,\ngive your minions\n+4 Attack permanently."
+  },
+  {
+   "id": "BG34_Giant_376",
+   "name": "Timewarped Deios",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 10,
+   "tribe": null,
+   "mechanics": [
+    "AURA"
+   ],
+   "text": "Your Battlecries, Deathrattles, and Rallies trigger twice."
+  },
+  {
+   "id": "BG34_Giant_610",
+   "name": "Timewarped Electron",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 9,
+   "health": 9,
+   "tribe": "Mech",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you cast 2 Tavern\nspells, Magnetize a 4/4\nSatellite to all your Mechs.\n(2 left!)"
+  },
+  {
+   "id": "BG34_Giant_317",
+   "name": "Timewarped Expeditioner",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 12,
+   "tribe": "Murloc",
+   "mechanics": [
+    "DIVINE_SHIELD",
+    "TAUNT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Taunt, Divine Shield.\nAfter this gains stats, also give\nthe stats to the two left-most\nminions in your hand."
+  },
+  {
+   "id": "BG34_Giant_034",
+   "name": "Timewarped Geist",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 10,
+   "health": 6,
+   "tribe": "Undead",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "Deathrattle: Your Tavern spells give an extra +2/+2 this game."
+  },
+  {
+   "id": "BG34_Giant_644",
+   "name": "Timewarped Gemsplitter",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 5,
+   "health": 10,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "DIVINE_SHIELD",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Divine Shield. After a friendly\nminion loses Divine Shield,\nyour Blood Gems give an extra\n+1 Attack this game."
+  },
+  {
+   "id": "BG34_Giant_609",
+   "name": "Timewarped Ghoul-acabra",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 15,
+   "tribe": "Undead/Beast",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you trigger a\nDeathrattle, give your\nminions +3/+2\npermanently."
+  },
+  {
+   "id": "BG34_Giant_035",
+   "name": "Timewarped Glowscale",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 12,
+   "tribe": "Naga",
+   "mechanics": [
+    "BACON_SPELLCRAFT_ID",
+    "TAUNT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Taunt\nSpellcraft: Give a minion Divine Shield."
+  },
+  {
+   "id": "BG34_Giant_362",
+   "name": "Timewarped Goldrinn",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 12,
+   "health": 12,
+   "tribe": "Beast",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "Deathrattle: Cast Goldrinn's Blessing twice."
+  },
+  {
+   "id": "BG34_Giant_656",
+   "name": "Timewarped Grease Bot",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 12,
+   "tribe": "Mech",
+   "mechanics": [
+    "DIVINE_SHIELD",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Divine Shield. After a friendly\nminion loses Divine Shield,\ngive your minions +3/+3\npermanently."
+  },
+  {
+   "id": "BG34_Giant_342",
+   "name": "Timewarped Hag",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 8,
+   "tribe": "Undead",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Start of Combat: Give the\nUndead to the right Reborn and\n\"This is Reborn with full Health\nand enchantments\"."
+  },
+  {
+   "id": "BG34_Giant_370",
+   "name": "Timewarped Hawkstrider",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 8,
+   "health": 4,
+   "tribe": "Beast",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Start of Combat: Trigger\nall friendly Deathrattles."
+  },
+  {
+   "id": "BG34_Giant_015",
+   "name": "Timewarped Hooktail",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 12,
+   "tribe": "Dragon/Pirate",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Whenever you cast a\nTavern spell, give your\nminions +3/+3."
+  },
+  {
+   "id": "BG34_Giant_040",
+   "name": "Timewarped Ichoron",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 4,
+   "tribe": "Elemental",
+   "mechanics": [
+    "DIVINE_SHIELD",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Divine Shield\nWhenever you play a minion,\ngive it Divine Shield."
+  },
+  {
+   "id": "BG34_Giant_674",
+   "name": "Timewarped Icky Imp",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 12,
+   "health": 12,
+   "tribe": "Demon",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "Deathrattle: Summon 2 Imps with this minion's maximum stats."
+  },
+  {
+   "id": "BG34_Giant_597",
+   "name": "Timewarped Immortal",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 8,
+   "health": 8,
+   "tribe": "Mech",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Start of Combat: Gain the stats of adjacent minions."
+  },
+  {
+   "id": "BG34_Giant_120",
+   "name": "Timewarped Interpreter",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 8,
+   "tribe": "Mech",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Whenever you play or\nMagnetize a Mech, give\nyour Mechs +3/+3."
+  },
+  {
+   "id": "BG34_Giant_313",
+   "name": "Timewarped Kil'jaeden",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 7,
+   "tribe": "Demon",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]The Tavern offers two extra\nDemons with +7/+7\nwhenever it is Refreshed.\n  (Upgrades each turn!)"
+  },
+  {
+   "id": "BG34_Giant_678",
+   "name": "Timewarped Lava Lurker",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 8,
+   "health": 9,
+   "tribe": "Naga",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you cast a Spellcraft\nspell from hand on a minion,\nalso cast a permanent copy\n       on this. (Twice per turn.)"
+  },
+  {
+   "id": "BG34_Giant_608",
+   "name": "Timewarped Lil' Quilboar",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "DEATHRATTLE",
+    "REBORN"
+   ],
+   "text": "[x]Reborn\nDeathrattle: This plays 3\nBlood Gems on all your\nQuilboar."
+  },
+  {
+   "id": "BG34_Giant_683",
+   "name": "Timewarped Lucky Egg",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 2,
+   "health": 2,
+   "tribe": null,
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]In two turns, choose from \nthree Golden Tier 7 minions\nto transform into.\n(2 turns left!)"
+  },
+  {
+   "id": "BG34_Giant_619",
+   "name": "Timewarped Magnanimoose",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 8,
+   "health": 2,
+   "tribe": "Beast",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Deathrattle: Summon and\nget a minion from a random\nopponent's warband."
+  },
+  {
+   "id": "BG34_Giant_006",
+   "name": "Timewarped Molten Rock",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 7,
+   "tribe": "Elemental",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "After you play an Elemental, gain +1/+1 and improve this."
+  },
+  {
+   "id": "BG34_Giant_321",
+   "name": "Timewarped Mrrrglr",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 8,
+   "health": 8,
+   "tribe": "Murloc",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Start of Combat: Give\nadjacent Murlocs the stats\nof all the minions in\nyour hand."
+  },
+  {
+   "id": "BG34_Giant_318",
+   "name": "Timewarped Murk-Eye",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 12,
+   "health": 5,
+   "tribe": "Murloc",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "At the end of your turn, trigger all friendly Battlecries."
+  },
+  {
+   "id": "BG34_Giant_206",
+   "name": "Timewarped Murky",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "tribe": "Murloc",
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "[x]At the end of your turn,\ngain +2/+2. (Improved\nby each Battlecry you've\ntriggered this game!)"
+  },
+  {
+   "id": "BG34_Giant_320",
+   "name": "Timewarped Mystic",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 6,
+   "tribe": "Murloc",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you sell 3 Murlocs,\nyour Tavern spells give an\nextra +2/+1 this game.\n(3 left!)"
+  },
+  {
+   "id": "BG34_Giant_684",
+   "name": "Timewarped Mythrax",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 8,
+   "health": 9,
+   "tribe": "All",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Start of Combat: Gain the stats of 3 friendly minions of different types (except Timewarped Mythrax)."
+  },
+  {
+   "id": "BG34_Giant_205",
+   "name": "Timewarped Nalaa",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 13,
+   "health": 13,
+   "tribe": "All",
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "[x]At end of turn, give a friendly\nminion of each type +3/+3.\n(Improved by each Tavern spell\nyou've cast this turn!)"
+  },
+  {
+   "id": "BG34_Giant_687",
+   "name": "Timewarped Nest Swarmer",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 7,
+   "tribe": "Beast",
+   "mechanics": [
+    "BATTLECRY",
+    "BACON_RALLY",
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Battlecry, Deathrattle, and\nRally: Your Beetles have\n+2/+2 this game. Summon\na 2/2 Beetle."
+  },
+  {
+   "id": "BG34_Giant_309",
+   "name": "Timewarped Nine Frogs",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 12,
+   "health": 12,
+   "tribe": "Beast",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you buy a minion, get a\nrandom Tavern spell from\nthe same Tier. (9 left!)"
+  },
+  {
+   "id": "BG34_Giant_032",
+   "name": "Timewarped Nomi",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 10,
+   "health": 10,
+   "tribe": "Elemental",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "After you play an Elemental, give minions in the Tavern +5/+5 this game."
+  },
+  {
+   "id": "BG34_Giant_319",
+   "name": "Timewarped Painter",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 4,
+   "health": 9,
+   "tribe": "Murloc",
+   "mechanics": [
+    "END_OF_TURN_TRIGGER",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]At the end of your turn, give\nyour minions +1/+1.\nAfter you play a card from Tier 3\nor below, improve this."
+  },
+  {
+   "id": "BG34_Giant_327",
+   "name": "Timewarped Peggy",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 9,
+   "health": 5,
+   "tribe": "Pirate",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Whenever a card is added to your hand, give your Pirates +1/+1."
+  },
+  {
+   "id": "BG34_Giant_322",
+   "name": "Timewarped Pioneer",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 4,
+   "health": 13,
+   "tribe": "Naga",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "After you Refresh 3 times, get a random Spellcraft spell. (3 left!)"
+  },
+  {
+   "id": "BG34_Giant_314",
+   "name": "Timewarped Poet",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 7,
+   "tribe": "Dragon",
+   "mechanics": [
+    "DIVINE_SHIELD",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Divine Shield\nAll your Dragons keep\nBonus Keywords and stats\ngained in combat."
+  },
+  {
+   "id": "BG34_Giant_121",
+   "name": "Timewarped Probius",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 12,
+   "health": 7,
+   "tribe": "Mech",
+   "mechanics": [
+    "MAGNETIC"
+   ],
+   "text": "[x]Magnetic\nAfter you Magnetize this to\n  a Mech, make it Golden."
+  },
+  {
+   "id": "BG34_Giant_088",
+   "name": "Timewarped Promo-Drake",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 6,
+   "tribe": "Dragon",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Start of Combat: Give\nyour minions +5/+5.\nAt the end of your turn,\nimprove this."
+  },
+  {
+   "id": "BG34_Giant_325",
+   "name": "Timewarped Riplash",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 13,
+   "health": 5,
+   "tribe": "Naga",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "Deathrattle: Get a copy of the last Tavern spell you cast."
+  },
+  {
+   "id": "BG34_Giant_333",
+   "name": "Timewarped Scout",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 7,
+   "tribe": null,
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "[x]When you sell this, get 1\nrandom minion from\nTier 7. (Improves\neach turn!)"
+  },
+  {
+   "id": "BG34_Giant_110",
+   "name": "Timewarped Sea Glass",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 10,
+   "health": 8,
+   "tribe": "Elemental",
+   "mechanics": [
+    "BACON_RALLY",
+    "DIVINE_SHIELD"
+   ],
+   "text": "[x]Divine Shield\nRally: Double this minion's\nstats. (2 times per combat.)"
+  },
+  {
+   "id": "BG34_Giant_323",
+   "name": "Timewarped Secretary",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 5,
+   "health": 11,
+   "tribe": "Naga",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you cast 2 Spellcraft\nspells, get a random\nTavern spell. (2 left!)"
+  },
+  {
+   "id": "BG34_Giant_681",
+   "name": "Timewarped Shadequill",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 11,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "[x]At the end of your turn,\ngain the stats of the 3\nhighest-Health minions\nin the Tavern."
+  },
+  {
+   "id": "BG34_Giant_311",
+   "name": "Timewarped Shivarra",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 4,
+   "health": 2,
+   "tribe": "Demon",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Whenever a minion is\nconsumed, this gains\nits stats."
+  },
+  {
+   "id": "BG34_Giant_675",
+   "name": "Timewarped Stone Drake",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 6,
+   "tribe": "Elemental/Dragon",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Start of Combat: Gain the\nstats of all the minions\nyou sold this turn.\n(0/0)"
+  },
+  {
+   "id": "BG34_Giant_601",
+   "name": "Timewarped Stoneshell",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 4,
+   "health": 8,
+   "tribe": null,
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Start of Combat: Copy all\nfriendly Rallies (except\nother Stoneshells)."
+  },
+  {
+   "id": "BG34_Giant_324",
+   "name": "Timewarped Summoner",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 6,
+   "health": 9,
+   "tribe": "Elemental/Naga",
+   "mechanics": [
+    "BACON_SPELLCRAFT_ID",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Spellcraft: Choose a minion. Transform all minions in the Tavern into ones of its type, keeping Tiers."
+  },
+  {
+   "id": "BG34_Giant_686",
+   "name": "Timewarped Swirler",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 9,
+   "health": 9,
+   "tribe": "Elemental",
+   "mechanics": [
+    "AURA"
+   ],
+   "text": "Your Elementals give an extra +3/+3 this game."
+  },
+  {
+   "id": "BG34_Giant_021",
+   "name": "Timewarped Sylvar",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 10,
+   "tribe": "Pirate",
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "[x]At the end of your turn, give\nadjacent minions +8/+8.\nRepeat for each friendly\nGolden minion."
+  },
+  {
+   "id": "BG34_Giant_595",
+   "name": "Timewarped Tamuzo",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "tribe": "Beast",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you summon a\nminion in combat,\ndouble its stats."
+  },
+  {
+   "id": "BG34_Giant_335",
+   "name": "Timewarped Theotar",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 8,
+   "health": 8,
+   "tribe": "All",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you play a minion with\nno type, give a friendly\nminion of each type\n+6/+6."
+  },
+  {
+   "id": "BG34_Giant_328",
+   "name": "Timewarped Tide Razor",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 12,
+   "health": 8,
+   "tribe": "Pirate",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "Deathrattle: Summon and get 4 random Pirates."
+  },
+  {
+   "id": "BG34_Giant_326",
+   "name": "Timewarped Tony",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 12,
+   "health": 6,
+   "tribe": "Pirate",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "Deathrattle: Get a copy of Eyes of the Earth Mother."
+  },
+  {
+   "id": "BG34_Giant_010",
+   "name": "Timewarped Trickster",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 8,
+   "health": 8,
+   "tribe": "Demon",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Deathrattle: Give this\nminion's maximum stats to\nanother friendly minion."
+  },
+  {
+   "id": "BG34_Giant_676",
+   "name": "Timewarped Trumpeter",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 8,
+   "tribe": "Elemental",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you sell 5\nElementals, get a random\nElemental. (5 left!)"
+  },
+  {
+   "id": "BG34_Giant_105",
+   "name": "Timewarped Twirler",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 5,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "After you play a Blood Gem on this, cast Blood Gem Barrage."
+  },
+  {
+   "id": "BG34_Giant_677",
+   "name": "Timewarped Wargear",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "tribe": "Mech",
+   "mechanics": [
+    "MAGNETIC"
+   ],
+   "text": "Magnetic\nAfter you Magnetize this, double the target's stats."
+  },
+  {
+   "id": "BG34_Giant_331",
+   "name": "Timewarped Warghoul",
+   "cost": 1,
+   "pool": "major",
+   "tier": 5,
+   "attack": 9,
+   "health": 3,
+   "tribe": "Undead",
+   "mechanics": [
+    "DEATHRATTLE",
+    "TAUNT"
+   ],
+   "text": "[x]Taunt. Deathrattle: Trigger\nan adjacent minion's\nDeathrattle (except\n   Timewarped Warghoul)."
+  },
+  {
+   "id": "BG34_Giant_599",
+   "name": "Timewarped Whirl-O-Tron",
+   "cost": 2,
+   "pool": "major",
+   "tier": 5,
+   "attack": 7,
+   "health": 5,
+   "tribe": "Mech",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Start of Combat: Copy your\ntwo left-most Deathrattles\n(except other\nWhirl-O-Trons)."
+  },
+  {
+   "id": "BG34_Giant_591",
+   "name": "Timewarped Acolyte",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 4,
+   "health": 6,
+   "tribe": "Murloc",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "At the start of your turn, spin the Wheel of\nYogg-Saron."
+  },
+  {
+   "id": "BG34_Giant_009",
+   "name": "Timewarped Alleycat",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 7,
+   "health": 7,
+   "tribe": "Beast",
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "At the end of your turn, summon a Tabbycat with this minion's stats."
+  },
+  {
+   "id": "BG34_Giant_007",
+   "name": "Timewarped Annoy-o-Tron",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 6,
+   "tribe": "Mech",
+   "mechanics": [
+    "DIVINE_SHIELD",
+    "REBORN",
+    "TAUNT"
+   ],
+   "text": "Taunt\nDivine Shield\nReborn"
+  },
+  {
+   "id": "BG34_Giant_212",
+   "name": "Timewarped Archer",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 4,
+   "health": 9,
+   "tribe": "Naga",
+   "mechanics": [
+    "BACON_SPELLCRAFT_ID",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Spellcraft: Give a minion +12 Attack."
+  },
+  {
+   "id": "BG34_Giant_027",
+   "name": "Timewarped Arm",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 8,
+   "health": 8,
+   "tribe": null,
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Whenever a friendly\nminion is attacked, give it\n+8 Attack permanently."
+  },
+  {
+   "id": "BG34_Giant_071",
+   "name": "Timewarped Bassgill",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 7,
+   "health": 4,
+   "tribe": "Murloc",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Deathrattle: Summon the\nhighest-Health minion from\nyour hand and give it Divine\n     Shield for this combat only."
+  },
+  {
+   "id": "BG34_Giant_201",
+   "name": "Timewarped Boar",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 1,
+   "health": 1,
+   "tribe": "Beast",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Whenever every third friendly\nTimewarped Boar dies, get\na random Golden Beast.\n(0 left!)"
+  },
+  {
+   "id": "BG34_Giant_594",
+   "name": "Timewarped Botani",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 8,
+   "health": 6,
+   "tribe": null,
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "At the end of your turn,\nget a random minion\nof your Tier."
+  },
+  {
+   "id": "BG34_Giant_001",
+   "name": "Timewarped Busker",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 4,
+   "tribe": "Pirate",
+   "mechanics": [
+    "BATTLECRY",
+    "DEATHRATTLE"
+   ],
+   "text": "Battlecry and Deathrattle: Gain 1 Gold next turn."
+  },
+  {
+   "id": "BG34_Giant_679",
+   "name": "Timewarped Chimera",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 1,
+   "health": 8,
+   "tribe": "All",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Whenever this takes damage, give a friendly minion of each type +2/+1 permanently."
+  },
+  {
+   "id": "BG34_Giant_210",
+   "name": "Timewarped Commander",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 5,
+   "tribe": "Naga",
+   "mechanics": [
+    "BACON_SPELLCRAFT_ID",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Spellcraft: Give a minion\n+2/+2 for each friendly\nNaga."
+  },
+  {
+   "id": "BG34_Giant_302",
+   "name": "Timewarped Copter",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 4,
+   "health": 6,
+   "tribe": "Mech",
+   "mechanics": [
+    "AVENGE",
+    "DIVINE_SHIELD"
+   ],
+   "text": "Divine Shield\nAvenge (3): Get a\nrandom Mech."
+  },
+  {
+   "id": "BG34_Giant_012",
+   "name": "Timewarped Cyclone",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 1,
+   "tribe": "Elemental",
+   "mechanics": [
+    "DIVINE_SHIELD",
+    "REBORN",
+    "WINDFURY"
+   ],
+   "text": "Divine Shield\nWindfury\nReborn"
+  },
+  {
+   "id": "BG34_Giant_081",
+   "name": "Timewarped Deathswarmer",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 1,
+   "health": 9,
+   "tribe": "Undead",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Whenever this takes\ndamage, your Undead have\n+1 Attack this game\n(wherever they are)."
+  },
+  {
+   "id": "BG34_Giant_583",
+   "name": "Timewarped Devourer",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 5,
+   "tribe": "Demon",
+   "mechanics": [],
+   "text": "Activate (0): Consume another friendly minion to gain its stats and 3 Gold."
+  },
+  {
+   "id": "BG34_Giant_029",
+   "name": "Timewarped Dragonling",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 3,
+   "health": 3,
+   "tribe": "Dragon",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Start of Combat: Give this\nminion and its neighbors\n   stats equal to your Tier."
+  },
+  {
+   "id": "BG34_Giant_310",
+   "name": "Timewarped Elegist",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 3,
+   "health": 5,
+   "tribe": "Murloc",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]At the end of your turn,\ngive minions in your hand\nand board +2/+1."
+  },
+  {
+   "id": "BG34_Giant_038",
+   "name": "Timewarped Elise",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 7,
+   "tribe": null,
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "After you Refresh 5 times, make the highest-Tier minion in the Tavern Golden. (5 left!)"
+  },
+  {
+   "id": "BG34_Giant_332",
+   "name": "Timewarped Embalmer",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 10,
+   "health": 10,
+   "tribe": "Undead",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]One minion you summon\neach turn gains Reborn.\n(1 left!)"
+  },
+  {
+   "id": "BG34_Giant_590",
+   "name": "Timewarped Festergut",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 7,
+   "health": 3,
+   "tribe": "Undead",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Deathrattle: Summon\nand get a random\nUndead Creation."
+  },
+  {
+   "id": "BG34_Giant_305",
+   "name": "Timewarped Geomancer",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 2,
+   "health": 9,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "AVENGE"
+   ],
+   "text": "Avenge (5): Get a\nBlood Gem. Your Blood Gems give an extra +1/+1 this game."
+  },
+  {
+   "id": "BG34_Giant_041",
+   "name": "Timewarped Greenskeeper",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 9,
+   "tribe": "Dragon",
+   "mechanics": [
+    "BACON_RALLY"
+   ],
+   "text": "[x]Rally: Trigger your\nright-most Battlecry and\nDeathrattle."
+  },
+  {
+   "id": "BG34_Giant_068",
+   "name": "Timewarped Guard",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 10,
+   "tribe": "Mech",
+   "mechanics": [
+    "BACON_RALLY",
+    "DIVINE_SHIELD"
+   ],
+   "text": "[x]Divine Shield\nRally: Give a different\nfriendly minion Divine\nShield permanently."
+  },
+  {
+   "id": "BG34_Giant_593",
+   "name": "Timewarped Henchman",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 7,
+   "tribe": null,
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you kill a second\nminion each combat,\nget a plain copy of it."
+  },
+  {
+   "id": "BG34_Giant_588",
+   "name": "Timewarped Hunter",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 8,
+   "health": 5,
+   "tribe": "Mech",
+   "mechanics": [
+    "BATTLECRY",
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Battlecry and Deathrattle:\nGet a Pointy Arrow."
+  },
+  {
+   "id": "BG34_Giant_581",
+   "name": "Timewarped Hyena",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 3,
+   "health": 5,
+   "tribe": "Beast",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Whenever a friendly Beast dies, gain +2/+3 permanently."
+  },
+  {
+   "id": "BG34_Giant_306",
+   "name": "Timewarped Jazzer",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 3,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Deathrattle: Your\nBlood Gems give an extra\n+2 Health this game."
+  },
+  {
+   "id": "BG34_Giant_024",
+   "name": "Timewarped Jelly Belly",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 6,
+   "tribe": "Undead",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After a friendly minion is\nReborn, give your minions\n+2/+2 permanently."
+  },
+  {
+   "id": "BG34_Giant_584",
+   "name": "Timewarped Kil'rek",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 4,
+   "health": 7,
+   "tribe": "Demon",
+   "mechanics": [
+    "DEATHRATTLE",
+    "TAUNT"
+   ],
+   "text": "Taunt\nDeathrattle: Get a\nrandom Demon."
+  },
+  {
+   "id": "BG34_Giant_031",
+   "name": "Timewarped Leapfrogger",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 3,
+   "health": 3,
+   "tribe": "Beast",
+   "mechanics": [
+    "DEATHRATTLE",
+    "REBORN",
+    "TAUNT"
+   ],
+   "text": "[x]Taunt, Reborn\nDeathrattle: Give a friendly\nBeast +1/+1 and\nthis Deathrattle."
+  },
+  {
+   "id": "BG34_Giant_602",
+   "name": "Timewarped Lei",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 3,
+   "health": 5,
+   "tribe": null,
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]At the start of your turn,\nget the Buddy of your\nHero Power."
+  },
+  {
+   "id": "BG34_Giant_065",
+   "name": "Timewarped Low-Flier",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 10,
+   "health": 10,
+   "tribe": "Dragon",
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "[x]At the end of your turn, give\n+2 Attack to your minions\nwith less Attack than this.\nRepeat with Health."
+  },
+  {
+   "id": "BG34_Giant_066",
+   "name": "Timewarped Lubber",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 7,
+   "tribe": "Elemental/Pirate",
+   "mechanics": [
+    "AURA"
+   ],
+   "text": "[x]The Tavern always offers\n1 extra Tavern spell.\nYour Tavern spells\ngive an extra +2/+2."
+  },
+  {
+   "id": "BG34_Giant_598",
+   "name": "Timewarped Mothership",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 7,
+   "tribe": "Mech",
+   "mechanics": [
+    "AVENGE"
+   ],
+   "text": "Avenge (4): Get a random Protoss minion."
+  },
+  {
+   "id": "BG34_Giant_207",
+   "name": "Timewarped Murcules",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 10,
+   "health": 5,
+   "tribe": "Murloc",
+   "mechanics": [
+    "DIVINE_SHIELD",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Divine Shield\nWhenever this kills a minion,\ngive the left-most minion in\nyour hand +4/+4."
+  },
+  {
+   "id": "BG34_Giant_208",
+   "name": "Timewarped Pagle",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 8,
+   "health": 6,
+   "tribe": "Pirate",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Once per combat, when this\nattacks and kills a minion,\nget a Triple Reward."
+  },
+  {
+   "id": "BG34_Giant_211",
+   "name": "Timewarped Pashmar",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 9,
+   "health": 10,
+   "tribe": "Naga",
+   "mechanics": [
+    "AVENGE"
+   ],
+   "text": "[x]Avenge (3): Get a random\nSpellcraft spell and\nTavern spell."
+  },
+  {
+   "id": "BG34_Giant_204",
+   "name": "Timewarped Pillager",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 4,
+   "health": 3,
+   "tribe": "Undead",
+   "mechanics": [
+    "DEATHRATTLE",
+    "REBORN",
+    "TAUNT"
+   ],
+   "text": "[x]Taunt, Reborn\nDeathrattle: Get a\nTavern Coin."
+  },
+  {
+   "id": "BG34_Giant_069",
+   "name": "Timewarped Piper",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 2,
+   "health": 8,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Whenever this takes damage,\nyour Blood Gems give an\nextra +1 Attack this game.\n(3 times per combat.)"
+  },
+  {
+   "id": "BG34_Giant_330",
+   "name": "Timewarped Radio Star",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 1,
+   "health": 1,
+   "tribe": "Undead",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Deathrattle: Get a copy of\nthe enemy minion that killed\nthis with full Health\nand enchantments."
+  },
+  {
+   "id": "BG34_Giant_580",
+   "name": "Timewarped Ragnaros",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 8,
+   "health": 8,
+   "tribe": "Elemental",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Start of Combat: Deal this minion's Attack to the highest-Health enemy minion."
+  },
+  {
+   "id": "BG34_Giant_082",
+   "name": "Timewarped Recycler",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 2,
+   "health": 7,
+   "tribe": "Undead",
+   "mechanics": [
+    "AVENGE"
+   ],
+   "text": "Avenge (4): Increase your maximum Gold by 1."
+  },
+  {
+   "id": "BG34_Giant_091",
+   "name": "Timewarped Red Whelp",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 4,
+   "health": 6,
+   "tribe": "Dragon",
+   "mechanics": [
+    "START_OF_COMBAT",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Start of Combat: Deal 3\ndamage to two random\nenemy minions. (Improves\n       after you play a Dragon!)"
+  },
+  {
+   "id": "BG34_Giant_002",
+   "name": "Timewarped Relaxer",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 3,
+   "health": 4,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you sell a Quilboar,\nthis plays 4 Blood Gems on\na random friendly minion."
+  },
+  {
+   "id": "BG34_Giant_300",
+   "name": "Timewarped Rewinder",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 6,
+   "tribe": "Demon",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After your hero takes\ndamage, rewind it and\ngive your Demons\n+2 Health."
+  },
+  {
+   "id": "BG34_Giant_589",
+   "name": "Timewarped Sailor",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 4,
+   "tribe": "Pirate",
+   "mechanics": [
+    "DIVINE_SHIELD",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Divine Shield\nThe Tavern offers an extra Pirate whenever it is Refreshed."
+  },
+  {
+   "id": "BG34_Giant_304",
+   "name": "Timewarped Sapper",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 10,
+   "health": 6,
+   "tribe": "Naga",
+   "mechanics": [
+    "DEATHRATTLE",
+    "TAUNT"
+   ],
+   "text": "[x]Taunt\nDeathrattle: Get a\nSpitescale Special."
+  },
+  {
+   "id": "BG34_Giant_202",
+   "name": "Timewarped Saurolisk",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 4,
+   "health": 3,
+   "tribe": "Beast",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "After you trigger a Deathrattle, gain +4/+3 permanently."
+  },
+  {
+   "id": "BG34_Giant_017",
+   "name": "Timewarped Scourfin",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 7,
+   "health": 7,
+   "tribe": "Murloc",
+   "mechanics": [
+    "DEATHRATTLE",
+    "TAUNT"
+   ],
+   "text": "[x]Taunt. Deathrattle: Give a\nrandom minion in your hand\n+7/+7 and summon it for\nthis combat only."
+  },
+  {
+   "id": "BG34_Giant_008",
+   "name": "Timewarped Seer",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 8,
+   "health": 8,
+   "tribe": "Demon/Naga",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "Two Tavern spells each turn cost (2) less. (2 left!)"
+  },
+  {
+   "id": "BG34_Giant_067",
+   "name": "Timewarped Sellemental",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 8,
+   "health": 8,
+   "tribe": "Elemental",
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "[x]At the end of your turn,\nget a Sellemental."
+  },
+  {
+   "id": "BG34_Giant_209",
+   "name": "Timewarped Sensei",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 6,
+   "tribe": "Mech",
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "At the end of your turn, cast Repair Job on adjacent Mechs."
+  },
+  {
+   "id": "BG34_Giant_360",
+   "name": "Timewarped Shadowdancer",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 5,
+   "tribe": "Demon",
+   "mechanics": [
+    "END_OF_TURN_TRIGGER",
+    "TAUNT"
+   ],
+   "text": "[x]Taunt\nAt the end of your turn, cast\nStaff of Enrichment."
+  },
+  {
+   "id": "BG34_Giant_072",
+   "name": "Timewarped Skipper",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 6,
+   "tribe": "Murloc",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After you sell a Tier 2\nminion, get a random\nTier 1 minion."
+  },
+  {
+   "id": "BG34_Giant_586",
+   "name": "Timewarped Snow Elemental",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 5,
+   "tribe": "Elemental",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]The Tavern offers an extra\nFrozen Elemental\n whenever it is Refreshed."
+  },
+  {
+   "id": "BG34_Giant_592",
+   "name": "Timewarped Spirit of Air",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 3,
+   "tribe": "Elemental",
+   "mechanics": [
+    "DEATHRATTLE"
+   ],
+   "text": "[x]Deathrattle: Give a random\nfriendly minion Windfury,\n   Divine Shield, and Taunt."
+  },
+  {
+   "id": "BG34_Giant_582",
+   "name": "Timewarped Sporebat",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 9,
+   "health": 2,
+   "tribe": "Beast",
+   "mechanics": [
+    "DEATHRATTLE",
+    "TAUNT"
+   ],
+   "text": "Taunt\nDeathrattle: Get a random Tavern spell that costs (2) or more."
+  },
+  {
+   "id": "BG34_Giant_603",
+   "name": "Timewarped Tender",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 7,
+   "health": 5,
+   "tribe": null,
+   "mechanics": [
+    "END_OF_TURN_TRIGGER"
+   ],
+   "text": "[x]At the end of your turn,\nget 2 random Tavern\nspells that give stats."
+  },
+  {
+   "id": "BG34_Giant_078",
+   "name": "Timewarped Thorncaller",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 5,
+   "health": 3,
+   "tribe": "Quilboar",
+   "mechanics": [
+    "BATTLECRY",
+    "DEATHRATTLE"
+   ],
+   "text": "Battlecry and Deathrattle: Get a Blood Gem Barrage."
+  },
+  {
+   "id": "BG34_Giant_604",
+   "name": "Timewarped Tipper",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 8,
+   "tribe": null,
+   "mechanics": [],
+   "text": "Activate (1): Increase your maximum Gold by 1."
+  },
+  {
+   "id": "BG34_Giant_605",
+   "name": "Timewarped Traveler",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 4,
+   "health": 8,
+   "tribe": null,
+   "mechanics": [
+    "AVENGE"
+   ],
+   "text": "Avenge (4): Get a random 1-Cost card from the Minor Timewarp."
+  },
+  {
+   "id": "BG34_Giant_361",
+   "name": "Timewarped Upstart",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 4,
+   "health": 7,
+   "tribe": "Elemental",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]After the Tavern is\nRefreshed, double the\nHealth of its right-most\nminion."
+  },
+  {
+   "id": "BG34_Giant_585",
+   "name": "Timewarped Vaelastrasz",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 6,
+   "tribe": "Dragon",
+   "mechanics": [
+    "BACON_RALLY"
+   ],
+   "text": "Rally: Get a random Dragon."
+  },
+  {
+   "id": "BG34_Giant_064",
+   "name": "Timewarped Whelp Smuggler",
+   "cost": 2,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 3,
+   "health": 8,
+   "tribe": "Dragon",
+   "mechanics": [
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Whenever a friendly\nminion gains Attack,\ngive it +3 Health."
+  },
+  {
+   "id": "BG34_Giant_039",
+   "name": "Timewarped Winner",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 6,
+   "tribe": null,
+   "mechanics": [
+    "STEALTH",
+    "TRIGGER_VISUAL"
+   ],
+   "text": "[x]Stealth\nAt the start of your turn, if this\nminion survived last combat,\nget a Triple Reward."
+  },
+  {
+   "id": "BG34_Giant_671",
+   "name": "Timewarped Zerus",
+   "cost": 1,
+   "pool": "minor",
+   "tier": 3,
+   "attack": 6,
+   "health": 6,
+   "tribe": null,
+   "mechanics": [],
+   "text": "[x]Once per turn, choose from\n2 Minor Timewarped minions\nto transform into. Keep this\nminion's stats."
+  }
+ ]
+}

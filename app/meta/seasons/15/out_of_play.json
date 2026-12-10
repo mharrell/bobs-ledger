@@ -1,0 +1,2236 @@
+{
+ "_comment": "Cards and tribes that are NOT in play, and must never be recommended. Sourced from the official patch notes and VALIDATED against the log-mined pool: every removed minion here is absent from the post-patch pool_roster and was present in a pre-patch pool. Enforced by playable.py. History is kept so a card that rotates back can be re-enabled with its reason on record — see `history`.",
+ "patch": "37.2.1",
+ "updated": "2026-12-09",
+ "sources": [
+  "https://hearthstone.blizzard.com/en-us/news/24316976/an-early-look-at-patch-372-battlegrounds-season-15-2v2-tavern-brawl-and-more",
+  "meta/seasons/15/minions.json (37.2.1 meta-period pool)",
+  "meta/seasons/14/out_of_play.json (prior rotations)"
+ ],
+ "tribes": {},
+ "cards": {
+  "BG31_803": {
+   "name": "Buzzing Vermin",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_803"
+  },
+  "BG36_921": {
+   "name": "Fleeing Fugitive",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_921"
+  },
+  "BG36_200": {
+   "name": "Flittering Bat",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_200"
+  },
+  "BG29_888": {
+   "name": "Glim Guardian",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG29_888"
+  },
+  "BG23_000": {
+   "name": "Mini-Myrmidon",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG23_000"
+  },
+  "BGS_127": {
+   "name": "Molten Rock",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_127"
+  },
+  "BG33_140": {
+   "name": "River Skipper",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_140"
+  },
+  "BG26_135": {
+   "name": "Southsea Busker",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_135"
+  },
+  "BG36_345": {
+   "name": "Suspicious Prisonguard",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_345"
+  },
+  "BG34_170t2": {
+   "name": "Blue Volumizer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_170t2"
+  },
+  "BGS_034": {
+   "name": "Bronze Warden",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_034"
+  },
+  "BG36_342": {
+   "name": "Clever Castaway",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_342"
+  },
+  "BG31_320": {
+   "name": "Crater Miner",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_320"
+  },
+  "BG36_360t3": {
+   "name": "Dark Paradox",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_360t3"
+  },
+  "BG25_008": {
+   "name": "Eternal Knight",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG25_008"
+  },
+  "BG34_140": {
+   "name": "Expert Aviator",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_140"
+  },
+  "BG31_801": {
+   "name": "Forest Rover",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_801"
+  },
+  "BG34_170t3": {
+   "name": "Green Volumizer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_170t3"
+  },
+  "BG23_009": {
+   "name": "Lava Lurker",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG23_009"
+  },
+  "BG36_201": {
+   "name": "Lurking Lionfish",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_201"
+  },
+  "BG32_170": {
+   "name": "Metallic Hunter",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_170"
+  },
+  "BG23_357": {
+   "name": "Mind Muck",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG23_357"
+  },
+  "BG27_023": {
+   "name": "Murcules",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG27_023"
+  },
+  "BG27_002": {
+   "name": "Oozeling Gladiator",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG27_002"
+  },
+  "BG33_430": {
+   "name": "Prodigious Tusker",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_430"
+  },
+  "BG34_170t": {
+   "name": "Red Volumizer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_170t"
+  },
+  "BG23_002": {
+   "name": "Shell Collector",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG23_002"
+  },
+  "BG31_924": {
+   "name": "Thaumaturgist",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_924"
+  },
+  "BG29_810": {
+   "name": "Thousandth Paper Drake",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG29_810"
+  },
+  "BG36_101": {
+   "name": "Unwilling Slacker",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_101"
+  },
+  "BG34_170": {
+   "name": "Auto Accelerator",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_170"
+  },
+  "BG33_830": {
+   "name": "Azsharan Cutlassier",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_830"
+  },
+  "BG36_507": {
+   "name": "Breakout Mastermind",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_507"
+  },
+  "BG34_683": {
+   "name": "Briarback Drummer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_683"
+  },
+  "BG30_125": {
+   "name": "Cadaver Caretaker",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG30_125"
+  },
+  "BG36_360t6": {
+   "name": "Dark Paradox",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_360t6"
+  },
+  "BG36_112": {
+   "name": "Fetid Corroder",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_112"
+  },
+  "BG34_405": {
+   "name": "Relentless Deflector",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_405"
+  },
+  "BG36_108": {
+   "name": "Vicious Mindslasher",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_108"
+  },
+  "BGFYM_011": {
+   "name": "Y'Shaarj",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGFYM_011"
+  },
+  "BGFYM_000": {
+   "name": "C'Thun",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGFYM_000"
+  },
+  "BG36_369": {
+   "name": "Greedy Conniver",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_369"
+  },
+  "BG36_508": {
+   "name": "Cagey Conjurer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_508"
+  },
+  "BG23_004": {
+   "name": "Deep-Sea Angler",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG23_004"
+  },
+  "BG33_155": {
+   "name": "Devout Hellcaller",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_155"
+  },
+  "BG33_323": {
+   "name": "Dustbone Devastator",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_323"
+  },
+  "BG36_346": {
+   "name": "Fruit Vendor",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_346"
+  },
+  "BG31_326": {
+   "name": "Gem Rat",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_326"
+  },
+  "BG36_240": {
+   "name": "Hired Mount",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_240"
+  },
+  "BG35_140": {
+   "name": "Mama Mrrglton",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_140"
+  },
+  "BG31_843": {
+   "name": "Meteorite Crasher",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_843"
+  },
+  "BG35_141": {
+   "name": "Papa Mrrglton",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_141"
+  },
+  "BG36_509": {
+   "name": "Private Investigator",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_509"
+  },
+  "BG29_816": {
+   "name": "Roaring Recruiter",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG29_816"
+  },
+  "BG32_841": {
+   "name": "Sand Swirler",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_841"
+  },
+  "BG36_330": {
+   "name": "Sly Infiltrator",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_330"
+  },
+  "BG25_806": {
+   "name": "Sly Raptor",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG25_806"
+  },
+  "BG36_202": {
+   "name": "Tasty Lobster",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_202"
+  },
+  "BG34_684": {
+   "name": "Trench Fighter",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_684"
+  },
+  "BG23_007": {
+   "name": "Waverider",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG23_007"
+  },
+  "BG36_207": {
+   "name": "Wolf Pup",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_207"
+  },
+  "BG35_921": {
+   "name": "Abyssal Bruiser",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_921"
+  },
+  "BG36_181": {
+   "name": "Air Baller",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_181"
+  },
+  "BG36_331": {
+   "name": "Bramble Tunneler",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_331"
+  },
+  "BG36_242": {
+   "name": "Bronze Timewalker",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_242"
+  },
+  "BG36_211": {
+   "name": "Cage Gnawer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_211"
+  },
+  "BG36_760": {
+   "name": "Captain Cookie",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_760"
+  },
+  "BG34_171": {
+   "name": "Conveyor Construct",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_171"
+  },
+  "BG36_360t5": {
+   "name": "Dark Paradox",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_360t5"
+  },
+  "BG36_511": {
+   "name": "Dead Bellringer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_511"
+  },
+  "BG36_506": {
+   "name": "Drone Duplicator",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_506"
+  },
+  "BG32_880": {
+   "name": "Friendly Geist",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_880"
+  },
+  "BG36_764": {
+   "name": "Gearfin",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_764"
+  },
+  "BG36_853": {
+   "name": "Glambot",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_853"
+  },
+  "BG32_842": {
+   "name": "Glowing Cinder",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_842"
+  },
+  "BG36_372": {
+   "name": "Holy Vanguard",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_372"
+  },
+  "BG30_121": {
+   "name": "Hot-Air Surveyor",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG30_121"
+  },
+  "BG32_341": {
+   "name": "Humon'gozz",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_341"
+  },
+  "BG31_812": {
+   "name": "Ichoron the Protector",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_812"
+  },
+  "BG36_701": {
+   "name": "Kelp Keeper",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_701"
+  },
+  "BG35_881": {
+   "name": "Leyline Surfacer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_881"
+  },
+  "BG36_180": {
+   "name": "Living Prison",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_180"
+  },
+  "BG36_524": {
+   "name": "Maritime Extortionist",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_524"
+  },
+  "BG27_080": {
+   "name": "Motley Phalanx",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG27_080"
+  },
+  "BG36_115": {
+   "name": "Nightmare Corroder",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_115"
+  },
+  "BG36_114": {
+   "name": "Parasitic Fleshling",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_114"
+  },
+  "BG34_682": {
+   "name": "Razorfen Flapper",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_682"
+  },
+  "BGS_116": {
+   "name": "Refreshing Anomaly",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_116"
+  },
+  "BG33_319": {
+   "name": "Rimescale Priestess",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_319"
+  },
+  "BG36_362": {
+   "name": "Sacrificial Wrathguard",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_362"
+  },
+  "BG34_925": {
+   "name": "Seafloor Recruiter",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_925"
+  },
+  "BG36_243": {
+   "name": "Sky-hatch Runaway",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_243"
+  },
+  "BG36_332": {
+   "name": "Snare Trapper",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_332"
+  },
+  "BG36_206": {
+   "name": "Snarky Shark",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_206"
+  },
+  "BG36_503": {
+   "name": "Soulkeeping Jailer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_503"
+  },
+  "BG31_327": {
+   "name": "Thorned Trailblazer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_327"
+  },
+  "BG36_703": {
+   "name": "Twilight Tidehunter",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_703"
+  },
+  "BG26_505": {
+   "name": "Zesty Shaker",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_505"
+  },
+  "BG36_514": {
+   "name": "Barrier Banshee",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_514"
+  },
+  "BG33_318": {
+   "name": "Bile Spitter",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_318"
+  },
+  "BG35_123": {
+   "name": "Cataclysmic Harbinger",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_123"
+  },
+  "BG28_741": {
+   "name": "Charging Czarina",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG28_741"
+  },
+  "BG35_142": {
+   "name": "Cousin Errgl",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_142"
+  },
+  "BG26_162": {
+   "name": "Dancing Barnstormer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_162"
+  },
+  "BG36_360t4": {
+   "name": "Dark Paradox",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_360t4"
+  },
+  "BG31_920": {
+   "name": "Darkcrest Strategist",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_920"
+  },
+  "BG36_102": {
+   "name": "De-volition-ist",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_102"
+  },
+  "BG36_621": {
+   "name": "Deft Deserter",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_621"
+  },
+  "BG32_324": {
+   "name": "Drustfallen Butcher",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_324"
+  },
+  "BG31_824": {
+   "name": "Dual-Wield Corsair",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_824"
+  },
+  "BG32_231": {
+   "name": "Elite Navigator",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_231"
+  },
+  "BG36_523": {
+   "name": "Enterprising Escapee",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_523"
+  },
+  "BG36_318": {
+   "name": "Faceless Converter",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_318"
+  },
+  "BG28_633": {
+   "name": "Felboar",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG28_633"
+  },
+  "BG35_882": {
+   "name": "Firelands Fugitive",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_882"
+  },
+  "BG23_008": {
+   "name": "Glowscale",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG23_008"
+  },
+  "BG36_210": {
+   "name": "Hoarding Hyena",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_210"
+  },
+  "BG36_364": {
+   "name": "Hopebringer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_364"
+  },
+  "BG21_004": {
+   "name": "Insatiable Ur'zul",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG21_004"
+  },
+  "BG36_848": {
+   "name": "Lichling Hoarder",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_848"
+  },
+  "BG36_320": {
+   "name": "Mysterious K'Thir",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_320"
+  },
+  "BG36_300": {
+   "name": "N'raqi Frostcaller",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_300"
+  },
+  "BG36_103": {
+   "name": "N'raqi Sapper",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_103"
+  },
+  "BG32_111": {
+   "name": "Nightmare Par-tea Guest",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_111"
+  },
+  "BGS_104": {
+   "name": "Nomi, Kitchen Nightmare",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_104"
+  },
+  "BG36_366": {
+   "name": "Resourceful Robot",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_366"
+  },
+  "BG31_925": {
+   "name": "Showy Cyclist",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_925"
+  },
+  "BG36_851": {
+   "name": "Spark Snapper",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_851"
+  },
+  "BG32_835": {
+   "name": "Tranquil Meditative",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_835"
+  },
+  "BG31_809": {
+   "name": "Turquoise Skitterer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_809"
+  },
+  "BG36_510": {
+   "name": "Vigilant Bristlemane",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_510"
+  },
+  "BG36_367": {
+   "name": "Auto Reveille",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_367"
+  },
+  "BG36_241": {
+   "name": "Crimson Vindicator",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_241"
+  },
+  "BG36_360t9": {
+   "name": "Dark Paradox",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_360t9"
+  },
+  "BG36_104": {
+   "name": "Dark Puppeteer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_104"
+  },
+  "BG36_208": {
+   "name": "Deathstrider",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_208"
+  },
+  "BG26_175": {
+   "name": "Elemental of Surprise",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_175"
+  },
+  "BG36_733": {
+   "name": "Eredar Escapist",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_733"
+  },
+  "BG25_009": {
+   "name": "Eternal Summoner",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG25_009"
+  },
+  "BG35_342": {
+   "name": "Falling Sky Golem",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_342"
+  },
+  "BG32_837": {
+   "name": "Fauna Whisperer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_837"
+  },
+  "BG31_035": {
+   "name": "Groundbreaker",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_035"
+  },
+  "BG36_849": {
+   "name": "Heroic Broodmother",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_849"
+  },
+  "BG33_891": {
+   "name": "Magicfin Mycologist",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_891"
+  },
+  "BG36_351": {
+   "name": "Moat Custodian",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_351"
+  },
+  "BGS_040": {
+   "name": "Nadina the Red",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_040"
+  },
+  "BG36_209": {
+   "name": "Ravaging Scorpid",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_209"
+  },
+  "BG36_343": {
+   "name": "Silent Deliverer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_343"
+  },
+  "BG36_515": {
+   "name": "Snazzy Phantom",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_515"
+  },
+  "BG36_622": {
+   "name": "Torrential Ruiner",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_622"
+  },
+  "BG31_323": {
+   "name": "Turbo Hogrider",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_323"
+  },
+  "BG36_356": {
+   "name": "Tyrael",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_356"
+  },
+  "BG31_810": {
+   "name": "Ultraviolet Ascendant",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_810"
+  },
+  "BG32_846": {
+   "name": "Unleashed Mana Surge",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_846"
+  },
+  "BG26_152": {
+   "name": "Utility Drone",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_152"
+  },
+  "BG36_341": {
+   "name": "Veteran Brigand",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_341"
+  },
+  "BG36_370": {
+   "name": "Victorious Geomant",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_370"
+  },
+  "BG24_004": {
+   "name": "Warpwing",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG24_004"
+  },
+  "BG27_514": {
+   "name": "Sea Witch Zar'jira",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG27_514"
+  },
+  "BG25_003": {
+   "name": "Relentless Sentry",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG25_003"
+  },
+  "BG25_005": {
+   "name": "Jelly Belly",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG25_005"
+  },
+  "BG26_361": {
+   "name": "Plagued Tidewalker",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_361"
+  },
+  "BG26_537": {
+   "name": "Flourishing Frostling",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_537"
+  },
+  "BG26_CFM_636": {
+   "name": "Shadow Rager",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_CFM_636"
+  },
+  "BG26_ICC_026": {
+   "name": "Grim Necromancer",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_ICC_026"
+  },
+  "BG26_OG_248": {
+   "name": "Am'gam Rager",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_OG_248"
+  },
+  "BG27_513": {
+   "name": "Tide Oracle Morgl",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG27_513"
+  },
+  "BG28_306": {
+   "name": "Steadfast Spirit",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG28_306"
+  },
+  "BG31_826": {
+   "name": "Doubloon Grifter",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_826"
+  },
+  "BG33_113": {
+   "name": "Campfire Shadow",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_113"
+  },
+  "BG34_697": {
+   "name": "Ghostly Ymirjar",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_697"
+  },
+  "BG36_205": {
+   "name": "Fishbait",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_205"
+  },
+  "BG_ICC_094": {
+   "name": "Fallen Sun Cleric",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG_ICC_094"
+  },
+  "BG_RLK_957": {
+   "name": "Wailing Banshee",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG_RLK_957"
+  },
+  "BG_ULD_275": {
+   "name": "Bone Wraith",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG_ULD_275"
+  },
+  "BG25_014": {
+   "name": "Hungering Abomination",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG25_014"
+  },
+  "BG26_350": {
+   "name": "Bassgill",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_350"
+  },
+  "BG_EX1_170": {
+   "name": "Emperor Cobra",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG_EX1_170"
+  },
+  "BG36_700": {
+   "name": "Sewer Escapee",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_700"
+  },
+  "BGFYM_002t": {
+   "name": "Aberrant Tentacle",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGFYM_002t"
+  },
+  "BG26_LOOT_534": {
+   "name": "Gilded Gargoyle",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_LOOT_534"
+  },
+  "BG33_111": {
+   "name": "Carapace Raiser",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_111"
+  },
+  "BG33_828": {
+   "name": "Ship Master Eudora",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_828"
+  },
+  "BG34_403": {
+   "name": "Eternal Tycoon",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_403"
+  },
+  "BG34_Giant_314": {
+   "name": "Timewarped Poet",
+   "kind": "minion",
+   "reason": "removed from the minion pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_Giant_314"
+  },
+  "BG31_880": {
+   "name": "Alliance Flag",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_880"
+  },
+  "BG34_Trinket_1st_Spell": {
+   "name": "Buy a Lesser Trinket",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_Trinket_1st_Spell"
+  },
+  "BG34_689": {
+   "name": "Blood Gem Barrage",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG34_689"
+  },
+  "BG33_899": {
+   "name": "Mounting Avalanche",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG33_899"
+  },
+  "BG31_243": {
+   "name": "Portal in a Fountain",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_243"
+  },
+  "BG28_603": {
+   "name": "Boon of Beetles",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG28_603"
+  },
+  "BG32_815": {
+   "name": "Shifting Tide",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG32_815"
+  },
+  "BG35_910": {
+   "name": "Conflagration",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_910"
+  },
+  "BG35_911": {
+   "name": "Arcane Absorption",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_911"
+  },
+  "BG36_246": {
+   "name": "Mighty Dragonbreath",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_246"
+  },
+  "BG28_606": {
+   "name": "Spitescale Special",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG28_606"
+  },
+  "BG31_890": {
+   "name": "Boundless Potential",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_890"
+  },
+  "BG36_301t": {
+   "name": "Sludge Corrosion",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_301t"
+  },
+  "BG28_604": {
+   "name": "Butchering",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG28_604"
+  },
+  "BG31_244": {
+   "name": "Portal in a Crystal",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_244"
+  },
+  "BG35_922": {
+   "name": "Queen's Command",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG35_922"
+  },
+  "BG31_242": {
+   "name": "Bargain Bundle",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_242"
+  },
+  "BG36_371": {
+   "name": "Energizing Chamber",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG36_371"
+  },
+  "BG31_892": {
+   "name": "Fandral's Fortune",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG31_892"
+  },
+  "BGS_Treasures_006": {
+   "name": "Evolving Tavern",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_Treasures_006"
+  },
+  "BGS_Treasures_009": {
+   "name": "Gruul Rules",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_Treasures_009"
+  },
+  "BGS_Treasures_010": {
+   "name": "Time Thief",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_Treasures_010"
+  },
+  "BGS_Treasures_015": {
+   "name": "Buy the Holy Light",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_Treasures_015"
+  },
+  "BGS_Treasures_019": {
+   "name": "B.A.N.A.N.A.S.",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_Treasures_019"
+  },
+  "BGS_Treasures_029": {
+   "name": "Rocking and Rolling",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_Treasures_029"
+  },
+  "BGS_Treasures_037": {
+   "name": "All That Glitters",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_Treasures_037"
+  },
+  "BGS_Treasures_040": {
+   "name": "Banana Bunch",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BGS_Treasures_040"
+  },
+  "BG26_813t": {
+   "name": "The Goldenizer",
+   "kind": "tavern_spell",
+   "reason": "removed from the tavern spell pool",
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "id": "BG26_813t"
+  },
+  "BG35_MagicItem_863": {
+   "name": "Avalanche Sticker",
+   "kind": "trinket",
+   "reason": "removed from the trinket pool",
+   "patch": "36.6.1",
+   "date": "2026-09-22",
+   "id": "BG35_MagicItem_863"
+  },
+  "BG35_MagicItem_821": {
+   "name": "Kaleidoscope",
+   "kind": "trinket",
+   "reason": "removed from the trinket pool",
+   "patch": "36.6.1",
+   "date": "2026-09-22",
+   "id": "BG35_MagicItem_821"
+  },
+  "BG30_MagicItem_303": {
+   "name": "Automaton Portrait",
+   "kind": "trinket",
+   "reason": "removed from the trinket pool",
+   "patch": "36.6.1",
+   "date": "2026-09-22",
+   "id": "BG30_MagicItem_303"
+  },
+  "name:Amplifying Essence": {
+   "name": "Amplifying Essence",
+   "kind": "trinket",
+   "reason": "removed from the trinket pool (no card id in meta/trinkets.json — the name is the only handle we have)",
+   "patch": "36.6.1",
+   "date": "2026-09-22"
+  },
+  "name:Assembler Portrait": {
+   "name": "Assembler Portrait",
+   "kind": "trinket",
+   "reason": "removed from the trinket pool (no card id in meta/trinkets.json — the name is the only handle we have)",
+   "patch": "36.6.1",
+   "date": "2026-09-22"
+  },
+  "name:Errgl Sticker": {
+   "name": "Errgl Sticker",
+   "kind": "trinket",
+   "reason": "removed from the trinket pool (no card id in meta/trinkets.json — the name is the only handle we have)",
+   "patch": "36.6.1",
+   "date": "2026-09-22"
+  },
+  "BG32_MagicItem_170": {
+   "name": "Spell-powered Wrench",
+   "kind": "trinket",
+   "reason": "removed from the trinket pool",
+   "patch": "37.0.2",
+   "date": "2026-11-03",
+   "id": "BG32_MagicItem_170"
+  },
+  "BG30_MagicItem_410t2": {
+   "name": "Quilligraphy Set",
+   "kind": "trinket",
+   "reason": "removed from the trinket pool",
+   "patch": "37.0.2",
+   "date": "2026-11-03",
+   "id": "BG30_MagicItem_410t2"
+  },
+  "BG30_MagicItem_545": {
+   "name": "Fridge Magnet",
+   "kind": "trinket",
+   "reason": "removed from the trinket pool",
+   "patch": "37.0.2",
+   "date": "2026-11-03",
+   "id": "BG30_MagicItem_545"
+  },
+  "BG36_MagicItem_606": {
+   "name": "Writhing Tentacles",
+   "kind": "trinket",
+   "reason": "removed from the trinket pool",
+   "patch": "37.0.2",
+   "date": "2026-11-03",
+   "id": "BG36_MagicItem_606"
+  }
+ },
+ "heroes": {},
+ "hero_constraints": {
+  "_comment": "Hero/tribe restrictions announced for the Aberration debut and the 37.2 hero-lobby changes; the coach's hero pick ranking should reflect these.",
+  "banned_from_aberration_tribe": [
+   "Sylvanas Windrunner"
+  ],
+  "banned_from_pirate_tribe": [
+   "Sindragosa",
+   "Millhouse Manastorm"
+  ]
+ },
+ "history": [
+  {
+   "patch": "36.6.1",
+   "date": "2026-09-22",
+   "rotated_out_tribes": [
+    "Naga"
+   ],
+   "removed": [
+    "Ancestral Automaton",
+    "Auto Assembler",
+    "Breakout Mastermind",
+    "Captain Cookie",
+    "Clunker Junker",
+    "Cousin Errgl",
+    "Dancing Barnstormer",
+    "Deepwater Chieftain",
+    "Deflect-o-Bot",
+    "Dual-Wield Corsair",
+    "Dustbone Devastator",
+    "Fire-forged Evoker",
+    "Glowing Cinder",
+    "Ignition Specialist",
+    "Kangor's Apprentice",
+    "Mama Mrrglton",
+    "Metallic Hunter",
+    "Meteorite Crasher",
+    "Moat Custodian",
+    "Molten Rock",
+    "Motley Phalanx",
+    "Nomi, Kitchen Nightmare",
+    "Oozeling Gladiator",
+    "Papa Mrrglton",
+    "Primitive Painter",
+    "Private Investigator",
+    "River Skipper",
+    "Sand Swirler",
+    "Scrap Scraper",
+    "Sly Raptor",
+    "Thousandth Paper Drake",
+    "Unleashed Mana Surge",
+    "Vigilant Bristlemane",
+    "Void Pup Trainer",
+    "Warpwing",
+    "Deepwater Clan",
+    "Mounting Avalanche",
+    "Automaton Portrait",
+    "Avalanche Sticker",
+    "Kaleidoscope",
+    "Amplifying Essence",
+    "Assembler Portrait",
+    "Errgl Sticker"
+   ],
+   "returning": [
+    "Auto Accelerator",
+    "Blue Volumizer",
+    "Bronze Warden",
+    "Bubble Gunner",
+    "Conveyor Construct",
+    "Dune Dweller",
+    "Elite Navigator",
+    "Firelands Fugitive",
+    "Geomagus Roogug",
+    "Ghastcoiler",
+    "Gormling Gourmet",
+    "Green Volumizer",
+    "Hackerfin",
+    "Hot-Air Surveyor",
+    "Ichoron the Protector",
+    "Iron Groundskeeper",
+    "Leyline Surfacer",
+    "Living Azerite",
+    "Mangled Bandit",
+    "Nadina the Red",
+    "Red Volumizer",
+    "Relentless Deflector",
+    "Shoalfin Mystic",
+    "Ultraviolet Ascendant",
+    "Young Murk-Eye",
+    "Seafood Stew",
+    "Vibrant Bubble"
+   ]
+  },
+  {
+   "patch": "37.0.2",
+   "date": "2026-11-03",
+   "rotated_out_tribes": [],
+   "removed": [
+    "Expert Aviator",
+    "Spell-powered Wrench",
+    "Quilligraphy Set",
+    "Fridge Magnet",
+    "Writhing Tentacles"
+   ],
+   "returning": [
+    "Murcules"
+   ]
+  },
+  {
+   "patch": "37.2.1",
+   "date": "2026-12-01",
+   "rotated_out_tribes": [],
+   "removed": [
+    "Aberrant Tentacle",
+    "Abyssal Bruiser",
+    "Air Baller",
+    "All That Glitters",
+    "Alliance Flag",
+    "Am'gam Rager",
+    "Arcane Absorption",
+    "Auto Accelerator",
+    "Auto Reveille",
+    "Azsharan Cutlassier",
+    "B.A.N.A.N.A.S.",
+    "Banana Bunch",
+    "Bargain Bundle",
+    "Barrier Banshee",
+    "Bassgill",
+    "Bile Spitter",
+    "Blood Gem Barrage",
+    "Blue Volumizer",
+    "Bone Wraith",
+    "Boon of Beetles",
+    "Boundless Potential",
+    "Bramble Tunneler",
+    "Breakout Mastermind",
+    "Briarback Drummer",
+    "Bronze Timewalker",
+    "Bronze Warden",
+    "Butchering",
+    "Buy a Lesser Trinket",
+    "Buy the Holy Light",
+    "Buzzing Vermin",
+    "C'Thun",
+    "Cadaver Caretaker",
+    "Cage Gnawer",
+    "Cagey Conjurer",
+    "Campfire Shadow",
+    "Captain Cookie",
+    "Carapace Raiser",
+    "Cataclysmic Harbinger",
+    "Charging Czarina",
+    "Clever Castaway",
+    "Conflagration",
+    "Conveyor Construct",
+    "Cousin Errgl",
+    "Crater Miner",
+    "Crimson Vindicator",
+    "Dancing Barnstormer",
+    "Dark Paradox",
+    "Dark Paradox",
+    "Dark Paradox",
+    "Dark Paradox",
+    "Dark Paradox",
+    "Dark Puppeteer",
+    "Darkcrest Strategist",
+    "De-volition-ist",
+    "Dead Bellringer",
+    "Deathstrider",
+    "Deep-Sea Angler",
+    "Deft Deserter",
+    "Devout Hellcaller",
+    "Doubloon Grifter",
+    "Drone Duplicator",
+    "Drustfallen Butcher",
+    "Dual-Wield Corsair",
+    "Dustbone Devastator",
+    "Elemental of Surprise",
+    "Elite Navigator",
+    "Emperor Cobra",
+    "Energizing Chamber",
+    "Enterprising Escapee",
+    "Eredar Escapist",
+    "Eternal Knight",
+    "Eternal Summoner",
+    "Eternal Tycoon",
+    "Evolving Tavern",
+    "Expert Aviator",
+    "Faceless Converter",
+    "Fallen Sun Cleric",
+    "Falling Sky Golem",
+    "Fandral's Fortune",
+    "Fauna Whisperer",
+    "Felboar",
+    "Fetid Corroder",
+    "Firelands Fugitive",
+    "Fishbait",
+    "Fleeing Fugitive",
+    "Flittering Bat",
+    "Flourishing Frostling",
+    "Forest Rover",
+    "Friendly Geist",
+    "Fruit Vendor",
+    "Gearfin",
+    "Gem Rat",
+    "Ghostly Ymirjar",
+    "Gilded Gargoyle",
+    "Glambot",
+    "Glim Guardian",
+    "Glowing Cinder",
+    "Glowscale",
+    "Greedy Conniver",
+    "Green Volumizer",
+    "Grim Necromancer",
+    "Groundbreaker",
+    "Gruul Rules",
+    "Heroic Broodmother",
+    "Hired Mount",
+    "Hoarding Hyena",
+    "Holy Vanguard",
+    "Hopebringer",
+    "Hot-Air Surveyor",
+    "Humon'gozz",
+    "Hungering Abomination",
+    "Ichoron the Protector",
+    "Insatiable Ur'zul",
+    "Jelly Belly",
+    "Kelp Keeper",
+    "Lava Lurker",
+    "Leyline Surfacer",
+    "Lichling Hoarder",
+    "Living Prison",
+    "Lurking Lionfish",
+    "Magicfin Mycologist",
+    "Mama Mrrglton",
+    "Maritime Extortionist",
+    "Metallic Hunter",
+    "Meteorite Crasher",
+    "Mighty Dragonbreath",
+    "Mind Muck",
+    "Mini-Myrmidon",
+    "Moat Custodian",
+    "Molten Rock",
+    "Motley Phalanx",
+    "Mounting Avalanche",
+    "Murcules",
+    "Mysterious K'Thir",
+    "N'raqi Frostcaller",
+    "N'raqi Sapper",
+    "Nadina the Red",
+    "Nightmare Corroder",
+    "Nightmare Par-tea Guest",
+    "Nomi, Kitchen Nightmare",
+    "Oozeling Gladiator",
+    "Papa Mrrglton",
+    "Parasitic Fleshling",
+    "Plagued Tidewalker",
+    "Portal in a Crystal",
+    "Portal in a Fountain",
+    "Private Investigator",
+    "Prodigious Tusker",
+    "Queen's Command",
+    "Ravaging Scorpid",
+    "Razorfen Flapper",
+    "Red Volumizer",
+    "Refreshing Anomaly",
+    "Relentless Deflector",
+    "Relentless Sentry",
+    "Resourceful Robot",
+    "Rimescale Priestess",
+    "River Skipper",
+    "Roaring Recruiter",
+    "Rocking and Rolling",
+    "Sacrificial Wrathguard",
+    "Sand Swirler",
+    "Sea Witch Zar'jira",
+    "Seafloor Recruiter",
+    "Sewer Escapee",
+    "Shadow Rager",
+    "Shell Collector",
+    "Shifting Tide",
+    "Ship Master Eudora",
+    "Showy Cyclist",
+    "Silent Deliverer",
+    "Sky-hatch Runaway",
+    "Sludge Corrosion",
+    "Sly Infiltrator",
+    "Sly Raptor",
+    "Snare Trapper",
+    "Snarky Shark",
+    "Snazzy Phantom",
+    "Soulkeeping Jailer",
+    "Southsea Busker",
+    "Spark Snapper",
+    "Spitescale Special",
+    "Steadfast Spirit",
+    "Suspicious Prisonguard",
+    "Tasty Lobster",
+    "Thaumaturgist",
+    "The Goldenizer",
+    "Thorned Trailblazer",
+    "Thousandth Paper Drake",
+    "Tide Oracle Morgl",
+    "Time Thief",
+    "Timewarped Poet",
+    "Torrential Ruiner",
+    "Tranquil Meditative",
+    "Trench Fighter",
+    "Turbo Hogrider",
+    "Turquoise Skitterer",
+    "Twilight Tidehunter",
+    "Tyrael",
+    "Ultraviolet Ascendant",
+    "Unleashed Mana Surge",
+    "Unwilling Slacker",
+    "Utility Drone",
+    "Veteran Brigand",
+    "Vicious Mindslasher",
+    "Victorious Geomant",
+    "Vigilant Bristlemane",
+    "Wailing Banshee",
+    "Warpwing",
+    "Waverider",
+    "Wolf Pup",
+    "Y'Shaarj",
+    "Zesty Shaker"
+   ],
+   "returned": [
+    "Alleycat",
+    "Ambitious Cannoneer",
+    "Ambitious Recruit",
+    "Apprentice of Sefin",
+    "Batty Terrorguard",
+    "Bloodfin Scholar",
+    "Bloodsnout Warlord",
+    "Bot Launcher",
+    "Bristleback Bully",
+    "Brutal Bristlethorn",
+    "Catacomb Crasher",
+    "Command the Elements",
+    "Crafty Cookfire",
+    "Crooked Banker",
+    "Crypt Crawler",
+    "Cunning Chameleon",
+    "Cut-rate Crewman",
+    "Dauntless Adventurer",
+    "Defense Mechanism",
+    "Desert Duelist",
+    "Divine Sparkbot",
+    "Dragonstorm",
+    "Dream Inquisitor",
+    "Driftaway Djinni",
+    "Earthsong Shaman",
+    "Echoing Roar",
+    "Eclectic Musician",
+    "Efficient Engineer",
+    "Effusive Dancer",
+    "Elder Moonbeast",
+    "Emerald Proto-Whelp",
+    "Erupting Eyestalk",
+    "Faceless Necromancer",
+    "Flying Monkey",
+    "Free Travel Winner",
+    "Freedom Fighter",
+    "Future Fighter",
+    "Gentle Djinni",
+    "Goldrinn's Blessing",
+    "Gorloc Gardener",
+    "Graveyard Skulker",
+    "Great Direwolf",
+    "Great Wolf Cub",
+    "Greymist Infiltrator",
+    "Hallowed Ritual",
+    "Hammer Hero",
+    "Hardy Felhound",
+    "Hog Watcher",
+    "Hostile Haggler",
+    "Imp-erial",
+    "Invocation of Air",
+    "Invocation of Earth",
+    "Invocation of Fire",
+    "Invocation of Water",
+    "Junk Jouster",
+    "Land Upheaver",
+    "Light Generator",
+    "Loti, Devilsaur Form",
+    "Manasaber",
+    "Mantid Queen",
+    "Menagerie Tableware",
+    "Merciless Warden",
+    "Monstrous Macaw",
+    "Moon-Bacon Jazzer",
+    "Nether Drake",
+    "Nonchalant Napper",
+    "Obsessive Artisan",
+    "Ominous Ooze",
+    "Ossifier",
+    "Pain Promoter",
+    "Patrolling Gargoyle",
+    "Patron Gatherer",
+    "Peggy Sturdybone",
+    "Pointy Arrow",
+    "Prickly Piper",
+    "Prototype Builder",
+    "Redtusk Thornraiser",
+    "Reef Explorer",
+    "Reverber Drake",
+    "Ribbiting Magician",
+    "Ruthless Pursuer",
+    "Sacred Gift",
+    "Sanctify",
+    "Saronite Colossus",
+    "Scaled Sovereign",
+    "Scaretaker",
+    "Shackled Shade",
+    "Shadowdancer",
+    "Shambling Shadowfiend",
+    "Sharing is Caring",
+    "Sickly Ooze",
+    "Squirky",
+    "Surging Sanctifier",
+    "Tainted Tormentor",
+    "Temple Keeper",
+    "Tenacious Thorn-witch",
+    "Three Lil' Quilboar",
+    "Thunder Knight",
+    "Thundering Abomination",
+    "Timeless Mount",
+    "Tsunami Surfer",
+    "Tumultuous Growth",
+    "Twilight Traverser",
+    "U'cha the Mighty",
+    "Underrot Infestor",
+    "Unholy Ritual",
+    "Vindictive Preacher",
+    "Voidtouched Geopriestess",
+    "Wave Watcher",
+    "Wizened Captain",
+    "Young Mukla"
+   ]
+  }
+ ]
+}

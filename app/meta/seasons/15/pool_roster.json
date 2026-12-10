@@ -1,0 +1,4217 @@
+{
+ "patch": "37.2.1",
+ "built": "2026-12-09",
+ "sessions": [],
+ "games": 0,
+ "tribes_present": [
+  "Aberration",
+  "Beast",
+  "Demon",
+  "Dragon",
+  "Elemental",
+  "Mech",
+  "Murloc",
+  "Naga",
+  "Pirate",
+  "Quilboar",
+  "Undead"
+ ],
+ "tribes_widened_from_meta": 7,
+ "cards": {
+  "BG_CFM_315": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 1,
+   "health": 1,
+   "name": "Alleycat",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG32_236": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 2,
+   "name": "Aureate Laureate",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG31_149": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 2,
+   "name": "Bubble Gunner",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG29_611": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 1,
+   "health": 1,
+   "name": "Cord Puller",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BGS_119": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 1,
+   "name": "Crackling Cyclone",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_238": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 2,
+   "name": "Cut-rate Crewman",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG31_815": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 3,
+   "health": 3,
+   "name": "Dune Dweller",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG28_590": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 0,
+   "health": 3,
+   "name": "Emerald Proto-Whelp",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG32_330": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 3,
+   "health": 3,
+   "name": "Flighty Scout",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG28_300": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 1,
+   "health": 1,
+   "name": "Harmless Bonehead",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG36_110": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 3,
+   "name": "Joyous",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG26_146": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 2,
+   "name": "Lullabot",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG26_800": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 4,
+   "health": 1,
+   "name": "Manasaber",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG31_330": {
+   "races": [
+    "DEMON",
+    "NAGA"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 1,
+   "name": "Ominous Seer",
+   "tribe": "Demon/Naga",
+   "tribe_src": "api"
+  },
+  "BG37_400": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 3,
+   "name": "Patron Gatherer",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG20_100": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 1,
+   "name": "Razorfen Geomancer",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG25_001": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 1,
+   "name": "Risen Rider",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG35_814": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 3,
+   "health": 3,
+   "name": "Scarlet Survivor",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG33_886": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 3,
+   "name": "Tusked Camper",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BGS_004": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 1,
+   "health": 3,
+   "name": "Wrath Weaver",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG36_098": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 3,
+   "health": 2,
+   "name": "Zoatroid",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_314": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 1,
+   "health": 7,
+   "name": "Ambitious Cannoneer",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG_TTN_401": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 4,
+   "name": "Ancestral Automaton",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG_BOT_911": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 4,
+   "name": "Annoy-o-Module",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG36_520": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 2,
+   "name": "Bilgewater Breakout",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG36_099": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 4,
+   "name": "Brain Rotter",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG35_432": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 2,
+   "name": "Bristleback Bully",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG36_354": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 4,
+   "name": "Decoy Conjurer",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG26_963": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 4,
+   "name": "Electric Synthesizer",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG31_816": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 4,
+   "health": 3,
+   "name": "Fire Baller",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG30_103": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 2,
+   "name": "Free Travel Winner",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG37_009": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 2,
+   "name": "Future Fighter",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_005": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 1,
+   "health": 4,
+   "name": "Hardy Felhound",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG37_031": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 4,
+   "name": "Hostile Haggler",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG26_805": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 1,
+   "health": 4,
+   "name": "Humming Bird",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG35_150": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 4,
+   "name": "Laboratory Assistant",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG31_177": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 1,
+   "name": "Mechagnome Interpreter",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG26_159": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 3,
+   "name": "Moon-Bacon Jazzer",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG25_011": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 1,
+   "health": 4,
+   "name": "Nerubian Deathswarmer",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_001": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 4,
+   "health": 4,
+   "name": "Obsessive Artisan",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG24_715": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 1,
+   "health": 1,
+   "name": "Patient Scout",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG37_041": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 3,
+   "name": "Patrolling Gargoyle",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG20_101": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 4,
+   "name": "Roadboar",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG25_022": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 1,
+   "name": "Scarlet Skull",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BGS_115": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 3,
+   "name": "Sellemental",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG19_010": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 2,
+   "name": "Sewer Rat",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG32_860": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 3,
+   "name": "Shoalfin Mystic",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG31_818": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 4,
+   "name": "Snow Baller",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG26_174": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 4,
+   "health": 2,
+   "name": "Soul Rewinder",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG22_202": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 2,
+   "name": "Tad",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG21_015": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 4,
+   "health": 4,
+   "name": "Tarecgosa",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG36_116": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 2,
+   "name": "Underrot Spawn",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG29_300": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 6,
+   "name": "Very Hungry Winterfinner",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG36_100": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 1,
+   "health": 3,
+   "name": "Wandering Willbreaker",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_325": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 1,
+   "health": 1,
+   "name": "Young Mukla",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG36_311": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 2,
+   "name": "Abyssal Envoy",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG26_147": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 3,
+   "name": "Accord-o-Tron",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG24_500": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 2,
+   "name": "Amber Guardian",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG33_924": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 1,
+   "health": 5,
+   "name": "Blue Whelp",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_180": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 1,
+   "name": "Bot Launcher",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG37_042": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 6,
+   "name": "Crypt Crawler",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BGS_131": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 1,
+   "health": 1,
+   "name": "Deadly Spore",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BGS_071": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 2,
+   "name": "Deflect-o-Bot",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG27_556": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 5,
+   "name": "Diremuck Forager",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG28_303": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 4,
+   "name": "Disguised Graverobber",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_887": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 6,
+   "health": 5,
+   "name": "Driftaway Djinni",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG36_113": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 1,
+   "name": "Drifting Sacrifice",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_050": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 1,
+   "health": 6,
+   "name": "Erupting Eyestalk",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_512": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 1,
+   "name": "Faceless Necromancer",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG30_123": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 4,
+   "name": "Fearless Foodie",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_326": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 4,
+   "name": "Flying Monkey",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_870": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 5,
+   "name": "Graveyard Skulker",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_322": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 5,
+   "name": "Great Wolf Cub",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_863": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 6,
+   "name": "Greymist Infiltrator",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG25_010": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 1,
+   "name": "Handless Forsaken",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_008": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 6,
+   "name": "Imp-erial",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG32_237": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 5,
+   "name": "Intrepid Botanist",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG27_000": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 2,
+   "name": "Iron Groundskeeper",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG36_521": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 6,
+   "health": 3,
+   "name": "Locked-up Mutineer",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG26_524": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 3,
+   "name": "Malchezaar, Prince of Dance",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG28_582": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 3,
+   "name": "Mangled Bandit",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BGS_078": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 3,
+   "name": "Monstrous Macaw",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG28_309": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 2,
+   "name": "Mummifier",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG25_032": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 2,
+   "name": "Peggy Sturdybone",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG26_160": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 1,
+   "name": "Prickly Piper",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG_DEEP_015": {
+   "races": [
+    "UNDEAD",
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 1,
+   "name": "Prosthetic Hand",
+   "tribe": "Undead/Mech",
+   "tribe_src": "api"
+  },
+  "BG37_018": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 1,
+   "health": 1,
+   "name": "Prototype Builder",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG31_300": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 2,
+   "name": "Reverber Drake",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_232": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 3,
+   "name": "Ruthless Pursuer",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_521": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 4,
+   "name": "Sickly Ooze",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG27_084": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 1,
+   "name": "Sprightly Scarab",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_862": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 3,
+   "name": "Squirky",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG32_235": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 4,
+   "name": "Surfing Sylvar",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_037": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 3,
+   "name": "Tenacious Thorn-witch",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG27_005": {
+   "races": [
+    "DRAGON",
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 1,
+   "health": 4,
+   "name": "Timecap'n Hooktail",
+   "tribe": "Dragon/Pirate",
+   "tribe_src": "api"
+  },
+  "BG36_730": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 2,
+   "name": "Trapped Clapper",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG36_763": {
+   "races": [
+    "BEAST",
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 5,
+   "name": "Treasure Parrot",
+   "tribe": "Beast/Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_015": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 3,
+   "name": "Tsunami Surfer",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG34_856": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 1,
+   "name": "Waveling",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BGS_126": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 6,
+   "health": 3,
+   "name": "Wildfire Elemental",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_864": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 6,
+   "name": "Ambitious Recruit",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG32_332": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "Apprentice of Sefin",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG32_873": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 8,
+   "name": "Ashen Corruptor",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG32_172": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 2,
+   "health": 2,
+   "name": "Auto Assembler",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG26_802": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 6,
+   "name": "Banana Slamma",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG33_822": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 6,
+   "name": "Bigwig Bandit",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG26_817": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 2,
+   "name": "Blade Collector",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG20_104": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 2,
+   "health": 7,
+   "name": "Bonker",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG36_620": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 5,
+   "health": 10,
+   "name": "Boom-in-a-Box",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG26_137": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 6,
+   "name": "Bream Counter",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG37_038": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 7,
+   "name": "Brutal Bristlethorn",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG29_503": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 4,
+   "name": "Clunker Junker",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG37_886": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 7,
+   "health": 7,
+   "name": "Crafty Cookfire",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_231": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 5,
+   "health": 6,
+   "name": "Crooked Banker",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_321": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 9,
+   "health": 3,
+   "name": "Cunning Chameleon",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG36_106": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "Cutthroat K'Thir",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG35_143": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 2,
+   "name": "Deepwater Chieftain",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG33_809": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 1,
+   "name": "Divine Sparkbot",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG37_016": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "Effusive Dancer",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG34_865": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 5,
+   "health": 5,
+   "name": "En-Djinn Blazer",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG35_341": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 5,
+   "name": "Enchanted Sentinel",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG36_308": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 2,
+   "name": "Faceless Operative",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG34_500": {
+   "races": [
+    "ELEMENTAL",
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 5,
+   "name": "Flaming Enforcer",
+   "tribe": "Elemental/Demon",
+   "tribe_src": "api"
+  },
+  "BG28_583": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 6,
+   "name": "Geomagus Roogug",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG32_336": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 3,
+   "name": "Gormling Gourmet",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG37_327": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 6,
+   "name": "Great Direwolf",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG26_810": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 2,
+   "health": 5,
+   "name": "Gunpowder Courier",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_019": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "Hammer Hero",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG36_204": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 5,
+   "name": "Headhunter Gryphon",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG34_604": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 1,
+   "health": 10,
+   "name": "Heroic Underdog",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG36_731": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 2,
+   "name": "Imp-lusionist",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG26_525": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "Imposing Percussionist",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG26_814": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 4,
+   "name": "Lovesick Balladist",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG32_340": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 5,
+   "name": "Maw Caster",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG36_312": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 2,
+   "name": "Mindbending Recruiter",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_110": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "Ossifier",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_007": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 3,
+   "name": "Pain Promoter",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG29_813": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 2,
+   "health": 3,
+   "name": "Persistent Poet",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG34_690": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 2,
+   "name": "Plaguerunner",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG35_433": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 7,
+   "name": "Redtusk Thornraiser",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG23_016": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 3,
+   "name": "Reef Explorer",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG36_854": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 1,
+   "name": "Rescue Bot",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG36_245": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 2,
+   "health": 4,
+   "name": "Runic Arcanist",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_039": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 6,
+   "name": "Saronite Colossus",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_871": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 5,
+   "health": 4,
+   "name": "Scaretaker",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG32_891": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 3,
+   "name": "Shadowdancer",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG25_016": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 4,
+   "name": "Sin'dorei Straight Shot",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BGS_123": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 2,
+   "health": 2,
+   "name": "Tavern Tempest",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_312": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 5,
+   "name": "Temple Keeper",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG37_304": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 6,
+   "name": "Timeless Mount",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG24_018": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 6,
+   "name": "Tortollan Blue Shell",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG37_012": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 5,
+   "name": "Twilight Traverser",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_330": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "U'cha the Mighty",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_051": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 4,
+   "name": "Underrot Infestor",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_054": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 2,
+   "health": 7,
+   "name": "Vindictive Preacher",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG34_858": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 6,
+   "name": "Air Revenant",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_023": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 8,
+   "name": "Bloodfin Scholar",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG_LOE_077": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 2,
+   "health": 4,
+   "name": "Brann Bronzebeard",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG34_142": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 5,
+   "name": "Costume Enthusiast",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG37_035": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 4,
+   "name": "Dauntless Adventurer",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_182": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 10,
+   "name": "Defense Mechanism",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG36_762": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 8,
+   "name": "Devilish Distractor",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG34_633": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 7,
+   "health": 4,
+   "name": "Draconic Warden",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG26_ICC_901": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 1,
+   "health": 5,
+   "name": "Drakkari Enchanter",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG32_892": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "name": "Dream Inquisitor",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG37_318": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 6,
+   "name": "Eclectic Musician",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG31_301": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 6,
+   "name": "Efficient Engineer",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG32_820": {
+   "races": [
+    "NAGA",
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "name": "Firescale Hoarder",
+   "tribe": "Naga/Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_033": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 6,
+   "name": "Freedom Fighter",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BGS_121": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 6,
+   "name": "Gentle Djinni",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BGS_008": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 7,
+   "health": 7,
+   "name": "Ghastcoiler",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_022": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 6,
+   "name": "Gorloc Gardener",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG31_148": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 3,
+   "name": "Hackerfin",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BGFYM_005": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 6,
+   "name": "Harbinger Aph'lass",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG33_888": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "name": "Hog Watcher",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG28_595": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 8,
+   "health": 8,
+   "name": "Ignition Specialist",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG34_175": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "name": "Junk Jouster",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BGS_041": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 12,
+   "name": "Kalecgos, Arcane Aspect",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BGS_012": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 6,
+   "name": "Kangor's Apprentice",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG23_318": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 2,
+   "name": "Leeroy the Reckless",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG28_707": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 6,
+   "name": "Living Azerite",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_324": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 10,
+   "health": 10,
+   "name": "Loti, Devilsaur Form",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG35_602": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 8,
+   "name": "Lurking Leviathan",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG36_097": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 9,
+   "name": "Mindbender Ghur'sha",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG24_003": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 12,
+   "name": "Nether Drake",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_006": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 5,
+   "name": "Nonchalant Napper",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG37_514": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 3,
+   "name": "Ominous Ooze",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BGS_020": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 2,
+   "name": "Primalfin Lookout",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG33_825": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 8,
+   "health": 8,
+   "name": "Proud Privateer",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG33_883": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 4,
+   "name": "Razorfen Vineweaver",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_323": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 8,
+   "name": "Ribbiting Magician",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG28_550": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 4,
+   "name": "Rodeo Performer",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG33_885": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 9,
+   "name": "Sanguine Refiner",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG26_148": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 5,
+   "name": "Scrap Scraper",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG35_604": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 6,
+   "name": "Sewer Lord",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_876": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 8,
+   "name": "Shackled Shade",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG36_704": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 9,
+   "name": "Shamanic Tidecaller",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG37_052": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 8,
+   "name": "Shambling Shadowfiend",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG33_821": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 4,
+   "name": "Shipwrecked Rascal",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_049": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 9,
+   "name": "Tainted Tormentor",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG26_867": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 3,
+   "name": "Three Lil' Quilboar",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_013": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "name": "Thunder Knight",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG30_124": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 2,
+   "health": 6,
+   "name": "Thundering Abomination",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG25_354": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 1,
+   "health": 7,
+   "name": "Titus Rivendare",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG35_152": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 7,
+   "health": 7,
+   "name": "Void Pup Trainer",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG37_034": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 7,
+   "name": "Voidtouched Geopriestess",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_883": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 8,
+   "name": "Wave Watcher",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG34_694": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 3,
+   "name": "Wintergrasp Ghoul",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG35_883": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 6,
+   "name": "Balinda Stonehearth",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG31_871": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 2,
+   "name": "Batty Terrorguard",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG33_884": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 5,
+   "health": 5,
+   "name": "Bloodsnout Warlord",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG30_129": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 4,
+   "health": 10,
+   "name": "Catacomb Crasher",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG26_354": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 6,
+   "name": "Choral Mrrrglr",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG31_835": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 8,
+   "health": 8,
+   "name": "Deathly Striker",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_888": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 6,
+   "name": "Desert Duelist",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG35_431": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 4,
+   "health": 5,
+   "name": "Earthsong Shaman",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_328": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 9,
+   "health": 9,
+   "name": "Elder Moonbeast",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG32_821": {
+   "races": [
+    "DEMON",
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 8,
+   "health": 7,
+   "name": "Felfire Conjurer",
+   "tribe": "Demon/Dragon",
+   "tribe_src": "api"
+  },
+  "BG32_822": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 8,
+   "health": 6,
+   "name": "Fire-forged Evoker",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG34_692": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 3,
+   "health": 8,
+   "name": "Forsaken Weaver",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG36_640": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 6,
+   "name": "Gatekeeper Amalgam",
+   "tribe": "All",
+   "tribe_src": "api"
+  },
+  "BGS_018": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 5,
+   "health": 5,
+   "name": "Goldrinn, the Great Wolf",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG36_344": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 8,
+   "health": 8,
+   "name": "Hooktusk, Master Marauder",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_014": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 8,
+   "health": 3,
+   "name": "Land Upheaver",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_178": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 6,
+   "name": "Light Generator",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG22_402": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 5,
+   "health": 5,
+   "name": "Mantid Queen",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG37_510": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 5,
+   "health": 11,
+   "name": "Merciless Warden",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG33_893": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 3,
+   "health": 7,
+   "name": "Primitive Painter",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG23_017": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 9,
+   "health": 4,
+   "name": "Sanguine Champion",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_011": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 5,
+   "health": 7,
+   "name": "Scaled Sovereign",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG33_823": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 4,
+   "health": 5,
+   "name": "Sky Admiral Rogers",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_173": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 4,
+   "health": 8,
+   "name": "Surging Sanctifier",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG36_109": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 8,
+   "name": "The Shadow of Doubt",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG26_523": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 4,
+   "health": 8,
+   "name": "Tichondrius",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG35_155": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 8,
+   "health": 8,
+   "name": "Twisted Wrathguard",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG36_352": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 3,
+   "health": 9,
+   "name": "Unbound Tempest",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG33_826": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 6,
+   "name": "Wizened Captain",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG22_403": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 8,
+   "health": 5,
+   "name": "Young Murk-Eye",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG25_034": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 9,
+   "health": 9,
+   "name": "Captain Sanders",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG27_016": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 12,
+   "health": 12,
+   "name": "Champion of Sargeras",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG34_145": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 17,
+   "health": 23,
+   "name": "Futurefin",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG34_319": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 6,
+   "health": 6,
+   "name": "Highkeeper Ra",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG36_333": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 13,
+   "health": 17,
+   "name": "Jailbird Juggernaut",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG27_017": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 11,
+   "health": 11,
+   "name": "Obsidian Ravager",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG26_149": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 5,
+   "health": 10,
+   "name": "Polarizing Beatboxer",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG36_111": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 10,
+   "health": 13,
+   "name": "Sha of Fear",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG34_322": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 15,
+   "health": 30,
+   "name": "Stalwart Kodo",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG31_999": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 16,
+   "health": 4,
+   "name": "Stitched Salvager",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG34_950": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 10,
+   "health": 10,
+   "name": "Stone Age Slab",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG34_320": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 7,
+   "attack": 10,
+   "health": 10,
+   "name": "The Last One Standing",
+   "tribe": "All",
+   "tribe_src": "api"
+  }
+ },
+ "created": {
+  "BG22_402": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 5,
+   "health": 5,
+   "name": "Mantid Queen",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG23_016": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 3,
+   "name": "Reef Explorer",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG24_003": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 12,
+   "name": "Nether Drake",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG25_032": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 2,
+   "name": "Peggy Sturdybone",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG26_159": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 3,
+   "name": "Moon-Bacon Jazzer",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG26_160": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 1,
+   "name": "Prickly Piper",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG26_800": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 4,
+   "health": 1,
+   "name": "Manasaber",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG26_867": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 3,
+   "name": "Three Lil' Quilboar",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG28_590": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 0,
+   "health": 3,
+   "name": "Emerald Proto-Whelp",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG30_103": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 2,
+   "name": "Free Travel Winner",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG30_124": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 2,
+   "health": 6,
+   "name": "Thundering Abomination",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG30_129": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 4,
+   "health": 10,
+   "name": "Catacomb Crasher",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG31_300": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 2,
+   "name": "Reverber Drake",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG31_301": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 6,
+   "name": "Efficient Engineer",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG31_871": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 2,
+   "name": "Batty Terrorguard",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG32_332": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "Apprentice of Sefin",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG32_891": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 3,
+   "name": "Shadowdancer",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG32_892": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "name": "Dream Inquisitor",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG33_809": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 1,
+   "name": "Divine Sparkbot",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG33_826": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 6,
+   "name": "Wizened Captain",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG33_884": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 5,
+   "health": 5,
+   "name": "Bloodsnout Warlord",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG33_888": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "name": "Hog Watcher",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG34_175": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "name": "Junk Jouster",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG35_431": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 4,
+   "health": 5,
+   "name": "Earthsong Shaman",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG35_432": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 2,
+   "name": "Bristleback Bully",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG35_433": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 7,
+   "name": "Redtusk Thornraiser",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_001": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 4,
+   "health": 4,
+   "name": "Obsessive Artisan",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG37_005": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 1,
+   "health": 4,
+   "name": "Hardy Felhound",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG37_006": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 5,
+   "name": "Nonchalant Napper",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG37_007": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 3,
+   "name": "Pain Promoter",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG37_008": {
+   "races": [
+    "DEMON"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 6,
+   "name": "Imp-erial",
+   "tribe": "Demon",
+   "tribe_src": "api"
+  },
+  "BG37_009": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 2,
+   "health": 2,
+   "name": "Future Fighter",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_011": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 5,
+   "health": 7,
+   "name": "Scaled Sovereign",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_012": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 5,
+   "name": "Twilight Traverser",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_013": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 5,
+   "name": "Thunder Knight",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_014": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 8,
+   "health": 3,
+   "name": "Land Upheaver",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_015": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 3,
+   "name": "Tsunami Surfer",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_016": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "Effusive Dancer",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_018": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 1,
+   "health": 1,
+   "name": "Prototype Builder",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG37_019": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "Hammer Hero",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG37_022": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 6,
+   "name": "Gorloc Gardener",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG37_023": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 8,
+   "name": "Bloodfin Scholar",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG37_031": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 4,
+   "name": "Hostile Haggler",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_033": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 6,
+   "name": "Freedom Fighter",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_034": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 7,
+   "name": "Voidtouched Geopriestess",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_035": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 4,
+   "name": "Dauntless Adventurer",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_037": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 3,
+   "name": "Tenacious Thorn-witch",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_038": {
+   "races": [
+    "QUILBOAR"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 7,
+   "name": "Brutal Bristlethorn",
+   "tribe": "Quilboar",
+   "tribe_src": "api"
+  },
+  "BG37_039": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 6,
+   "name": "Saronite Colossus",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_041": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 3,
+   "health": 3,
+   "name": "Patrolling Gargoyle",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_042": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 6,
+   "name": "Crypt Crawler",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_049": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 9,
+   "name": "Tainted Tormentor",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_050": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 1,
+   "health": 6,
+   "name": "Erupting Eyestalk",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_051": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 4,
+   "name": "Underrot Infestor",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_052": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 8,
+   "name": "Shambling Shadowfiend",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_054": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 2,
+   "health": 7,
+   "name": "Vindictive Preacher",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_110": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "Ossifier",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_173": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 4,
+   "health": 8,
+   "name": "Surging Sanctifier",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG37_178": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 6,
+   "name": "Light Generator",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG37_180": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 3,
+   "health": 1,
+   "name": "Bot Launcher",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG37_182": {
+   "races": [
+    "MECH"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 3,
+   "health": 10,
+   "name": "Defense Mechanism",
+   "tribe": "Mech",
+   "tribe_src": "api"
+  },
+  "BG37_231": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 5,
+   "health": 6,
+   "name": "Crooked Banker",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_232": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 3,
+   "name": "Ruthless Pursuer",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_238": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 2,
+   "name": "Cut-rate Crewman",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_304": {
+   "races": [
+    "DRAGON"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 6,
+   "name": "Timeless Mount",
+   "tribe": "Dragon",
+   "tribe_src": "api"
+  },
+  "BG37_312": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 3,
+   "health": 5,
+   "name": "Temple Keeper",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG37_314": {
+   "races": [
+    "PIRATE"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 1,
+   "health": 7,
+   "name": "Ambitious Cannoneer",
+   "tribe": "Pirate",
+   "tribe_src": "api"
+  },
+  "BG37_318": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 6,
+   "health": 6,
+   "name": "Eclectic Musician",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG37_321": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 9,
+   "health": 3,
+   "name": "Cunning Chameleon",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_322": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 5,
+   "name": "Great Wolf Cub",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_323": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 8,
+   "name": "Ribbiting Magician",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_324": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 10,
+   "health": 10,
+   "name": "Loti, Devilsaur Form",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_325": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 2,
+   "attack": 1,
+   "health": 1,
+   "name": "Young Mukla",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_326": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 4,
+   "name": "Flying Monkey",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_327": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 6,
+   "name": "Great Direwolf",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_328": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 9,
+   "health": 9,
+   "name": "Elder Moonbeast",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_330": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 4,
+   "name": "U'cha the Mighty",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BG37_400": {
+   "races": [],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 2,
+   "health": 3,
+   "name": "Patron Gatherer",
+   "tribe": null,
+   "tribe_src": "api"
+  },
+  "BG37_510": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 5,
+   "health": 11,
+   "name": "Merciless Warden",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_512": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 1,
+   "name": "Faceless Necromancer",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_514": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 3,
+   "name": "Ominous Ooze",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_521": {
+   "races": [
+    "ABERRATION"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 2,
+   "health": 4,
+   "name": "Sickly Ooze",
+   "tribe": "Aberration",
+   "tribe_src": "api"
+  },
+  "BG37_862": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 3,
+   "name": "Squirky",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG37_863": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 6,
+   "name": "Greymist Infiltrator",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG37_864": {
+   "races": [
+    "MURLOC"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 6,
+   "name": "Ambitious Recruit",
+   "tribe": "Murloc",
+   "tribe_src": "api"
+  },
+  "BG37_870": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 5,
+   "health": 5,
+   "name": "Graveyard Skulker",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_871": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 5,
+   "health": 4,
+   "name": "Scaretaker",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_876": {
+   "races": [
+    "UNDEAD"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 8,
+   "name": "Shackled Shade",
+   "tribe": "Undead",
+   "tribe_src": "api"
+  },
+  "BG37_883": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 4,
+   "health": 8,
+   "name": "Wave Watcher",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_886": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 7,
+   "health": 7,
+   "name": "Crafty Cookfire",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_887": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 6,
+   "health": 5,
+   "name": "Driftaway Djinni",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG37_888": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 6,
+   "attack": 6,
+   "health": 6,
+   "name": "Desert Duelist",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BGS_078": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 3,
+   "attack": 4,
+   "health": 3,
+   "name": "Monstrous Macaw",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  },
+  "BGS_121": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 5,
+   "attack": 5,
+   "health": 6,
+   "name": "Gentle Djinni",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG_CFM_315": {
+   "races": [
+    "BEAST"
+   ],
+   "pool_src": "pool",
+   "tier": 1,
+   "attack": 1,
+   "health": 1,
+   "name": "Alleycat",
+   "tribe": "Beast",
+   "tribe_src": "api"
+  }
+ },
+ "carried_from": {
+  "patch": "37.0.2",
+  "built": "2026-11-03"
+ },
+ "dropped_out_of_play": [
+  "BG21_004",
+  "BG23_357",
+  "BG25_008",
+  "BG25_009",
+  "BG26_135",
+  "BG26_152",
+  "BG26_175",
+  "BG27_023",
+  "BG28_633",
+  "BG28_741",
+  "BG29_816",
+  "BG29_888",
+  "BG30_125",
+  "BG31_320",
+  "BG31_327",
+  "BG31_801",
+  "BG31_803",
+  "BG31_809",
+  "BG31_810",
+  "BG31_812",
+  "BG32_111",
+  "BG32_231",
+  "BG32_324",
+  "BG32_341",
+  "BG32_880",
+  "BG33_155",
+  "BG33_318",
+  "BG33_430",
+  "BG33_828",
+  "BG33_830",
+  "BG33_891",
+  "BG34_170",
+  "BG34_170t",
+  "BG34_170t2",
+  "BG34_170t3",
+  "BG34_171",
+  "BG34_403",
+  "BG34_405",
+  "BG34_682",
+  "BG34_684",
+  "BG35_123",
+  "BG35_342",
+  "BG35_881",
+  "BG35_882",
+  "BG36_101",
+  "BG36_103",
+  "BG36_104",
+  "BG36_108",
+  "BG36_112",
+  "BG36_114",
+  "BG36_115",
+  "BG36_180",
+  "BG36_181",
+  "BG36_200",
+  "BG36_201",
+  "BG36_202",
+  "BG36_206",
+  "BG36_207",
+  "BG36_208",
+  "BG36_209",
+  "BG36_210",
+  "BG36_211",
+  "BG36_240",
+  "BG36_241",
+  "BG36_242",
+  "BG36_243",
+  "BG36_300",
+  "BG36_318",
+  "BG36_320",
+  "BG36_330",
+  "BG36_332",
+  "BG36_341",
+  "BG36_342",
+  "BG36_343",
+  "BG36_345",
+  "BG36_346",
+  "BG36_356",
+  "BG36_362",
+  "BG36_364",
+  "BG36_366",
+  "BG36_367",
+  "BG36_369",
+  "BG36_370",
+  "BG36_372",
+  "BG36_503",
+  "BG36_506",
+  "BG36_511",
+  "BG36_514",
+  "BG36_515",
+  "BG36_523",
+  "BG36_524",
+  "BG36_621",
+  "BG36_700",
+  "BG36_701",
+  "BG36_703",
+  "BG36_733",
+  "BG36_764",
+  "BG36_848",
+  "BG36_849",
+  "BG36_851",
+  "BG36_853",
+  "BGS_034",
+  "BGS_040",
+  "BGS_116"
+ ]
+}
