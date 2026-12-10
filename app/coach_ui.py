@@ -2855,6 +2855,14 @@ function lvFacts(a) {
       ? 'tier ' + a.tier + ' → ' + (a.tier + 1) + ' for ' + a.level_cost + 'g'
       : a.level_cost + 'g'));
   }
+  if (a.timewarp) {
+    const tw = a.timewarp;
+    const kind = tw.kind === 'major' ? 'Major' : 'Minor';
+    const names = (tw.offers || []).map(o => o.name).join(', ');
+    p.appendChild(lvKV('Timewarped Tavern',
+      kind + (names ? ' — ' + names : '') + ' ('
+        + (tw.currency || 'Chronum') + ')'));
+  }
   p.appendChild(el('p', 'lv-note',
     'Reference only. Numbers are observational, not causal.'));
   return p;

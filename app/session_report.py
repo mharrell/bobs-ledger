@@ -204,6 +204,9 @@ DROPPED_FROM_ANALYSIS = frozenset({
     # (2026-10-24). The page shows the player's trinkets; the corpus does not
     # need them, and `comp_progress` already carries `trinket_fit`.
     "trinkets",
+    # The Timewarped Tavern shop state (2026-12-10): the live page shows
+    # it; the corpus does not need it, and it is not a plan.
+    "timewarp",
 })
 
 #: The envelope around the rows. Verified separately, because SPEC above

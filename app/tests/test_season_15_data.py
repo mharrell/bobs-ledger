@@ -27,8 +27,10 @@ class TestSeason15Data(unittest.TestCase):
         self.assertIn("Alleycat", names)
 
     def test_timewarp_pool(self):
-        tw = meta._raw("timewarp.json", season=15) or {}
+        tw = meta.timewarp(15)
+        self.assertEqual(len(meta.timewarp_cards(15)), 99)
         self.assertEqual(len(tw.get("cards") or []), 99)
+        self.assertEqual(tw.get("currency"), "Chronum")
         self.assertEqual(tw.get("turns"), {"minor": 6, "major": 9})
         self.assertEqual(tw.get("currency"), "Chronum")
         self.assertTrue(any(c.get("kind") == "Major Timewarp"

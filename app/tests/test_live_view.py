@@ -493,5 +493,34 @@ class TestThePickIsNotNamed(unittest.TestCase):
                          "the panel needs the options to list them")
 
 
+
+
+
+
+class TestTheTimewarpPayload(unittest.TestCase):
+
+    """The Timewarped Tavern shop is state on the page, never a plan."""
+
+
+
+    def test_the_timewarp_shop_rides_the_payload(self):
+
+        a = _analysis()
+
+        a["timewarp"] = {"turn": 6, "kind": "minor", "currency": "Chronum",
+
+                         "offers": [{"id": "BG37_X", "name": "Power of Buttons",
+
+                                     "cost": 2}]}
+
+        out = coach_ui.render_json(a)
+
+        self.assertEqual(out["timewarp"]["kind"], "minor")
+
+        self.assertEqual(out["timewarp"]["offers"][0]["name"],
+
+                         "Power of Buttons")
+
+
 if __name__ == "__main__":
     unittest.main()

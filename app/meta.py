@@ -353,6 +353,21 @@ def items(name, season=None):
     return _items(name, season)
 
 
+def timewarp(season=None):
+    """The Timewarped Tavern table (turns, currency, cards)."""
+    return _raw("timewarp.json", season) or {}
+
+
+def timewarp_cards(season=None):
+    """Every Timewarped Tavern card for one season (empty before 15)."""
+    return list(timewarp(season).get("cards") or [])
+
+
+def timewarp_ids(season=None):
+    """The card ids the Timewarped Tavern can offer."""
+    return {c["id"] for c in timewarp_cards(season)}
+
+
 def hero_power(hero_name, season=None):
     """Hero-power text for a hero name, or None.
 

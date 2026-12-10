@@ -279,6 +279,30 @@ def _resolve_trinkets(records, by_id, by_name):
     return out
 
 
+def timewarp_state(offers, turn, season=None):
+    """The Timewarped Tavern shop as STATE: turn, kind, cards, currency.
+
+    Detected from the offered card ids; no plan, no verdict. A normal
+    shop returns None. The costs are Chronum, not Gold, which is why the
+    live page labels the shop instead of ranking it.
+    """
+    doc = meta.timewarp(season)
+    cards = doc.get("cards") or []
+    if not cards:
+        return None
+    by_id = {c.get("id"): c for c in cards}
+    hits = [cid for cid in (offers or []) if cid in by_id]
+    if not hits:
+        return None
+    turns = doc.get("turns") or {}
+    kind = "major" if turn >= int(turns.get("major", 9)) else "minor"
+    return {"turn": turn, "kind": kind,
+            "currency": doc.get("currency") or "Chronum",
+            "offers": [{"id": cid, "name": by_id[cid].get("name") or cid,
+                        "cost": by_id[cid].get("cost"),
+                        "text": by_id[cid].get("text")} for cid in hits]}
+
+
 class _LiveActions:
     """Incrementally track per-turn trigger counts (spells, tribe plays).
 
@@ -1833,6 +1857,7 @@ class LiveCoach:
                            for r in self._lobby_stats
                            if turn - r.get("turn", 0) <= 2),
                           default=None)
+        offers = self.tavern_offers()
         result = {
             "hero": self.hero_name,
             # Hero-power text (meta/heroes.json): feeds value ranking AND the
@@ -1989,7 +2014,7 @@ class LiveCoach:
             # recommendation, so the page re-sorts by this instead and the
             # scores become facts beside each card rather than a ranking
             # (PIVOT.md §2).
-            "shop_offers": self.tavern_offers(),
+            "shop_offers": offers,
             # ...and the same offers as ENTITIES, one entry per offer, in the
             # same order (2026-10-09, round-3 fix list item 1). `shop_offers` is
             # card ids, so two copies of one minion are two identical strings;
@@ -2031,4 +2056,5 @@ class LiveCoach:
         result["situation"] = situation_line(result)
         result["forecast"] = combat_forecast(result)
         result["top_move"] = top_move(result)
+        result["timewarp"] = timewarp_state(offers, self.actions.turn)
         return result
