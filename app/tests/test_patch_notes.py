@@ -122,6 +122,39 @@ class TestFetchUsesRequests(unittest.TestCase):
             "https://hearthstone.blizzard.com/en-us/news/1/366-patch-notes")
 
 
+class TestPatchArticlePick(unittest.TestCase):
+    """The newest patch article, with the full notes preferred.
+
+    Season 15 exposed the old rule: it kept only titles containing "patch
+    notes", so the news page's 37.2 articles — "Patch 37.2 Is Now Live" and
+    "An Early Look at Patch 37.2" — were invisible and discover_latest kept
+    returning 37.0.2 for the whole launch.
+    """
+
+    def test_the_early_look_beats_a_live_announcement(self):
+        articles = [
+            {"id": 1,
+             "title": "Patch 37.2 Is Now Live: Battlegrounds Season 15",
+             "slug": "live"},
+            {"id": 2,
+             "title": "An Early Look at Patch 37.2: Battlegrounds Season 15",
+             "slug": "early"},
+            {"id": 3, "title": "37.0.2 Patch Notes", "slug": "old"},
+        ]
+        self.assertEqual(patch_notes._pick_latest(articles)["id"], 2)
+
+    def test_full_notes_beat_an_early_look_for_the_same_version(self):
+        articles = [
+            {"id": 1, "title": "An Early Look at Patch 37.2", "slug": "early"},
+            {"id": 2, "title": "37.2 Patch Notes", "slug": "notes"},
+        ]
+        self.assertEqual(patch_notes._pick_latest(articles)["id"], 2)
+
+    def test_no_patch_article_is_an_error(self):
+        with self.assertRaises(RuntimeError):
+            patch_notes._pick_latest([{"id": 1, "title": "Some Other News"}])
+
+
 # A Battlegrounds section shaped like the real 36.6 notes: an intro paragraph
 # followed by h3 sub-headings, with an unrelated h2 after it.
 _BG_HTML = """<h2>Battlegrounds Updates</h2>

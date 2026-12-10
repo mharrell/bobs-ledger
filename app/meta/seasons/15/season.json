@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "season": 15,
+  "label": "Season 15 — Warped Empire",
+  "patch": "37.2.1",
+  "started": null,
+  "ended": null,
+  "mechanics": [
+    "timewarp"
+  ],
+  "source": "forked from season 14",
+  "created": "2026-12-09",
+  "notes": "Forked from season 14; content update in progress."
+}

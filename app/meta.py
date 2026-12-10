@@ -178,6 +178,16 @@ def reset():
         fn.cache_clear()
 
 
+def meta_dir():
+    """The meta root: the directory holding current.json and seasons/."""
+    return _META
+
+
+def pointer_path():
+    """The current-season pointer file."""
+    return _POINTER
+
+
 def _raw(name, season=None):
     s = _active_season() if season is None else _season_number(season)
     if s is None:

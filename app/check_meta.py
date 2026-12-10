@@ -126,7 +126,29 @@ def main():
     _main_reconfigure_streams()
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--quiet", action="store_true", help="print errors only")
+    ap.add_argument("--season", type=int, default=None,
+                    help="validate one season (default: current)")
+    ap.add_argument("--all", action="store_true",
+                    help="validate every installed season")
     args = ap.parse_args()
+    global META
+    if args.all:
+        import subprocess
+        rc = 0
+        for m in meta_db.seasons():
+            cmd = [sys.executable, os.path.abspath(__file__),
+                   "--season", str(m["season"])]
+            if args.quiet:
+                cmd.append("--quiet")
+            print(f"== season {m['season']}")
+            rc |= subprocess.run(cmd, cwd=_HERE).returncode
+        return rc
+    if args.season is not None:
+        if not meta_db.has_season(args.season):
+            print(f"ERROR: season {args.season} is not installed",
+                  file=sys.stderr)
+            return 1
+        META = meta_db.season_dir(args.season)
 
     errors, warnings = [], []
     comps = _load("comps.json") or {}

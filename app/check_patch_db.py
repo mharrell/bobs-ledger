@@ -30,6 +30,7 @@ import re
 import sys
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
+META = meta_db.season_dir()
 #: The change-list docs are maintainer research, so they live at the REPO root
 #: and are deliberately not in a release — which makes the coverage check N/A
 #: for players and meaningful for whoever is auditing a patch. Deriving this
@@ -54,7 +55,7 @@ SECTIONS = [
 
 
 def _load(name):
-    path = os.path.join(meta_db.season_dir(), name)
+    path = os.path.join(META, name)
     try:
         with open(path, encoding="utf-8") as f:
             return json.load(f)
@@ -138,7 +139,7 @@ def _accepted_gaps():
     working for the next patch instead of being permanently red.
     """
     try:
-        with open(os.path.join(meta_db.season_dir(), "patch_gaps.json"),
+        with open(os.path.join(META, "patch_gaps.json"),
                   encoding="utf-8") as f:
             doc = json.load(f)
     except (OSError, ValueError):
@@ -167,7 +168,7 @@ def audit(doc_path=None):
     spells = _by_name(_load("tavern_spells.json"))
     heroes = _by_name(_load("heroes.json"))
     try:
-        with open(os.path.join(meta_db.season_dir(), "out_of_play.json"),
+        with open(os.path.join(META, "out_of_play.json"),
                   encoding="utf-8") as f:
             oop = json.load(f)
     except (OSError, ValueError):
@@ -236,7 +237,16 @@ def main():
     ap.add_argument("doc", nargs="?", default=None,
                     help="path to a patch change-list transcription")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--season", type=int, default=None,
+                    help="audit one season (default: current)")
     args = ap.parse_args()
+    global META
+    if args.season is not None:
+        if not meta_db.has_season(args.season):
+            print(f"ERROR: season {args.season} is not installed",
+                  file=sys.stderr)
+            return 1
+        META = meta_db.season_dir(args.season)
 
     result = audit(args.doc)
     if args.json:

@@ -146,13 +146,38 @@ def _version_key(title):
     return (int(m.group(1)), int(m.group(2)), int(m.group(3) or 0))
 
 
+def _patch_kind(title):
+    """How much of a patch article a title promises: notes > early look > live."""
+    t = (title or "").lower()
+    if "patch notes" in t:
+        return 2
+    if "early look" in t:
+        return 1
+    if "patch" in t:
+        return 0
+    return -1
+
+
+def _pick_latest(articles):
+    """The newest patch article, preferring full notes over announcements.
+
+    The 37.2 notes never say "patch notes" in the title: the news page
+    carries "Patch 37.2 Is Now Live..." (a season summary) and "An Early Look
+    at Patch 37.2..." (the full notes). Keying only on "patch notes" picked
+    37.0.2 for the whole season 15 launch (2026-12-09).
+    """
+    patches = [a for a in articles if _patch_kind(a.get("title")) >= 0]
+    if not patches:
+        raise RuntimeError("No patch article found on the news page")
+    return max(patches, key=lambda a: (_version_key(a.get("title")),
+                                      _patch_kind(a.get("title"))))
+
+
 def discover_latest():
-    """Find the newest 'Patch Notes' article from the Blizzard news page.
+    """Find the newest patch article from the Blizzard news page.
 
     The news page embeds a `stickyBlogList` JSON array of articles, each with
-    {id, title, slug}. We keep the patch-notes articles and take the highest
-    patch version parsed from the title (the article id is not a reliable
-    recency indicator). Returns (url, article_dict).
+    {id, title, slug}. Returns (url, article_dict).
     """
     r = requests.get("https://hearthstone.blizzard.com/en-us/news", timeout=30,
                      headers={"User-Agent": "Mozilla/5.0"})
@@ -160,12 +185,7 @@ def discover_latest():
     m = re.search(r"var stickyBlogList = (\[.*?\]);", r.text, re.S)
     if not m:
         raise RuntimeError("Could not find the article list on the news page")
-    articles = json.loads(m.group(1))
-    patches = [a for a in articles
-               if "patch notes" in (a.get("title") or "").lower()]
-    if not patches:
-        raise RuntimeError("No patch-notes article found on the news page")
-    latest = max(patches, key=lambda a: _version_key(a.get("title")))
+    latest = _pick_latest(json.loads(m.group(1)))
     url = (f"https://hearthstone.blizzard.com/en-us/news/"
            f"{latest['id']}/{latest['slug']}")
     return url, latest
