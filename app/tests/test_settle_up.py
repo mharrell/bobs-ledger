@@ -895,6 +895,15 @@ class TestKeywordMovement(unittest.TestCase):
             prev, row, {1: {"TAUNT"}}, {"A": "A"})
         self.assertIn("expired Taunt (A)", note)
 
+    def test_fmt_board_marks_the_duration(self):
+        board = [{"eid": 1, "card": "A",
+                  "keywords": ["TAUNT", "DIVINE_SHIELD"]}]
+        text = settle_up._fmt_board(
+            board, {"A": "Alpha"},
+            {1: {"DIVINE_SHIELD": "until end of turn"}})
+        self.assertIn("Taunt", text)
+        self.assertIn("Divine Shield (until end of turn)", text)
+
 
 if __name__ == "__main__":
     unittest.main()

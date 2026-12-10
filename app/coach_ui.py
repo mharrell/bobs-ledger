@@ -3621,10 +3621,17 @@ function lvBoard(a) {
     return body;
   }
   const wrap = el('div', 'lv-row');
+  const KW = {TAUNT: 'Taunt', DIVINE_SHIELD: 'Divine Shield',
+    REBORN: 'Reborn', WINDFURY: 'Windfury', POISONOUS: 'Poisonous',
+    VENOMOUS: 'Venomous', STEALTH: 'Stealth', LIFESTEAL: 'Lifesteal',
+    DEATHRATTLE: 'Deathrattle', BATTLECRY: 'Battlecry',
+    KEYWORD_RESILIENT: 'Resilient', BACON_MISSION: 'Mission'};
   rows.forEach(s => {
-    const cap = s.off_play
+    const words = (s.keywords || []).map(k => KW[k] || k);
+    const base = s.off_play
       ? ((s.tribe || 'Tribe') + ' — out of play')
       : (s.why || (s.score != null ? String(Math.round(s.score)) : '—'));
+    const cap = words.length ? (base + ' · ' + words.join(', ')) : base;
     wrap.appendChild(lvCard(s.card, s.name, cap,
                             s.n > 1 ? {badge: '×' + s.n} : null));
   });
@@ -7117,6 +7124,7 @@ def render_json(analysis):
             "score": _g.get("score"), "why": _g.get("why"),
             "tribe": _g.get("tribe"), "off_play": bool(_g.get("off_play")),
             "fuel": bool(_g.get("fuel")),
+            "keywords": list(_m.get("keywords") or []),
         })
     # Next-opponent composition (phase 2): the seat's last-known board as
     # named tiles, golden-flagged, biggest first. Age rides along — the box

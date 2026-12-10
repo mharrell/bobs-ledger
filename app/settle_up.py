@@ -416,22 +416,63 @@ def _keyword_cards(prev, cur, prev_gained, names):
     return out
 
 
-def _fmt_board(board, names):
-    """One board as text: "Locked-up Mutineer 6/3 [Taunt], ...".
+def _kw_marks(row):
+    """{identity: {keyword: duration}} for one turn's board.
+
+    "until end of turn" is the season-15 temporary grant (Temple Keeper,
+    Brutal Bristlethorn, the four Invocations) and the previous turn's
+    grant that carried in; "permanent" is the card's own keyword or one
+    kept across turns (Persistent Poet); "this combat" is a fight-only
+    keyword that does not survive the shop.
+    """
+    out = {}
+    for card in row.get("keyword_cards") or []:
+        key = card.get("eid") or card.get("card")
+        marks = {}
+        for keyword in card.get("until_next_turn") or []:
+            marks[keyword] = "until end of turn"
+        for keyword in card.get("gained") or []:
+            marks.setdefault(keyword, "until end of turn")
+        for keyword in card.get("carried") or []:
+            marks.setdefault(keyword, "permanent")
+        out[key] = marks
+    return out
+
+
+def _fmt_board(board, names, marks=None):
+    """One board as text: "Locked-up Mutineer 6/3 [Taunt (permanent)], ...".
 
     A trailing `*` marks a golden minion; the bracketed keywords are the
-    live tags the replay now carries (season 15: Bonus Keywords, Resilient,
-    Mission and the "until next turn" grants). Text rather than tiles on
-    purpose: the standalone report is readable with no server running, and
-    the card art it would need lives behind the overlay's /img route.
+    live tags the replay carries, and each one says how long it lasts:
+    permanent (the card's own or a kept keyword), until end of turn (the
+    season-15 Bonus-Keyword grants), or this combat. Text rather than
+    tiles on purpose: the standalone report is readable with no server
+    running, and the card art it would need lives behind /img.
     """
     if not board:
         return ""
+    marks = marks or {}
+    try:
+        own = {m["id"]: set(m.get("mechanics") or ())
+               for m in meta.minions()}
+    except Exception:  # noqa: BLE001 - a missing DB must not lose the text
+        own = {}
     parts = []
-    for minion in board:
+    for index, minion in enumerate(board):
         name = names.get(minion.get("card"), minion.get("card"))
-        words = [_kw_label(k) for k in _KEYWORDS
-                 if k in (minion.get("keywords") or ())]
+        per = marks.get(_kw_key(minion, index)) or {}
+        card_own = own.get(minion.get("card")) or set()
+        words = []
+        for keyword in _KEYWORDS:
+            if keyword not in (minion.get("keywords") or ()):
+                continue
+            label = _kw_label(keyword)
+            duration = per.get(keyword)
+            if duration is None and keyword in card_own:
+                duration = "permanent"
+            if duration:
+                label += " (" + duration + ")"
+            words.append(label)
         tags = "*" if minion.get("golden") else ""
         if words:
             tags += " [" + ", ".join(words) + "]"
@@ -470,10 +511,16 @@ def _format_timeline(tl, names):
     prev = None
     prev_gained = {}
     for row in tl["turns"]:
-        row["buy_end_text"] = _fmt_board(row["buy_end"], names)
-        row["combat_ours_text"] = _fmt_board(row["combat_start"]["ours"], names)
-        row["combat_theirs_text"] = _fmt_board(row["combat_start"]["theirs"], names)
-        row["battle_end_text"] = _fmt_board(row["battle_end"], names)
+        note, cards, gained = _kw_changes(prev, row, prev_gained, names)
+        row["keyword_note"] = note
+        row["keyword_cards"] = cards
+        marks = _kw_marks(row)
+        row["buy_end_text"] = _fmt_board(row["buy_end"], names, marks)
+        row["combat_ours_text"] = _fmt_board(
+            row["combat_start"]["ours"], names, marks)
+        row["combat_theirs_text"] = _fmt_board(
+            row["combat_start"]["theirs"], names)
+        row["battle_end_text"] = _fmt_board(row["battle_end"], names, marks)
         # The sell questions were ids; name them here, where the name DB is.
         for q in row["sell_questions"]:
             q["sold_name"] = names.get(q["sold"], q["sold"])
@@ -484,9 +531,6 @@ def _format_timeline(tl, names):
             "bought": [names.get(c, c) for c in row["took"]["bought"]],
             "sold": [names.get(c, c) for c in row["took"]["sold"]],
         }
-        note, cards, gained = _kw_changes(prev, row, prev_gained, names)
-        row["keyword_note"] = note
-        row["keyword_cards"] = cards
         prev = row.get("battle_end") or []
         prev_gained = gained
     return tl

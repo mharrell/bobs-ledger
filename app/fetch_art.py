@@ -52,6 +52,7 @@ from config import HS_LOG_GLOB as LOG_GLOB, trust_store
 # 2026-10-16 — see `config.trust_store`). It has to run BEFORE the first
 # request, which is why it is at import and not inside a helper.
 trust_store()
+import live_coach  # noqa: E402,F401 - the coach_ui cycle: import it first
 from coach_ui import ART_CACHE as CACHE, PORTRAIT_URLS, RENDER_UA
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
