@@ -32,7 +32,8 @@ MINION_ONLY = MINION_ID
 
 # Boolean combat keywords worth reporting on a board.
 KEYWORDS = ("TAUNT", "DIVINE_SHIELD", "REBORN", "WINDFURY", "POISONOUS",
-            "VENOMOUS", "STEALTH", "LIFESTEAL", "DEATHRATTLE", "BATTLECRY")
+            "VENOMOUS", "STEALTH", "LIFESTEAL", "DEATHRATTLE", "BATTLECRY",
+            "KEYWORD_RESILIENT", "BACON_MISSION")
 
 # Plain Entity=<name> tag=<tag> value=<value> (account entity, e.g. gold).
 NAME_TAG = re.compile(r"Entity=([^ ]+) tag=(\w+) value=(\w+)")

@@ -347,6 +347,16 @@ class TestTheRemovedSummonsIsDisclosed(unittest.TestCase):
         self.assertNotIn("leftover summon(s)", settle_up.render_text(self._rep(0)))
         self.assertNotIn("leftover summon(s)", settle_up.render_html(self._rep(0)))
 
+    def test_the_keyword_line_is_rendered(self):
+        rep = self._rep(1)
+        rep["timeline"]["turns"][0]["keyword_note"] = "carried Taunt (A)"
+        page = settle_up.render_html(rep)
+        page = page.decode() if isinstance(page, bytes) else page
+        self.assertIn("Keywords", page)
+        self.assertIn("carried Taunt (A)", page)
+        text = settle_up.render_text(rep)
+        self.assertIn("carried Taunt (A)", text)
+
 
 class TestSessionAggregation(unittest.TestCase):
     """The session and history views: pure aggregation over full reports."""
@@ -448,6 +458,7 @@ class TestSessionAggregation(unittest.TestCase):
         ])
         self.assertEqual(t["placements"], [1])
         self.assertEqual(t["best"], 1)
+
 
 
 class TestHistoryWiring(unittest.TestCase):
@@ -759,6 +770,7 @@ class TestRebuild(unittest.TestCase):
         self.assertNotIn("season_note", fresh)
 
 
+
 class TestACappedLogDoesNotClaimAResult(unittest.TestCase):
     """Hearthstone closes a log at `Log.FileSizeLimit.Int` KB (10000 by default).
 
@@ -840,6 +852,48 @@ class TestACappedLogDoesNotClaimAResult(unittest.TestCase):
         page = page.decode() if isinstance(page, bytes) else page
         self.assertIn("finished 4", page)
         self.assertNotIn("no placement here", page)
+
+
+
+
+class TestKeywordMovement(unittest.TestCase):
+    """Season 15's grant/expire cycle, the part the replay must show."""
+
+    def test_fmt_board_shows_the_keywords(self):
+        board = [{"card": "A", "atk": 1, "health": 2, "golden": True,
+                  "keywords": ["TAUNT", "DIVINE_SHIELD"]}]
+        self.assertEqual(settle_up._fmt_board(board, {"A": "Alpha"}),
+                         "Alpha 1/2* [Taunt, Divine Shield]")
+
+    def test_gained_lost_carried(self):
+        prev = [{"eid": 1, "card": "A",
+                 "keywords": ["TAUNT", "DIVINE_SHIELD"]}]
+        row = {"buy_end": [{"eid": 1, "card": "A", "keywords": ["TAUNT"]},
+                           {"eid": 2, "card": "B", "keywords": ["WINDFURY"]}],
+               "combat_start": {"ours": []}, "battle_end": []}
+        note, _cards, gained = settle_up._kw_changes(
+            prev, row, {}, {"A": "A", "B": "B"})
+        self.assertIn("carried Taunt (A)", note)
+        self.assertIn("lost Divine Shield (A)", note)
+        self.assertIn("gained Windfury (B)", note)
+        self.assertEqual(gained[2], {"WINDFURY"})
+
+    def test_until_next_turn(self):
+        prev = [{"eid": 1, "card": "A", "keywords": ["TAUNT"]}]
+        row = {"buy_end": [{"eid": 1, "card": "A", "keywords": ["TAUNT"]}],
+               "combat_start": {"ours": []}, "battle_end": []}
+        note, cards, _gained = settle_up._kw_changes(
+            prev, row, {1: {"TAUNT"}}, {"A": "A"})
+        self.assertIn("until next turn Taunt (A)", note)
+        self.assertEqual(cards[0]["until_next_turn"], ["Taunt"])
+
+    def test_expired(self):
+        prev = [{"eid": 1, "card": "A", "keywords": []}]
+        row = {"buy_end": [{"eid": 1, "card": "A", "keywords": []}],
+               "combat_start": {"ours": []}, "battle_end": []}
+        note, _cards, _gained = settle_up._kw_changes(
+            prev, row, {1: {"TAUNT"}}, {"A": "A"})
+        self.assertIn("expired Taunt (A)", note)
 
 
 if __name__ == "__main__":

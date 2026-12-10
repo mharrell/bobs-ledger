@@ -102,7 +102,7 @@ import value
 #: (`coach_diff` / `confidence` on a phase, `coach_evidence` on the rep,
 #: 2026-10-20). Additive, so an old replay still renders: every reader treats a
 #: missing key as "this save predates the comparison", never as a zero.
-SCHEMA = 2
+SCHEMA = 3
 
 #: Said wherever a followed/ignored split is printed. It is not boilerplate:
 #: outcome_audit owns the same sentence for the same reason, and a review that
@@ -289,19 +289,155 @@ def _verdict(row):
     return f"not graded ({lead})", "ungraded"
 
 
-def _fmt_board(board, names):
-    """One board as text: "Locked-up Mutineer 6/3, Crackling Cyclone 2/1*".
+from board_state import KEYWORDS as _KEYWORDS
 
-    A trailing `*` marks a golden minion. Text rather than tiles on purpose: the
-    standalone report is readable with no server running, and the card art it
-    would need lives behind the overlay's /img route.
+_KEYWORD_LABELS = {
+    "TAUNT": "Taunt", "DIVINE_SHIELD": "Divine Shield", "REBORN": "Reborn",
+    "WINDFURY": "Windfury", "POISONOUS": "Poisonous", "VENOMOUS": "Venomous",
+    "STEALTH": "Stealth", "LIFESTEAL": "Lifesteal",
+    "DEATHRATTLE": "Deathrattle", "BATTLECRY": "Battlecry",
+    "KEYWORD_RESILIENT": "Resilient", "BACON_MISSION": "Mission",
+}
+
+
+def _kw_label(keyword):
+    return _KEYWORD_LABELS.get(keyword,
+                               str(keyword).replace("_", " ").title())
+
+
+def _kw_key(minion, index):
+    """Identity for a keyword diff: the entity id, else the card+slot."""
+    eid = minion.get("eid")
+    return eid if eid is not None else (minion.get("card"), index)
+
+
+def _kw_map(board):
+    """{identity: (minion, set(keywords))} for one board."""
+    out = {}
+    for index, minion in enumerate(board or []):
+        out[_kw_key(minion, index)] = (
+            minion, set(minion.get("keywords") or ()))
+    return out
+
+
+def _kw_diff(before, after):
+    """(gained, lost, carried) as {identity: set(keywords)}."""
+    old, new = _kw_map(before), _kw_map(after)
+    gained, lost, carried = {}, {}, {}
+    for key, (_m, words) in new.items():
+        if key in old:
+            gained[key] = words - old[key][1]
+            lost[key] = old[key][1] - words
+            carried[key] = words & old[key][1]
+        else:
+            gained[key] = words
+    for key, (_m, words) in old.items():
+        if key not in new:
+            lost[key] = words
+    return gained, lost, carried
+
+
+def _kw_brief(changes, names, board):
+    """A {identity: keywords} diff as "Taunt (Card), ..."."""
+    by_key = _kw_map(board)
+    parts = []
+    for key, words in changes.items():
+        if not words:
+            continue
+        minion = by_key.get(key, ({}, set()))[0] or {}
+        name = names.get(minion.get("card"), minion.get("card")) or "?"
+        for keyword in sorted(words):
+            parts.append(f"{_kw_label(keyword)} ({name})")
+    return ", ".join(parts)
+
+
+def _kw_changes(prev, row, prev_gained, names):
+    """The turn's keyword movement: gained/lost/carried, and the carry-over.
+
+    `prev` is the previous turn's surviving board, `cur` the buy-end board,
+    so "carried" is what survived the shop into this turn and "until next
+    turn" is the part of the previous turn's gains that did. `prev_gained`
+    is that previous turn's gained set, which is how a temporary grant is
+    told apart from a card's own keyword.
+    """
+    cur = row.get("buy_end") or []
+    gained, lost, carried = _kw_diff(prev, cur)
+    combat = row.get("combat_start") or {}
+    c_gained, c_lost, _c_carried = _kw_diff(combat.get("ours") or [],
+                                          row.get("battle_end") or [])
+    cur_map = _kw_map(cur)
+    until_next = {key: (carried.get(key, set())
+                        & prev_gained.get(key, set()))
+                  for key in carried}
+    expired = {key: (prev_gained.get(key, set())
+                     - (cur_map.get(key, ({}, set()))[1]))
+               for key in prev_gained}
+    parts = []
+    if any(carried.values()):
+        parts.append("carried " + _kw_brief(carried, names, cur))
+    if any(until_next.values()):
+        parts.append("until next turn "
+                     + _kw_brief(until_next, names, cur))
+    if any(expired.values()):
+        parts.append("expired " + _kw_brief(expired, names, prev))
+    if any(gained.values()):
+        parts.append("gained " + _kw_brief(gained, names, cur))
+    if any(lost.values()):
+        parts.append("lost " + _kw_brief(lost, names, prev))
+    if any(c_gained.values()) or any(c_lost.values()):
+        parts.append("in combat " + _kw_brief(c_gained, names,
+                                              row.get("battle_end") or [])
+                     + _kw_brief(c_lost, names, combat.get("ours") or []))
+    return "; ".join(parts), _keyword_cards(prev, cur, prev_gained, names), \
+        gained
+
+
+def _keyword_cards(prev, cur, prev_gained, names):
+    """Per-card keyword changes, for renderers that want rows not a sentence."""
+    gained, lost, carried = _kw_diff(prev, cur)
+    old, new = _kw_map(prev), _kw_map(cur)
+    out = []
+    for key in sorted(set(old) | set(new), key=str):
+        minion = new.get(key, old.get(key, ({}, set())))[0] or {}
+        words_gained = gained.get(key, set())
+        words_lost = lost.get(key, set())
+        words_carried = carried.get(key, set())
+        if not (words_gained or words_lost or words_carried):
+            continue
+        out.append({
+            "card": minion.get("card"),
+            "name": names.get(minion.get("card"), minion.get("card")),
+            "gained": [_kw_label(w) for w in sorted(words_gained)],
+            "lost": [_kw_label(w) for w in sorted(words_lost)],
+            "carried": [_kw_label(w) for w in sorted(words_carried)],
+            "until_next_turn": [_kw_label(w) for w in sorted(
+                words_carried & prev_gained.get(key, set()))],
+        })
+    return out
+
+
+def _fmt_board(board, names):
+    """One board as text: "Locked-up Mutineer 6/3 [Taunt], ...".
+
+    A trailing `*` marks a golden minion; the bracketed keywords are the
+    live tags the replay now carries (season 15: Bonus Keywords, Resilient,
+    Mission and the "until next turn" grants). Text rather than tiles on
+    purpose: the standalone report is readable with no server running, and
+    the card art it would need lives behind the overlay's /img route.
     """
     if not board:
         return ""
-    return ", ".join(
-        f"{names.get(m.get('card'), m.get('card'))} {m.get('atk')}/"
-        f"{m.get('health')}" + ("*" if m.get("golden") else "")
-        for m in board)
+    parts = []
+    for minion in board:
+        name = names.get(minion.get("card"), minion.get("card"))
+        words = [_kw_label(k) for k in _KEYWORDS
+                 if k in (minion.get("keywords") or ())]
+        tags = "*" if minion.get("golden") else ""
+        if words:
+            tags += " [" + ", ".join(words) + "]"
+        parts.append(f"{name} {minion.get('atk')}/"
+                     f"{minion.get('health')}{tags}")
+    return ", ".join(parts)
 
 
 def _removed_note(n):
@@ -331,6 +467,8 @@ def _format_timeline(tl, names):
     log_names = tl.get("log_names") or {}
     if log_names:
         names = value.merge_log_names(names, log_names)
+    prev = None
+    prev_gained = {}
     for row in tl["turns"]:
         row["buy_end_text"] = _fmt_board(row["buy_end"], names)
         row["combat_ours_text"] = _fmt_board(row["combat_start"]["ours"], names)
@@ -346,6 +484,11 @@ def _format_timeline(tl, names):
             "bought": [names.get(c, c) for c in row["took"]["bought"]],
             "sold": [names.get(c, c) for c in row["took"]["sold"]],
         }
+        note, cards, gained = _kw_changes(prev, row, prev_gained, names)
+        row["keyword_note"] = note
+        row["keyword_cards"] = cards
+        prev = row.get("battle_end") or []
+        prev_gained = gained
     return tl
 
 
@@ -658,6 +801,8 @@ def render_text(rep):
                        f"  spent {sp['total']}g"
                        + (f"  comp {r['commitment']['target']}" if r["commitment"]["target"] else ""))
             out.append(f"   you brought     : {r['combat_ours_text'] or r['buy_end_text'] or '(no board read)'}")
+            if r.get("keyword_note"):
+                out.append(f"   keywords        : {r['keyword_note']}")
             if r["combat_theirs_text"]:
                 out.append(f"   they brought    : {r['combat_theirs_text']}")
             out.append(f"   survived        : {r['battle_end_text'] or '(not readable)'}")
@@ -780,7 +925,10 @@ def _timeline_html(rep):
             f'<span class=them>{e(r["combat_theirs_text"]) or "&mdash;"}</span></div>\n'
             f'    <div class=brow><span class=blbl>Survived</span>'
             f'<span>{e(r["battle_end_text"]) or "&mdash;"}</span></div>\n'
-            f'    {"".join(flags)}\n'
+            + (f'    <div class=brow><span class=blbl>Keywords</span>'
+               f'<span>{e(r["keyword_note"])}</span></div>\n'
+               if r.get("keyword_note") else "")
+            + f'    {"".join(flags)}\n'
             f'  </section>')
     return ('<h2 class=sect>TURN BY TURN</h2>'
             '<div class=sub>What you brought into each fight, what the '

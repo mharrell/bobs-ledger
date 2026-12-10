@@ -579,5 +579,12 @@ class TestTheVerdictIsRecorded(unittest.TestCase):
                          "the later copy must replace the earlier one")
 
 
+
+class TestSeasonKeywords(unittest.TestCase):
+    def test_the_new_keywords_are_in_the_board_set(self):
+        from board_state import KEYWORDS
+        self.assertIn("KEYWORD_RESILIENT", KEYWORDS)
+        self.assertIn("BACON_MISSION", KEYWORDS)
+
 if __name__ == "__main__":
     unittest.main()
