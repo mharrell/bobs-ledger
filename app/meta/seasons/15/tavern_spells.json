@@ -74,7 +74,7 @@
   "id": "BG37_891",
   "name": "Invocation of Earth",
   "cost": 1,
-  "text": "[x]Give a minion +3/+3.\nIf it's an Elemental,\nalso give it Taunt\nuntil next turn."
+  "text": "Give a minion +3/+3. If it's an Elemental, also give it Taunt until next turn."
  },
  {
   "tier": 2,
@@ -151,7 +151,7 @@
   "id": "BG37_892",
   "name": "Invocation of Fire",
   "cost": 1,
-  "text": "[x]Give a minion +4/+4.\nIf it's an Elemental,\nalso give it Reborn\nuntil next turn."
+  "text": "Give a minion +4/+4. If it's an Elemental, also give it Reborn until next turn."
  },
  {
   "tier": 3,
@@ -291,7 +291,7 @@
   "id": "BG37_893",
   "name": "Invocation of Air",
   "cost": 1,
-  "text": "[x]Give a minion +5/+5.\nIf it's an Elemental,\nalso give it Windfury\nuntil next turn."
+  "text": "Give a minion +5/+5. If it's an Elemental, also give it Windfury until next turn."
  },
  {
   "tier": 4,
@@ -319,7 +319,7 @@
   "id": "BG33_817",
   "name": "Sanctify",
   "cost": 1,
-  "text": "[x]Give your minions\nwith Divine Shield\n+4 Attack."
+  "text": "Give your minions with Divine Shield +4 Attack."
  },
  {
   "tier": 4,
@@ -424,7 +424,7 @@
   "id": "BG37_890",
   "name": "Invocation of Water",
   "cost": 1,
-  "text": "[x]Give a minion +6/+6.\nIf it's an Elemental, also\ngive it Divine Shield\nuntil next turn."
+  "text": "Give a minion +6/+6. If it's an Elemental, also give it Divine Shield until next turn."
  },
  {
   "tier": 5,
@@ -466,7 +466,7 @@
   "id": "BG37_311",
   "name": "Dragonstorm",
   "cost": 3,
-  "text": "[x]Give your Dragons\n\"At the end of your\nturn, gain +2/+2.\""
+  "text": "Give your Dragons \"At the end of your turn, gain +2/+2.\""
  },
  {
   "tier": 6,

@@ -82,7 +82,7 @@
   "mechanics": [
    "TAUNT"
   ],
-  "text": "Taunt\nThis costs (2).",
+  "text": "Taunt. This costs (2).",
   "tribe_src": "api"
  },
  {
@@ -182,7 +182,7 @@
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "Deathrattle: Summon two 0/1 Cublings with Taunt.",
+  "text": "Deathrattle: Summon four 0/1 Cublings with Taunt.",
   "tribe_src": "api"
  },
  {
@@ -211,7 +211,7 @@
    "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Mission: Fill your warband\nto give your minions\n+2/+1 permanently.",
+  "text": "Mission: Fill your warband to give your minions +2/+1 permanently.",
   "tribe_src": "api"
  },
  {
@@ -255,7 +255,7 @@
    "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Mission: Once this reaches\n6 Attack, gain Divine\nShield permanently.",
+  "text": "Mission: Once this reaches 6 Attack, gain Divine Shield permanently.",
   "tribe_src": "api"
  },
  {
@@ -310,7 +310,7 @@
    "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Mission: End your turn with\nthis at 7 Attack or higher\nto increase your maximum\nGold by 1.",
+  "text": "Mission: End your turn with this at 7 Attack or higher to increase your maximum Gold by 1.",
   "tribe_src": "api"
  },
  {
@@ -340,7 +340,7 @@
    "MAGNETIC",
    "TAUNT"
   ],
-  "text": "Magnetic\nDivine Shield\nTaunt",
+  "text": "",
   "tribe_src": "api"
  },
  {
@@ -435,7 +435,7 @@
    "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "Mission: Once this minion survives combat, get a Triple Reward.",
+  "text": "Mission: When this minion survives combat, get a Triple Reward.",
   "tribe_src": "api"
  },
  {
@@ -658,7 +658,7 @@
   "attack": 3,
   "health": 3,
   "mechanics": [],
-  "text": "[x]When you sell this,\nyour Tavern spells give an\n   extra +1/+1 this game.",
+  "text": "",
   "tribe_src": "api"
  },
  {
@@ -724,7 +724,7 @@
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "[x]Deathrattle: Summon a\n1/1 Tentacle. Give your\nminions +1 Attack.",
+  "text": "Deathrattle: Summon a 1/1 Tentacle. Give your minions +1 Attack.",
   "tribe_src": "api"
  },
  {
@@ -838,7 +838,7 @@
    "DIVINE_SHIELD",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Divine Shield. Mission: Once\n5 friendly minions lose\nDivine Shield, get two random\n      Magnetic Mechs. (5 left!)",
+  "text": "Divine Shield. Mission: Once 5 friendly minions lose Divine Shield, get two random Magnetic Mechs.",
   "tribe_src": "api"
  },
  {
@@ -853,7 +853,7 @@
    "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Mission: Once 18 friendly\nminions die, your Undead have\n+10 Attack this game, wherever\nthey are. (18 left!)",
+  "text": "Mission: Once 18 friendly minions die, your Undead have +10 Attack this game, wherever they are. (18 left!)",
   "tribe_src": "api"
  },
  {
@@ -896,7 +896,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Once you have space each\ncombat, summon the highest-\nAttack Murloc from your hand\nfor this combat only.",
+  "text": "Once you have space each combat, summon the highest-Attack Murloc from your hand for this combat only.",
   "tribe_src": "api"
  },
  {
@@ -940,7 +940,7 @@
    "REBORN",
    "TAUNT"
   ],
-  "text": "[x]Taunt, Reborn\nDeathrattle: Give your\nDeity +2/+1.",
+  "text": "Now has Taunt.",
   "tribe_src": "api"
  },
  {
@@ -968,7 +968,7 @@
   "mechanics": [
    "REBORN"
   ],
-  "text": "[x]Reborn\nActivate (0): Discard a card to\ngive your left-most Aberration\nReborn until next turn.",
+  "text": "Reborn. Activate (0): Discard a card to give your left-most Aberration Reborn until next turn.",
   "tribe_src": "api"
  },
  {
@@ -1037,7 +1037,7 @@
    "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Mission: Once this takes\n20 damage, get a Big\nBrann Play. (20 left!)",
+  "text": "Mission: Once this takes 20 damage, get a Big Brann Play. (20 left!)",
   "tribe_src": "api"
  },
  {
@@ -1068,7 +1068,7 @@
    "TAUNT",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Taunt, Resilient\nMission: Once this is attacked\n5 times, get a random\nGolden Demon. (5 left!)",
+  "text": "Taunt, Resilient. Mission: Once this is attacked 5 times, get a random Golden Demon. (5 left!)",
   "tribe_src": "api"
  },
  {
@@ -1082,7 +1082,7 @@
   "mechanics": [
    "CHOOSE_ONE"
   ],
-  "text": "[x]Choose One - Your Tavern\nspells give an extra\n+2 Attack this game;\nor +2 Health.",
+  "text": "Choose One - Your Tavern spells give an extra +2 Attack this game; or +2 Health.",
   "tribe_src": "api"
  },
  {
@@ -1150,7 +1150,7 @@
   "mechanics": [
    "BACON_RALLY"
   ],
-  "text": "[x]Rally: Trigger your\nleft-most Deathrattle\n  (except this minion's).",
+  "text": "",
   "tribe_src": "api"
  },
  {
@@ -1178,7 +1178,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Whenever a card is added to\nyour hand, give another\nfriendly Pirate +2/+2.",
+  "text": "Whenever a card is added to your hand, give another friendly Pirate +2/+2.",
   "tribe_src": "api"
  },
  {
@@ -1221,7 +1221,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Once you have space each\ncombat, summon an Ancestral\nAutomaton. Give it this\n   minion's Bonus Keywords.",
+  "text": "Once you have space each combat, summon an Ancestral Automaton. Give it this minion's Bonus Keywords.",
   "tribe_src": "api"
  },
  {
@@ -1247,7 +1247,7 @@
   "attack": 4,
   "health": 3,
   "mechanics": [],
-  "text": "[x]When you sell this, Refresh\nthe Tavern with two extra\nBounties that cost (1).",
+  "text": "When you sell this, Refresh the Tavern with two extra Bounties that cost (1).",
   "tribe_src": "api"
  },
  {
@@ -1301,7 +1301,7 @@
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]At the end of your turn, give\nadjacent minions +2 Attack.\nRepeat for each friendly\nGolden minion.",
+  "text": "At the end of your turn, give adjacent minions +2 Attack. Repeat for each friendly Golden minion.",
   "tribe_src": "api"
  },
  {
@@ -1316,7 +1316,7 @@
    "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Mission: Once 8 spells are\ncast on this, your Blood Gems\ngive an extra +2/+3\nthis game. (8 left!)",
+  "text": "Mission: Once 8 spells are cast on this, give your Blood Gems +2/+3 this game. (8 left!)",
   "tribe_src": "api"
  },
  {
@@ -1359,7 +1359,7 @@
    "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Mission: Once this deals\n35 damage, get a Golden\nTouch. (35 left!)",
+  "text": "Mission: Once this deals 35 damage, get a Golden Touch. (35 left!)",
   "tribe_src": "api"
  },
  {
@@ -1373,7 +1373,7 @@
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]At the end of your turn,\nget a random Elemental\nInvocation.",
+  "text": "At the end of your turn, get a random Elemental Invocation.",
   "tribe_src": "api"
  },
  {
@@ -1415,7 +1415,7 @@
   "mechanics": [
    "BATTLECRY"
   ],
-  "text": "[x]Battlecry: Give a minion in\nyour hand +6/+6.\n(Improved by Tavern spells\n  you've cast this turn!)",
+  "text": "Battlecry: Give a minion in your hand +6/+6. (Improved by Tavern spells you've cast this turn!)",
   "tribe_src": "api"
  },
  {
@@ -1555,7 +1555,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]After you spend 5 Gold,\ngain a random Bonus\nKeyword until next turn.\n(5 left!)",
+  "text": "After you spend 5 Gold, gain a random Bonus Keyword until next turn. (5 left!)",
   "tribe_src": "api"
  },
  {
@@ -1584,7 +1584,7 @@
    "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Mission: Once friendly\nminions gain Bonus Keywords\n8 times, get an Elemental of\nSurprise. (8 left!)",
+  "text": "Mission: Once friendly minions gain Bonus Keywords 8 times, get an Elemental of Surprise. (8 left!)",
   "tribe_src": "api"
  },
  {
@@ -1653,7 +1653,7 @@
    "DIVINE_SHIELD",
    "TAUNT"
   ],
-  "text": "Taunt, Divine Shield Deathrattle: Get a Sanctify.",
+  "text": "",
   "tribe_src": "api"
  },
  {
@@ -1796,7 +1796,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]After a friendly minion loses\nDivine Shield, give your\nminions +1/+1. After you\n       Magnetize, improve this.",
+  "text": "After a friendly minion loses Divine Shield, give your minions +1/+1. After you Magnetize, improve this.",
   "tribe_src": "api"
  },
  {
@@ -1907,7 +1907,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Whenever you cast a spell\non this, summon a 1/1\nSkeleton. (3 times\nper turn.)",
+  "text": "Whenever you cast a spell on this, summon a 1/1 Skeleton. (3 times per turn.)",
   "tribe_src": "api"
  },
  {
@@ -1994,7 +1994,7 @@
    "DEATHRATTLE",
    "TAUNT"
   ],
-  "text": "[x]Taunt\nBattlecry and Deathrattle:\nGet a Repair Job.",
+  "text": "Battlecry and Deathrattle: Get a Repair Job.",
   "tribe_src": "api"
  },
  {
@@ -2023,7 +2023,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Whenever you would summon\nan excess minion, give your\nhighest-Health minion\n+10/+10.",
+  "text": "Whenever you would summon an excess minion, give your highest-Health minion +10/+10.",
   "tribe_src": "api"
  },
  {
@@ -2050,7 +2050,7 @@
    "DEATHRATTLE",
    "TAUNT"
   ],
-  "text": "[x]Taunt\nDeathrattle: Get a Staff\nof Enrichment.",
+  "text": "",
   "tribe_src": "api"
  },
  {
@@ -2066,7 +2066,7 @@
    "DIVINE_SHIELD",
    "WINDFURY"
   ],
-  "text": "Divine Shield, Windfury\nRally: Remove all\nBonus Keywords from the target.",
+  "text": "Rally: Remove all Bonus Keywords from the target.",
   "tribe_src": "api"
  },
  {
@@ -2092,7 +2092,7 @@
   "attack": 3,
   "health": 5,
   "mechanics": [],
-  "text": "[x]Activate (0): Give\nanother minion 2 random\nBonus Keywords until\nnext turn.",
+  "text": "Activate (0): Give another minion 2 random Bonus Keywords until next turn.",
   "tribe_src": "api"
  },
  {
@@ -2107,7 +2107,7 @@
    "BACON_RALLY",
    "DEATHRATTLE"
   ],
-  "text": "Deathrattle and Rally:\nGet an Echoing Roar.",
+  "text": "Deathrattle and Rally: Get an Echoing Roar.",
   "tribe_src": "api"
  },
  {
@@ -2147,7 +2147,7 @@
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "[x]Deathrattle: Summon a\n2/2 Monkey. (Improved\nby each Tavern spell you've\ncast this game!)",
+  "text": "Deathrattle: Summon a 2/2 Monkey. (Improved by each Tavern spell you've cast this game!)",
   "tribe_src": "api"
  },
  {
@@ -2161,7 +2161,7 @@
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "[x]Deathrattle: Summon two\n1/1 Tentacles. Give them\nthis minion's Attack.",
+  "text": "Deathrattle: Summon two 1/1 Tentacles. Give them this minion's Attack.",
   "tribe_src": "api"
  },
  {
@@ -2203,7 +2203,7 @@
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]At the end of your turn, cast a\ncopy of the left-most Tavern\nspell in your hand (targets\nthis if possible).",
+  "text": "At the end of your turn, cast a copy of the left-most Tavern spell in your hand (targets this if possible).",
   "tribe_src": "api"
  },
  {
@@ -2247,7 +2247,7 @@
   "mechanics": [
    "BATTLECRY"
   ],
-  "text": "[x]Battlecry: This plays 2 Blood\nGems on a friendly Quilboar.\n(Improved by each different Bonus\nKeyword in your warband!)",
+  "text": "Battlecry: This casts 2 Blood Gems on a friendly Quilboar. (Improved by each different Bonus Keyword in your warband!)",
   "tribe_src": "api"
  },
  {
@@ -2262,7 +2262,7 @@
    "TAUNT",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Taunt\nWhenever this is attacked,\ngive a different friendly\nminion Divine Shield.",
+  "text": "Taunt. Whenever this is attacked, give a different friendly minion Divine Shield.",
   "tribe_src": "api"
  },
  {
@@ -2319,7 +2319,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Whenever you cast a Tavern\nspell, deal 1 damage to\nyour hero and give your\nDemons +1/+1.",
+  "text": "",
   "tribe_src": "api"
  },
  {
@@ -2374,7 +2374,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Whenever you buy a card\nthat costs (2) or less, give\n  your Pirates +4/+4.",
+  "text": "Whenever you buy a card that costs (2) or less, give your Pirates +4/+4.",
   "tribe_src": "api"
  },
  {
@@ -2389,7 +2389,7 @@
    "DEATHRATTLE",
    "TAUNT"
   ],
-  "text": "[x]Taunt\nDeathrattle: Get a random\nElemental.",
+  "text": "Deathrattle: Get a random Elemental.",
   "tribe_src": "api"
  },
  {
@@ -2417,7 +2417,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]After you play 3 minions,\nget a random Tier 3\nTavern spell. (3 left!)",
+  "text": "After you play 3 minions, get a random Tier 3 Tavern spell. (3 left!)",
   "tribe_src": "api"
  },
  {
@@ -2431,7 +2431,7 @@
   "mechanics": [
    "BATTLECRY"
   ],
-  "text": "[x]Battlecry: Give your other\nminions +3/+2. Repeat for\neach different Bonus Keyword\nin your warband.",
+  "text": "Battlecry: Give your other minions +3/+2. Repeat for each different Bonus Keyword in your warband.",
   "tribe_src": "api"
  },
  {
@@ -2473,7 +2473,7 @@
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]At the end of your turn, get\n2 random Tavern spells.",
+  "text": "",
   "tribe_src": "api"
  },
  {
@@ -2487,7 +2487,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "After you Magnetize a minion, give your minions +5/+5.",
+  "text": "",
   "tribe_src": "api"
  },
  {
@@ -2558,7 +2558,7 @@
    "BACON_MISSION",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Mission: Once this deals\n60 damage, get a random\n  Tier 7 minion. (60 left!)",
+  "text": "Mission: Once this deals 60 damage, get a random Tier 7 minion. (60 left!)",
   "tribe_src": "api"
  },
  {
@@ -2572,7 +2572,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "Whenever you summon a Beast, give it +2 Attack and improve this permanently.",
+  "text": "Whenever you summon a Beast, give it +2 Attack and improve this permanently.",
   "tribe_src": "api"
  },
  {
@@ -2600,7 +2600,7 @@
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]At the end of your turn,\ngive your Dragons +2/+2\nand improve this.",
+  "text": "At the end of your turn, give your Dragons +2/+2 and improve this.",
   "tribe_src": "api"
  },
  {
@@ -2615,7 +2615,7 @@
    "KEYWORD_RESILIENT",
    "TRIGGER_VISUAL"
   ],
-  "text": "Resilient\nWhenever this is attacked,\nget a random Tavern spell.",
+  "text": "Resilient. Whenever this is attacked, get a random Tavern spell.",
   "tribe_src": "api"
  },
  {
@@ -2757,7 +2757,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Whenever a friendly\nDeathrattle minion dies, your\nUndead have +2 Attack this\n       game (wherever they are).",
+  "text": "Whenever a friendly Deathrattle minion dies, your Undead have +2 Attack this game (wherever they are).",
   "tribe_src": "api"
  },
  {
@@ -2783,7 +2783,7 @@
   "attack": 4,
   "health": 8,
   "mechanics": [],
-  "text": "[x]Activate (0): Discard a card\nand its neighbors. Gain 1\nGold for each discarded.",
+  "text": "Activate (0): Discard a card and its neighbors. Gain 1 Gold for each discarded.",
   "tribe_src": "api"
  },
  {
@@ -2812,7 +2812,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Whenever you summon an\nAberration, give it +3 Attack.\n(Improved by each card you've\ndiscarded this game!)",
+  "text": "Whenever you summon an Aberration, give it +3 Attack. (Improved by each card you've discarded this game!)",
   "tribe_src": "api"
  },
  {
@@ -2852,7 +2852,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Whenever you summon an\nUndead, gain +2/+2\npermanently. (+6/+6\nif it doesn't fit!)",
+  "text": "Whenever you summon an Undead, gain +2/+2 permanently. (+6/+6 if it doesn't fit!)",
   "tribe_src": "api"
  },
  {
@@ -2894,7 +2894,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Whenever a friendly minion\ngains a Bonus Keyword, this\nplays 2 Blood Gems on\nall your minions.",
+  "text": "Whenever a friendly minion gains a Bonus Keyword, this casts 2 Blood Gems on all your minions.",
   "tribe_src": "api"
  },
  {
@@ -2908,7 +2908,7 @@
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]At the end of your turn, give\nyour Elementals +3/+3.\nRepeat for each different Bonus\nKeyword in your warband.",
+  "text": "At the end of your turn, give your Elementals +3/+3. Repeat for each different Bonus Keyword in your warband.",
   "tribe_src": "api"
  },
  {
@@ -3065,7 +3065,7 @@
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
-  "text": "[x]At the end of your turn,\nyour Tavern spells give\nan extra +1/+1\nthis game.",
+  "text": "",
   "tribe_src": "api"
  },
  {
@@ -3122,7 +3122,7 @@
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "[x]Deathrattle: Your Beasts\nhave +5/+5 this game\n(wherever they are).",
+  "text": "Deathrattle: Your Beasts have +5/+5 this game (wherever they are).",
   "tribe_src": "api"
  },
  {
@@ -3136,7 +3136,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]After you Discover a card,\ngive your other Pirates +2/+2.\n(Improved by Golden minions\n   you played this game!)",
+  "text": "After you Discover a card, give your other Pirates +2/+2. (Improved by Golden minions you played this game!)",
   "tribe_src": "api"
  },
  {
@@ -3150,7 +3150,7 @@
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "[x]Deathrattle: Give your\nElementals +2/+2.\n(Improved by each Elemental\n  you played this game!)",
+  "text": "Deathrattle: Give your Elementals +2/+2. (Improved by each Elemental you played this game!)",
   "tribe_src": "api"
  },
  {
@@ -3180,7 +3180,7 @@
    "TRIGGER_VISUAL",
    "VENOMOUS"
   ],
-  "text": "[x]Venomous. Start of Combat:\nFor each of your minion types,\ngain +5/+5 and a random\nBonus Keyword.",
+  "text": "Start of Combat: For each of your minion types, gain +5/+5 and a random Bonus Keyword.",
   "tribe_src": "api"
  },
  {
@@ -3194,7 +3194,7 @@
   "mechanics": [
    "AVENGE"
   ],
-  "text": "[x]Avenge (4): Deal damage\nequal to this minion's\nAttack to the highest-Health\nenemy minion.",
+  "text": "Avenge (4): Deal damage equal to this minion's Attack to the highest-Health enemy minion.",
   "tribe_src": "api"
  },
  {
@@ -3223,7 +3223,7 @@
    "BATTLECRY",
    "DEATHRATTLE"
   ],
-  "text": "[x]Battlecry and Deathrattle:\nYour Blood Gems give an\nextra +1/+1 this game.",
+  "text": "Battlecry and Deathrattle: Your Blood Gems give an extra +1/+1 this game.",
   "tribe_src": "api"
  },
  {
@@ -3237,7 +3237,7 @@
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]Activate (2): Cast\n Dragonstorm. After you play\na Dragon, refresh this.",
+  "text": "Activate (2): Cast Dragonstorm. After you play a Dragon, refresh this.",
   "tribe_src": "api"
  },
  {
@@ -3294,7 +3294,7 @@
    "END_OF_TURN_TRIGGER",
    "TRIGGER_VISUAL"
   ],
-  "text": "[x]After your hero takes\ndamage, give your Demons\n+2/+2. At the end of\n    your turn, improve this.",
+  "text": "After your hero takes damage, give your Demons +2/+2. At the end of your turn, improve this.",
   "tribe_src": "api"
  },
  {
@@ -3507,7 +3507,7 @@
   "attack": 10,
   "health": 10,
   "mechanics": [],
-  "text": "[x]Activate (0): Give the next\nminion you buy this turn\n+20/+20 and double\nits stats.",
+  "text": "Activate (0): Give the next minion you buy this turn +20/+20 and double its stats.",
   "tribe_src": "api"
  },
  {

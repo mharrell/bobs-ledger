@@ -31,6 +31,7 @@ import sys
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 META = meta_db.season_dir()
+SEASON = meta_db.current_season()
 #: The change-list docs are maintainer research, so they live at the REPO root
 #: and are deliberately not in a release — which makes the coverage check N/A
 #: for players and meaningful for whoever is auditing a patch. Deriving this
@@ -147,11 +148,31 @@ def _accepted_gaps():
     return {e.get("name"): e for e in doc.get("expected_missing") or []}
 
 
+def _doc_for_season():
+    """The change-list doc for the season being audited, by its patch.
+
+    Picking the lexically newest doc made season 14 audit the 37.2 list as
+    soon as the 37.2 doc existed (2026-12-09): the season 14 DB has none of
+    those names. Try the full patch (37.0.2 -> 3702) then major.minor
+    (37.2.1 -> 372); fall back to the newest doc for an unversioned patch.
+    """
+    patch = (meta_db.manifest(SEASON) or {}).get("patch") or ""
+    for slug in (patch.replace(".", ""),
+                 ".".join(patch.split(".")[:2]).replace(".", "")):
+        if not slug:
+            continue
+        path = os.path.join(ANALYSIS, f"patch_{slug}_changes.md")
+        if os.path.exists(path):
+            return path
+    docs = sorted(glob.glob(os.path.join(ANALYSIS, "patch_*_changes.md")))
+    return docs[-1] if docs else None
+
+
 def audit(doc_path=None):
     """Return {"sections", "problems", "accepted", "unparsed", "doc"}."""
     if doc_path is None:
-        docs = sorted(glob.glob(os.path.join(ANALYSIS, "patch_*_changes.md")))
-        if not docs:
+        doc_path = _doc_for_season()
+        if doc_path is None:
             # A release ships the coach, not the maintainer's research notes,
             # so the change list is legitimately absent there. Report it as
             # N/A instead of a failure: a user running doctor on an installed
@@ -160,7 +181,6 @@ def audit(doc_path=None):
             return {"problems": [],
                     "skipped": "no change list in this install "
                                "(maintainer docs are not shipped)"}
-        doc_path = docs[-1]
     with open(doc_path, encoding="utf-8") as f:
         doc = f.read()
 
@@ -240,13 +260,14 @@ def main():
     ap.add_argument("--season", type=int, default=None,
                     help="audit one season (default: current)")
     args = ap.parse_args()
-    global META
+    global META, SEASON
     if args.season is not None:
         if not meta_db.has_season(args.season):
             print(f"ERROR: season {args.season} is not installed",
                   file=sys.stderr)
             return 1
         META = meta_db.season_dir(args.season)
+        SEASON = args.season
 
     result = audit(args.doc)
     if args.json:

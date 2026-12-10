@@ -8,7 +8,7 @@
   "mechanics": [
     "timewarp"
   ],
-  "source": "hsreplay meta-periods 37.2.1 tavern_pool + hearthstonejson; timewarp cards from the 37.2 card data (BG34_Giant); comps scraped from the live tier list; heroes from the 37.2 notes",
+  "source": "nomi.gg structured 37.2 patch data + hsreplay meta-period 37.2.1 + hearthstonejson; comps scraped from the live tier list",
   "created": "2026-12-09",
-  "notes": "Core pool, Timewarped Tavern, the two new heroes, the 37.2 rotations and 14 scraped comps are in. Still pending: comp guides/how_to_play, the engines/effects pass, the 37.2 change-list doc, and the season-aware test pass. NOT active."
+  "notes": "Pool, Timewarped Tavern (99 cards, minor/major), the two new heroes, the 37.2 out-of-play registry, the pool roster, 14 comps and the 37.2 change-list audit are in. Still pending: comp guides/how_to_play, the engines/effects pass, the season-aware test pass and the Timewarp/new-keyword code. NOT committed as current."
 }

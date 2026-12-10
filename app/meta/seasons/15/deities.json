@@ -1,0 +1,29 @@
+{
+ "_comment": "Aberration Deities from nomi.gg's 37.2 data; non-pool.",
+ "cards": [
+  {
+   "name": "N'Zoth",
+   "id": "BGFYM_009",
+   "note": "N'Zoth is a new Aberration Deity that can be awakened through the Deity keyword. It is not a Tavern pool minion.",
+   "tribes": [
+    "Aberration"
+   ]
+  },
+  {
+   "name": "Y'Shaarj",
+   "id": "BGFYM_011",
+   "note": null,
+   "tribes": [
+    "Aberration"
+   ]
+  },
+  {
+   "name": "C'Thun",
+   "id": "BGFYM_000",
+   "note": null,
+   "tribes": [
+    "Aberration"
+   ]
+  }
+ ]
+}

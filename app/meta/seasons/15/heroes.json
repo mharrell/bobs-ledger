@@ -588,12 +588,12 @@
  },
  {
   "name": "Eternus",
-  "hero_power": "Skip your first turn to visit the Major Timewarp instead. Lock cards you buy until you spend 45 Gold. (45 left!)",
+  "hero_power": "Replace your first shop with the Major Timewarp. Lock cards you buy until you spend 45 Gold. (45 left!)",
   "pick_rate": 0.0
  },
  {
   "name": "Vanessa the Ringleader",
-  "hero_power": "Discover a Tier 1 minion. (Improved by each minion you've bought this turn!)",
+  "hero_power": "Discover a Tier 1 minion. (Improved by each minion you bought this turn!)",
   "pick_rate": 0.0
  }
 ]
