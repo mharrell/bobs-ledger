@@ -15,7 +15,7 @@
  },
  "BG37_883": {
   "atk": 4,
-  "health": 8,
+  "health": 9,
   "name": "Wave Watcher",
   "tier": 5,
   "tribe": "Elemental"
@@ -28,10 +28,10 @@
   "tribe": "Murloc"
  },
  "BG37_863": {
-  "atk": 4,
+  "atk": 5,
   "health": 6,
   "name": "Greymist Infiltrator",
-  "tier": 3,
+  "tier": 4,
   "tribe": "Murloc"
  },
  "BG37_326": {
@@ -98,10 +98,10 @@
   "tribe": "Beast"
  },
  "BG37_521": {
-  "atk": 2,
-  "health": 4,
+  "atk": 4,
+  "health": 6,
   "name": "Sickly Ooze",
-  "tier": 3,
+  "tier": 4,
   "tribe": "Aberration"
  },
  "BG32_821": {
@@ -217,7 +217,7 @@
   "tribe": "Undead"
  },
  "BG32_873": {
-  "atk": 4,
+  "atk": 8,
   "health": 8,
   "name": "Ashen Corruptor",
   "tier": 4,
@@ -225,13 +225,13 @@
  },
  "BG35_431": {
   "atk": 4,
-  "health": 5,
+  "health": 8,
   "name": "Earthsong Shaman",
   "tier": 6,
   "tribe": "Quilboar"
  },
  "BG37_318": {
-  "atk": 6,
+  "atk": 8,
   "health": 6,
   "name": "Eclectic Musician",
   "tier": 5,
@@ -241,7 +241,7 @@
   "atk": 4,
   "health": 3,
   "name": "Monstrous Macaw",
-  "tier": 3,
+  "tier": 4,
   "tribe": "Beast"
  },
  "BG34_142": {
@@ -287,14 +287,14 @@
   "tribe": "Dragon"
  },
  "BG37_323": {
-  "atk": 4,
-  "health": 8,
+  "atk": 3,
+  "health": 9,
   "name": "Ribbiting Magician",
   "tier": 5,
   "tribe": "Beast"
  },
  "BG37_034": {
-  "atk": 5,
+  "atk": 6,
   "health": 7,
   "name": "Voidtouched Geopriestess",
   "tier": 5,
@@ -371,8 +371,8 @@
   "tribe": "Demon"
  },
  "BGS_018": {
-  "atk": 5,
-  "health": 5,
+  "atk": 6,
+  "health": 6,
   "name": "Goldrinn, the Great Wolf",
   "tier": 6,
   "tribe": "Beast"
@@ -427,10 +427,10 @@
   "tribe": "Beast"
  },
  "BG37_312": {
-  "atk": 3,
-  "health": 5,
+  "atk": 6,
+  "health": 8,
   "name": "Temple Keeper",
-  "tier": 4,
+  "tier": 5,
   "tribe": null
  },
  "BG37_510": {
@@ -490,8 +490,8 @@
   "tribe": "Dragon"
  },
  "BG33_823": {
-  "atk": 4,
-  "health": 5,
+  "atk": 6,
+  "health": 10,
   "name": "Sky Admiral Rogers",
   "tier": 6,
   "tribe": "Pirate"

@@ -1,5 +1,5 @@
 {
- "patch": "37.2.1",
+ "patch": "37.2.2",
  "built": "2026-12-09",
  "sessions": [],
  "games": 0,
@@ -2973,6 +2973,30 @@
    "health": 10,
    "name": "The Last One Standing",
    "tribe": "All",
+   "tribe_src": "api"
+  },
+  "BG35_881": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 4,
+   "health": 6,
+   "name": "Leyline Surfacer",
+   "tribe": "Elemental",
+   "tribe_src": "api"
+  },
+  "BG36_181": {
+   "races": [
+    "ELEMENTAL"
+   ],
+   "pool_src": "pool",
+   "tier": 4,
+   "attack": 6,
+   "health": 6,
+   "name": "Air Baller",
+   "tribe": "Elemental",
    "tribe_src": "api"
   }
  },

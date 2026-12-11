@@ -377,11 +377,11 @@
   "effects": [
    {
     "kind": "stats",
-    "atk": 8,
-    "hp": 8,
+    "atk": 10,
+    "hp": 10,
     "scope": "tavern",
     "recurring": true,
-    "note": "every Refresh this game: +8/+8 to a Tavern minion"
+    "note": "every Refresh this game: +10/+10 to a Tavern minion"
    }
   ]
  },
@@ -973,7 +973,7 @@
     "kind": "summon",
     "atk": 1,
     "hp": 1,
-    "n": 2,
+    "n": 1,
     "note": "Undead Deathrattle: two 1/1 Skeletons"
    }
   ]
@@ -982,10 +982,10 @@
   "effects": [
    {
     "kind": "stats",
-    "atk": 1,
-    "hp": 1,
+    "atk": 2,
+    "hp": 2,
     "scope": "type",
-    "note": "Your Beasts +1/+1 this game"
+    "note": "Your Beasts +2/+2 this game"
    }
   ]
  },
@@ -1004,9 +1004,9 @@
    {
     "kind": "stats",
     "atk": 4,
-    "hp": 0,
+    "hp": 2,
     "scope": "all",
-    "note": "Divine Shield minions +4 Attack"
+    "note": "Divine Shield minions +4/+2"
    }
   ]
  },

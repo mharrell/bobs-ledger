@@ -1,21 +1,13 @@
 {
  "_comment": "Cards and tribes that are NOT in play, and must never be recommended. Sourced from the official patch notes and VALIDATED against the log-mined pool: every removed minion here is absent from the post-patch pool_roster and was present in a pre-patch pool. Enforced by playable.py. History is kept so a card that rotates back can be re-enabled with its reason on record — see `history`.",
- "patch": "37.2.1",
- "updated": "2026-12-09",
+ "patch": "37.2.2",
+ "updated": "2026-12-10",
  "sources": [
   "https://nomi.gg/patch/?v=37.2 (structured patch data)",
   "https://hearthstone.blizzard.com/en-us/news/24316976/an-early-look-at-patch-372-battlegrounds-season-15-2v2-tavern-brawl-and-more"
  ],
  "tribes": {},
  "cards": {
-  "BG36_181": {
-   "name": "Air Baller",
-   "kind": "minion",
-   "reason": "removed from the minion pool",
-   "patch": "37.2.1",
-   "date": "2026-12-01",
-   "id": "BG36_181"
-  },
   "BG34_170": {
    "name": "Auto Accelerator",
    "kind": "minion",
@@ -479,14 +471,6 @@
    "patch": "37.2.1",
    "date": "2026-12-01",
    "id": "BG36_701"
-  },
-  "BG35_881": {
-   "name": "Leyline Surfacer",
-   "kind": "minion",
-   "reason": "removed from the minion pool",
-   "patch": "37.2.1",
-   "date": "2026-12-01",
-   "id": "BG35_881"
   },
   "BG36_848": {
    "name": "Lichling Hoarder",
@@ -1176,14 +1160,6 @@
    "date": "2026-12-01",
    "id": "BG35_910"
   },
-  "BG35_911": {
-   "name": "Arcane Absorption",
-   "kind": "tavern_spell",
-   "reason": "removed from the tavern spell pool",
-   "patch": "37.2.1",
-   "date": "2026-12-01",
-   "id": "BG35_911"
-  },
   "BG28_606": {
    "name": "Spitescale Special",
    "kind": "tavern_spell",
@@ -1575,7 +1551,40 @@
   "banned_from_pirate_tribe": [
    "Sindragosa",
    "Millhouse Manastorm"
-  ]
+  ],
+  "duos_banned_timewarped": [
+   "Timewarped Voidpriest"
+  ],
+  "timewarped_banned_by_hero_power": {
+   "Timewarped Clan Trainer": [
+    "Voone",
+    "Reno",
+    "Zerek",
+    "Eternus",
+    "Morchie",
+    "Sylvanas"
+   ],
+   "Timewarped Skipper": [
+    "Voone",
+    "Reno",
+    "Zerek",
+    "Eternus",
+    "Morchie",
+    "Sylvanas"
+   ],
+   "Timewarped Future Fighter": [
+    "Voone",
+    "Reno",
+    "Zerek",
+    "Sylvanas",
+    "Gallywix",
+    "Millhouse",
+    "Flurgl",
+    "Kael'thas",
+    "Sindragosa"
+   ]
+  },
+  "double_time_once": true
  },
  "history": [
   {
@@ -1961,6 +1970,17 @@
     "Wave Watcher",
     "Wizened Captain",
     "Young Mukla"
+   ]
+  },
+  {
+   "patch": "37.2.2",
+   "date": "2026-12-10",
+   "rotated_out_tribes": [],
+   "removed": [],
+   "returned": [
+    "Leyline Surfacer",
+    "Air Baller",
+    "Arcane Absorption"
    ]
   }
  ]

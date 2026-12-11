@@ -307,10 +307,9 @@
   "attack": 1,
   "health": 7,
   "mechanics": [
-   "BACON_MISSION",
-   "TRIGGER_VISUAL"
+   "BACON_MISSION"
   ],
-  "text": "Mission: End your turn with this at 7 Attack or higher to increase your maximum Gold by 1.",
+  "text": "Mission: End your turn with this at 6 Attack or higher to increase your maximum Gold by 1.",
   "tribe_src": "api"
  },
  {
@@ -321,10 +320,8 @@
   "tribe": "Mech",
   "attack": 3,
   "health": 4,
-  "mechanics": [
-   "AURA"
-  ],
-  "text": "[x]Has +3/+2 for each other\nAncestral Automaton you've\nsummoned this game\n(wherever this is).",
+  "mechanics": [],
+  "text": "Has +4/+2 for each other Ancestral Automaton you've summoned this game.",
   "tribe_src": "api"
  },
  {
@@ -375,8 +372,8 @@
   "name": "Bristleback Bully",
   "cost": 3,
   "tribe": "Quilboar",
-  "attack": 3,
-  "health": 2,
+  "attack": 4,
+  "health": 3,
   "mechanics": [
    "DEATHRATTLE",
    "TAUNT"
@@ -458,7 +455,7 @@
   "name": "Hardy Felhound",
   "cost": 3,
   "tribe": "Demon",
-  "attack": 1,
+  "attack": 2,
   "health": 4,
   "mechanics": [
    "KEYWORD_RESILIENT"
@@ -487,12 +484,9 @@
   "cost": 3,
   "tribe": "Beast",
   "attack": 1,
-  "health": 4,
-  "mechanics": [
-   "START_OF_COMBAT",
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Start of Combat: For the rest of this combat, your Beasts have +1 Attack.",
+  "health": 3,
+  "mechanics": [],
+  "text": "Start of Combat: For the rest of this combat, your minions have +1 Attack.",
   "tribe_src": "api"
  },
  {
@@ -557,8 +551,8 @@
   "name": "Obsessive Artisan",
   "cost": 3,
   "tribe": null,
-  "attack": 4,
-  "health": 4,
+  "attack": 3,
+  "health": 3,
   "mechanics": [
    "BACON_MISSION",
    "TRIGGER_VISUAL"
@@ -601,7 +595,7 @@
   "cost": 3,
   "tribe": "Quilboar",
   "attack": 2,
-  "health": 4,
+  "health": 5,
   "mechanics": [
    "BACON_RALLY"
   ],
@@ -720,7 +714,7 @@
   "cost": 3,
   "tribe": "Aberration",
   "attack": 2,
-  "health": 2,
+  "health": 1,
   "mechanics": [
    "DEATHRATTLE"
   ],
@@ -850,10 +844,9 @@
   "attack": 5,
   "health": 6,
   "mechanics": [
-   "BACON_MISSION",
-   "TRIGGER_VISUAL"
+   "BACON_MISSION"
   ],
-  "text": "Mission: Once 18 friendly minions die, your Undead have +10 Attack this game, wherever they are. (18 left!)",
+  "text": "Mission: Once 15 friendly minions die, your Undead have +10 Attack this game, wherever they are. (15 left!)",
   "tribe_src": "api"
  },
  {
@@ -1026,18 +1019,17 @@
   "tribe_src": "api"
  },
  {
-  "tier": 3,
+  "tier": 4,
   "id": "BG37_863",
   "name": "Greymist Infiltrator",
   "cost": 3,
   "tribe": "Murloc",
-  "attack": 4,
+  "attack": 5,
   "health": 6,
   "mechanics": [
-   "BACON_MISSION",
-   "TRIGGER_VISUAL"
+   "BACON_MISSION"
   ],
-  "text": "Mission: Once this takes 20 damage, get a Big Brann Play. (20 left!)",
+  "text": "Mission: Once this deals 15 damage, get a Big Brann Play. (15 left!)",
   "tribe_src": "api"
  },
  {
@@ -1060,8 +1052,8 @@
   "name": "Imp-erial",
   "cost": 3,
   "tribe": "Demon",
-  "attack": 4,
-  "health": 6,
+  "attack": 3,
+  "health": 5,
   "mechanics": [
    "BACON_MISSION",
    "KEYWORD_RESILIENT",
@@ -1140,7 +1132,7 @@
   "tribe_src": "api"
  },
  {
-  "tier": 3,
+  "tier": 4,
   "id": "BGS_078",
   "name": "Monstrous Macaw",
   "cost": 3,
@@ -1211,13 +1203,13 @@
   "tribe_src": "api"
  },
  {
-  "tier": 3,
+  "tier": 4,
   "id": "BG37_018",
   "name": "Prototype Builder",
   "cost": 3,
   "tribe": "Mech",
-  "attack": 1,
-  "health": 1,
+  "attack": 2,
+  "health": 6,
   "mechanics": [
    "TRIGGER_VISUAL"
   ],
@@ -1235,7 +1227,7 @@
   "mechanics": [
    "BATTLECRY"
   ],
-  "text": "[x]Battlecry: Cast Echoing\nRoar on a friendly Dragon.",
+  "text": "Battlecry: Cast Echoing Roar on a friendly minion.",
   "tribe_src": "api"
  },
  {
@@ -1251,13 +1243,13 @@
   "tribe_src": "api"
  },
  {
-  "tier": 3,
+  "tier": 4,
   "id": "BG37_521",
   "name": "Sickly Ooze",
   "cost": 3,
   "tribe": "Aberration",
-  "attack": 2,
-  "health": 4,
+  "attack": 4,
+  "health": 6,
   "mechanics": [
    "BACON_RALLY"
   ],
@@ -1296,8 +1288,8 @@
   "name": "Surfing Sylvar",
   "cost": 3,
   "tribe": "Pirate",
-  "attack": 2,
-  "health": 4,
+  "attack": 3,
+  "health": 5,
   "mechanics": [
    "END_OF_TURN_TRIGGER"
   ],
@@ -1310,13 +1302,12 @@
   "name": "Tenacious Thorn-witch",
   "cost": 3,
   "tribe": "Quilboar",
-  "attack": 3,
-  "health": 3,
+  "attack": 5,
+  "health": 6,
   "mechanics": [
-   "BACON_MISSION",
-   "TRIGGER_VISUAL"
+   "BACON_MISSION"
   ],
-  "text": "Mission: Once 8 spells are cast on this, give your Blood Gems +2/+3 this game. (8 left!)",
+  "text": "Mission: Once 8 spells are cast on this, your Blood Gems give an extra +2/+2 this game. (8 left!)",
   "tribe_src": "api"
  },
  {
@@ -1352,14 +1343,13 @@
   "id": "BG36_763",
   "name": "Treasure Parrot",
   "cost": 3,
-  "tribe": "Beast/Pirate",
+  "tribe": "Beast",
   "attack": 5,
   "health": 5,
   "mechanics": [
-   "BACON_MISSION",
-   "TRIGGER_VISUAL"
+   "BACON_MISSION"
   ],
-  "text": "Mission: Once this deals 35 damage, get a Golden Touch. (35 left!)",
+  "text": "Mission: Once this deals 30 damage, get a Golden Touch. (30 left!)",
   "tribe_src": "api"
  },
  {
@@ -1382,12 +1372,12 @@
   "name": "Waveling",
   "cost": 3,
   "tribe": "Elemental",
-  "attack": 5,
+  "attack": 3,
   "health": 1,
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "[x]Deathrattle: After the Tavern\nis Refreshed this game,\ngive a random minion\nin it +4/+4.",
+  "text": "Deathrattle: After the Tavern is Refreshed this game, give a random minion in it +6/+6.",
   "tribe_src": "api"
  },
  {
@@ -1438,16 +1428,14 @@
   "name": "Ashen Corruptor",
   "cost": 3,
   "tribe": "Demon",
-  "attack": 4,
+  "attack": 8,
   "health": 8,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]After your hero takes\ndamage, rewind it and\ngive minions in the Tavern\n+1/+2 this turn.",
+  "mechanics": [],
+  "text": "After your hero takes damage, rewind it and give minions in the Tavern +1/+1 this turn.",
   "tribe_src": "api"
  },
  {
-  "tier": 4,
+  "tier": 3,
   "id": "BG32_172",
   "name": "Auto Assembler",
   "cost": 3,
@@ -1742,12 +1730,12 @@
   "tribe_src": "api"
  },
  {
-  "tier": 4,
+  "tier": 3,
   "id": "BG32_336",
   "name": "Gormling Gourmet",
   "cost": 3,
   "tribe": "Murloc",
-  "attack": 4,
+  "attack": 3,
   "health": 3,
   "mechanics": [
    "BATTLECRY",
@@ -1945,12 +1933,12 @@
   "name": "Plaguerunner",
   "cost": 3,
   "tribe": "Undead",
-  "attack": 4,
-  "health": 2,
+  "attack": 6,
+  "health": 3,
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "[x]Deathrattle: Your Undead have\n+2 Attack this game, wherever\nthey are. (+4 if triggered\noutside combat!)",
+  "text": "Deathrattle: Your Undead have +3 Attack this game, wherever they are. (+6 if triggered outside combat!)",
   "tribe_src": "api"
  },
  {
@@ -2020,10 +2008,8 @@
   "tribe": "Undead",
   "attack": 4,
   "health": 6,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever you would summon an excess minion, give your highest-Health minion +10/+10.",
+  "mechanics": [],
+  "text": "Whenever you would summon an excess minion, give your highest-Health minion +12/+12.",
   "tribe_src": "api"
  },
  {
@@ -2062,11 +2048,10 @@
   "attack": 3,
   "health": 4,
   "mechanics": [
-   "BACON_RALLY",
    "DIVINE_SHIELD",
    "WINDFURY"
   ],
-  "text": "Rally: Remove all Bonus Keywords from the target.",
+  "text": "Divine Shield. Windfury. Rally: Remove Taunt, Reborn, and Resilient from the target.",
   "tribe_src": "api"
  },
  {
@@ -2084,13 +2069,13 @@
   "tribe_src": "api"
  },
  {
-  "tier": 4,
+  "tier": 5,
   "id": "BG37_312",
   "name": "Temple Keeper",
   "cost": 3,
   "tribe": null,
-  "attack": 3,
-  "health": 5,
+  "attack": 6,
+  "health": 8,
   "mechanics": [],
   "text": "Activate (0): Give another minion 2 random Bonus Keywords until next turn.",
   "tribe_src": "api"
@@ -2237,17 +2222,15 @@
   "tribe_src": "api"
  },
  {
-  "tier": 5,
+  "tier": 4,
   "id": "BG37_035",
   "name": "Dauntless Adventurer",
   "cost": 3,
   "tribe": "Quilboar",
-  "attack": 4,
-  "health": 4,
-  "mechanics": [
-   "BATTLECRY"
-  ],
-  "text": "Battlecry: This casts 2 Blood Gems on a friendly Quilboar. (Improved by each different Bonus Keyword in your warband!)",
+  "attack": 5,
+  "health": 5,
+  "mechanics": [],
+  "text": "Activate (1): This plays 2 Blood Gems on another friendly minion. (Improved by each different Bonus Keyword in your warband!)",
   "tribe_src": "api"
  },
  {
@@ -2271,12 +2254,10 @@
   "name": "Devilish Distractor",
   "cost": 3,
   "tribe": "Demon",
-  "attack": 5,
+  "attack": 4,
   "health": 8,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever you cast a spell on this, give minions in the Tavern +1/+1 this game.",
+  "mechanics": [],
+  "text": "Whenever you cast a spell on this, give minions in the Tavern +1/+2 this game.",
   "tribe_src": "api"
  },
  {
@@ -2328,12 +2309,10 @@
   "name": "Eclectic Musician",
   "cost": 3,
   "tribe": null,
-  "attack": 6,
+  "attack": 8,
   "health": 6,
-  "mechanics": [
-   "END_OF_TURN_TRIGGER"
-  ],
-  "text": "At the end of your turn, give a friendly minion of each type +3/+3 and improve this.",
+  "mechanics": [],
+  "text": "At the end of your turn, give a friendly minion of each type +4/+3 and improve this.",
   "tribe_src": "api"
  },
  {
@@ -2371,10 +2350,8 @@
   "tribe": "Pirate",
   "attack": 6,
   "health": 6,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever you buy a card that costs (2) or less, give your Pirates +4/+4.",
+  "mechanics": [],
+  "text": "Whenever you buy a card that costs (2) or less, give your Pirates +5/+5.",
   "tribe_src": "api"
  },
  {
@@ -2498,10 +2475,8 @@
   "tribe": "Dragon",
   "attack": 4,
   "health": 12,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]After you trigger a Battlecry,\ngive your Dragons +2/+2.",
+  "mechanics": [],
+  "text": "After you trigger a Battlecry, give your Dragons +3/+3.",
   "tribe_src": "api"
  },
  {
@@ -2555,10 +2530,9 @@
   "attack": 10,
   "health": 10,
   "mechanics": [
-   "BACON_MISSION",
-   "TRIGGER_VISUAL"
+   "BACON_MISSION"
   ],
-  "text": "Mission: Once this deals 60 damage, get a random Tier 7 minion. (60 left!)",
+  "text": "Mission: Once this deals 40 damage, get a random Tier 7 minion. (40 left!)",
   "tribe_src": "api"
  },
  {
@@ -2568,11 +2542,9 @@
   "cost": 3,
   "tribe": "Beast",
   "attack": 3,
-  "health": 8,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever you summon a Beast, give it +2 Attack and improve this permanently.",
+  "health": 9,
+  "mechanics": [],
+  "text": "Whenever you summon a Beast, give it +3 Attack and improve this permanently.",
   "tribe_src": "api"
  },
  {
@@ -2597,10 +2569,8 @@
   "tribe": "Dragon",
   "attack": 4,
   "health": 12,
-  "mechanics": [
-   "END_OF_TURN_TRIGGER"
-  ],
-  "text": "At the end of your turn, give your Dragons +2/+2 and improve this.",
+  "mechanics": [],
+  "text": "At the end of your turn, give your Dragons +2/+1 and improve this.",
   "tribe_src": "api"
  },
  {
@@ -2682,12 +2652,10 @@
   "name": "Ribbiting Magician",
   "cost": 3,
   "tribe": "Beast",
-  "attack": 4,
-  "health": 8,
-  "mechanics": [
-   "AVENGE"
-  ],
-  "text": "Avenge (4): Your Tavern spells give an extra +1/+2 this game.",
+  "attack": 3,
+  "health": 9,
+  "mechanics": [],
+  "text": "Avenge (3): Your Tavern spells give an extra +2/+1 this game.",
   "tribe_src": "api"
  },
  {
@@ -2754,10 +2722,8 @@
   "tribe": "Undead",
   "attack": 4,
   "health": 8,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever a friendly Deathrattle minion dies, your Undead have +2 Attack this game (wherever they are).",
+  "mechanics": [],
+  "text": "Whenever a friendly Deathrattle minion dies, your Undead have +3 Attack this game (wherever they are).",
   "tribe_src": "api"
  },
  {
@@ -2849,10 +2815,8 @@
   "tribe": "Undead",
   "attack": 2,
   "health": 6,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever you summon an Undead, gain +2/+2 permanently. (+6/+6 if it doesn't fit!)",
+  "mechanics": [],
+  "text": "Whenever you summon an Undead, gain +3/+3 permanently. (+9/+9 if it doesn't fit!)",
   "tribe_src": "api"
  },
  {
@@ -2875,12 +2839,12 @@
   "name": "Void Pup Trainer",
   "cost": 3,
   "tribe": "Demon",
-  "attack": 7,
-  "health": 7,
+  "attack": 5,
+  "health": 5,
   "mechanics": [
    "BATTLECRY"
   ],
-  "text": "[x]Battlecry: Give minions in\nthe Tavern from Tier 3\nand below +3/+3\nthis game.",
+  "text": "Battlecry: Give minions in the Tavern from Tier 3 and below +5/+5 this game.",
   "tribe_src": "api"
  },
  {
@@ -2889,12 +2853,10 @@
   "name": "Voidtouched Geopriestess",
   "cost": 3,
   "tribe": "Quilboar",
-  "attack": 5,
+  "attack": 6,
   "health": 7,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever a friendly minion gains a Bonus Keyword, this casts 2 Blood Gems on all your minions.",
+  "mechanics": [],
+  "text": "Whenever a friendly minion gains a Bonus Keyword, this casts 2 Blood Gems on your other minions.",
   "tribe_src": "api"
  },
  {
@@ -2904,11 +2866,9 @@
   "cost": 3,
   "tribe": "Elemental",
   "attack": 4,
-  "health": 8,
-  "mechanics": [
-   "END_OF_TURN_TRIGGER"
-  ],
-  "text": "At the end of your turn, give your Elementals +3/+3. Repeat for each different Bonus Keyword in your warband.",
+  "health": 9,
+  "mechanics": [],
+  "text": "At the end of your turn, give your Elementals +4/+3. Repeat for each different Bonus Keyword in your warband.",
   "tribe_src": "api"
  },
  {
@@ -2975,10 +2935,8 @@
   "tribe": "Undead",
   "attack": 4,
   "health": 10,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever you would summon an excess minion, give your minions +2/+2 permanently.",
+  "mechanics": [],
+  "text": "Whenever you would summon an excess minion, give your minions +3/+2 permanently.",
   "tribe_src": "api"
  },
  {
@@ -3032,12 +2990,11 @@
   "cost": 3,
   "tribe": "Quilboar",
   "attack": 4,
-  "health": 5,
+  "health": 8,
   "mechanics": [
-   "END_OF_TURN_TRIGGER",
    "WINDFURY"
   ],
-  "text": "[x]Windfury. At the end of your\nturn, this plays a Blood Gem on\nyour minions. Repeat for each\n    Bonus Keyword this has.",
+  "text": "Windfury. At the end of your turn, this plays a Blood Gem on your other minions. Repeat for each Bonus Keyword this has.",
   "tribe_src": "api"
  },
  {
@@ -3046,12 +3003,10 @@
   "name": "Elder Moonbeast",
   "cost": 3,
   "tribe": "Beast",
-  "attack": 9,
-  "health": 9,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever you cast a spell on this, give your Beasts +2/+2 this game (wherever they are).",
+  "attack": 12,
+  "health": 8,
+  "mechanics": [],
+  "text": "Whenever you cast a spell on this, give your Beasts +3/+3 this game (wherever they are).",
   "tribe_src": "api"
  },
  {
@@ -3117,12 +3072,12 @@
   "name": "Goldrinn, the Great Wolf",
   "cost": 3,
   "tribe": "Beast",
-  "attack": 5,
-  "health": 5,
+  "attack": 6,
+  "health": 6,
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "Deathrattle: Your Beasts have +5/+5 this game (wherever they are).",
+  "text": "Deathrattle: Your Beasts have +6/+6 this game (wherever they are).",
   "tribe_src": "api"
  },
  {
@@ -3145,12 +3100,12 @@
   "name": "Land Upheaver",
   "cost": 3,
   "tribe": "Elemental",
-  "attack": 8,
+  "attack": 9,
   "health": 3,
   "mechanics": [
    "DEATHRATTLE"
   ],
-  "text": "Deathrattle: Give your Elementals +2/+2. (Improved by each Elemental you played this game!)",
+  "text": "Deathrattle: Give your Elementals +3/+2. (Improved by each Elemental you played this game!)",
   "tribe_src": "api"
  },
  {
@@ -3161,10 +3116,8 @@
   "tribe": "Mech",
   "attack": 6,
   "health": 6,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "After a friendly minion loses Divine Shield, your Tavern spells give an extra +1 Attack this game.",
+  "mechanics": [],
+  "text": "After a friendly minion loses Divine Shield, your Tavern spells give an extra +2 Attack this game.",
   "tribe_src": "api"
  },
  {
@@ -3246,12 +3199,10 @@
   "name": "Sky Admiral Rogers",
   "cost": 3,
   "tribe": "Pirate",
-  "attack": 4,
-  "health": 5,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "[x]After you spend\n9 Gold, get a random\nBounty. (9 Gold left!)",
+  "attack": 6,
+  "health": 10,
+  "mechanics": [],
+  "text": "After you spend 10 Gold, get a random Bounty. (10 Gold left!)",
   "tribe_src": "api"
  },
  {
@@ -3263,9 +3214,9 @@
   "attack": 4,
   "health": 8,
   "mechanics": [
-   "TRIGGER_VISUAL"
+   "DIVINE_SHIELD"
   ],
-  "text": "After you cast a spell on this, cast Sanctify.",
+  "text": "Divine Shield. After you cast a spell on this, cast Sanctify.",
   "tribe_src": "api"
  },
  {
@@ -3274,12 +3225,10 @@
   "name": "The Shadow of Doubt",
   "cost": 3,
   "tribe": "Aberration",
-  "attack": 6,
-  "health": 8,
-  "mechanics": [
-   "TRIGGER_VISUAL"
-  ],
-  "text": "Whenever a card is added to your hand, give your Deity +4/+5.",
+  "attack": 10,
+  "health": 10,
+  "mechanics": [],
+  "text": "Whenever a card is added to your hand, give your Deity +5/+5.",
   "tribe_src": "api"
  },
  {
@@ -3507,7 +3456,7 @@
   "attack": 10,
   "health": 10,
   "mechanics": [],
-  "text": "Activate (0): Give the next minion you buy this turn +20/+20 and double its stats.",
+  "text": "Activate (0): Give the next minion you buy this turn +30/+30 and double its stats.",
   "tribe_src": "api"
  },
  {
@@ -3515,13 +3464,38 @@
   "id": "BG34_320",
   "name": "The Last One Standing",
   "cost": 3,
-  "tribe": null,
-  "attack": 10,
-  "health": 10,
+  "tribe": "All",
+  "attack": 8,
+  "health": 8,
+  "mechanics": [],
+  "text": "Rally: Give a friendly minion of each type +8/+8 permanently and improve this.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG35_881",
+  "name": "Leyline Surfacer",
+  "cost": 3,
+  "tribe": "Elemental",
+  "attack": 4,
+  "health": 6,
   "mechanics": [
-   "BACON_RALLY"
+   "DEATHRATTLE",
+   "BATTLECRY"
   ],
-  "text": "[x]Rally: Give a friendly\nminion of each type\n+10/+10 permanently\nand improve this.",
+  "text": "Battlecry and Deathrattle: Get an Arcane Absorption.",
+  "tribe_src": "api"
+ },
+ {
+  "tier": 4,
+  "id": "BG36_181",
+  "name": "Air Baller",
+  "cost": 3,
+  "tribe": "Elemental",
+  "attack": 6,
+  "health": 6,
+  "mechanics": [],
+  "text": "When you sell this, give your minions +2/+2. Improve your future Ballers.",
   "tribe_src": "api"
  }
 ]

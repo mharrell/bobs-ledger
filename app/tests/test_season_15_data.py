@@ -16,7 +16,7 @@ class TestSeason15Data(unittest.TestCase):
     def test_manifest(self):
         m = meta.manifest(15)
         self.assertEqual(m["season"], 15)
-        self.assertEqual(m["patch"], "37.2.1")
+        self.assertEqual(m["patch"], "37.2.2")
         self.assertIn("timewarp", m["mechanics"])
         self.assertNotIn("trinkets", m["mechanics"])
 
@@ -49,7 +49,7 @@ class TestSeason15Data(unittest.TestCase):
         self.assertGreaterEqual(len(comps), 10)
         self.assertTrue(all(v.get("meta_tier") for v in comps.values()))
         oop = meta._raw("out_of_play.json", season=15) or {}
-        self.assertEqual(oop.get("patch"), "37.2.1")
+        self.assertEqual(oop.get("patch"), "37.2.2")
         self.assertGreaterEqual(len(oop.get("cards") or {}), 100)
 
     def test_season_15_passes_the_gates(self):

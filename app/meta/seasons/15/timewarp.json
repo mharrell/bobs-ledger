@@ -13,7 +13,7 @@
    "pool": "major",
    "layout": "minion",
    "tier": 5,
-   "cost": 2,
+   "cost": 1,
    "attack": 8,
    "health": 8,
    "tribe": "All",
@@ -40,10 +40,10 @@
    "layout": "minion",
    "tier": 5,
    "cost": null,
-   "attack": null,
-   "health": null,
+   "attack": 8,
+   "health": 14,
    "tribe": "Quilboar",
-   "text": "Activate (0): Discard a card for this to play 4 Blood Gems on all your minions."
+   "text": "Activate (0): Discard a card for this to play 3 Blood Gems on all your minions."
   },
   {
    "id": "BG34_PreMadeChamp_076",
@@ -91,11 +91,11 @@
    "pool": "major",
    "layout": "minion",
    "tier": 5,
-   "cost": 2,
-   "attack": 4,
+   "cost": 1,
+   "attack": 3,
    "health": 12,
    "tribe": "Beast",
-   "text": "Whenever another friendly Beasts attacks, cast Goldrinn's Blessing."
+   "text": "Avenge (3): Cast Goldrinn's Blessing."
   },
   {
    "id": "BG37_Giant_533",
@@ -144,10 +144,10 @@
    "layout": "minion",
    "tier": 5,
    "cost": 1,
-   "attack": 7,
-   "health": 5,
+   "attack": 8,
+   "health": 6,
    "tribe": "Aberration",
-   "text": "Deathrattle: Give your Deity +4/+4. (Improved by each card you've discarded this game!)"
+   "text": "Deathrattle: Give your Deity +3/+3. (Improved by each card you've discarded this game!)"
   },
   {
    "id": "BG37_Giant_232",
@@ -170,8 +170,8 @@
    "layout": "minion",
    "tier": 5,
    "cost": 2,
-   "attack": 5,
-   "health": 9,
+   "attack": 6,
+   "health": 13,
    "tribe": "Quilboar",
    "text": "After you play a Blood Gem on a minion, give it Resilient until next turn. (3 times per turn.)"
   },
@@ -234,7 +234,7 @@
    "pool": "major",
    "layout": "minion",
    "tier": 5,
-   "cost": 2,
+   "cost": 1,
    "attack": 6,
    "health": 6,
    "tribe": "Dragon",
@@ -260,7 +260,7 @@
    "pool": "major",
    "layout": "minion",
    "tier": 5,
-   "cost": 1,
+   "cost": 2,
    "attack": 12,
    "health": 12,
    "tribe": "Beast",
@@ -300,10 +300,10 @@
    "layout": "minion",
    "tier": 5,
    "cost": null,
-   "attack": null,
-   "health": null,
+   "attack": 13,
+   "health": 8,
    "tribe": "Demon",
-   "text": "After you spend 7 Gold, give minions in the Tavern +3/+3 this game. (7 Gold left!)"
+   "text": "After you spend 7 Gold, give minions in the Tavern +4/+4 this game. (7 Gold left!)"
   },
   {
    "id": "BG37_Giant_526",
@@ -313,10 +313,10 @@
    "layout": "minion",
    "tier": 5,
    "cost": 2,
-   "attack": 6,
-   "health": 7,
+   "attack": 7,
+   "health": 8,
    "tribe": "Aberration",
-   "text": "Activate (0): Discard all cards in your hand. Give your minions +5/+5 for each discarded."
+   "text": "Activate (0): Discard all cards in your hand. Give your minions +3/+3 for each discarded."
   },
   {
    "id": "BG37_Giant_233",
@@ -366,9 +366,9 @@
    "tier": 5,
    "cost": 2,
    "attack": 10,
-   "health": 11,
+   "health": 12,
    "tribe": "Demon",
-   "text": "Resilient. Activate (1): Give another Demon +15 Health and Resilient."
+   "text": "Resilient. Activate (1): Give another Demon +30 Health and Resilient."
   },
   {
    "id": "BG37_Giant_400",
@@ -416,7 +416,7 @@
    "pool": "major",
    "layout": "minion",
    "tier": 5,
-   "cost": 2,
+   "cost": 1,
    "attack": 8,
    "health": 8,
    "tribe": "Demon/Elemental",
@@ -443,10 +443,10 @@
    "layout": "minion",
    "tier": 5,
    "cost": null,
-   "attack": null,
-   "health": null,
+   "attack": 9,
+   "health": 9,
    "tribe": null,
-   "text": "After you play an Elemental, give minions in the Tavern +5/+5 this game."
+   "text": "After you play an Elemental, give minions in the Tavern +6/+6 this game."
   },
   {
    "id": "BG34_Giant_319",
@@ -522,9 +522,9 @@
    "tier": 5,
    "cost": 1,
    "attack": 10,
-   "health": 6,
+   "health": 7,
    "tribe": "Beast",
-   "text": "Whenever a friendly Deathrattle minion dies, your Tavern spells give an extra +1 Attack this game."
+   "text": "Whenever a friendly Deathrattle minion dies, your Tavern spells give an extra +2 Attack this game."
   },
   {
    "id": "BG37_Giant_171",
@@ -573,10 +573,10 @@
    "layout": "minion",
    "tier": 5,
    "cost": 2,
-   "attack": 7,
-   "health": 7,
+   "attack": 8,
+   "health": 8,
    "tribe": "Aberration",
-   "text": "Deathrattle: Give this minion's maximum stats to your Deity."
+   "text": "Deathrattle: Give this minion's maximum Attack to your Deity."
   },
   {
    "id": "BG37_Giant_889",
@@ -624,7 +624,7 @@
    "pool": "major",
    "layout": "minion",
    "tier": 5,
-   "cost": 1,
+   "cost": 2,
    "attack": 5,
    "health": 5,
    "tribe": "Elemental",
@@ -836,7 +836,7 @@
    "attack": 4,
    "health": 4,
    "tribe": null,
-   "text": "Activate (2): Double the stats of your two lowest-Attack minions."
+   "text": "Activate (3): Double the stats of your two lowest-Attack minions."
   },
   {
    "id": "BG37_Giant_806",
@@ -846,8 +846,8 @@
    "layout": "minion",
    "tier": 3,
    "cost": 2,
-   "attack": 3,
-   "health": 5,
+   "attack": 4,
+   "health": 8,
    "tribe": "Murloc",
    "text": "Rally: Your Tavern spells give an extra +1/+1 this game."
   },
@@ -898,10 +898,10 @@
    "layout": "minion",
    "tier": 3,
    "cost": 1,
-   "attack": 4,
-   "health": 4,
+   "attack": 3,
+   "health": 3,
    "tribe": "Aberration",
-   "text": "Has +4/+4 for each card you've discarded this game (wherever this is)."
+   "text": "Has +3/+3 for each card you've discarded this game (wherever this is)."
   },
   {
    "id": "BG37_Giant_301",
@@ -923,7 +923,7 @@
    "pool": "minor",
    "layout": "minion",
    "tier": 3,
-   "cost": null,
+   "cost": 1,
    "attack": null,
    "health": null,
    "tribe": "Quilboar",
@@ -963,10 +963,10 @@
    "layout": "minion",
    "tier": 3,
    "cost": null,
-   "attack": null,
-   "health": null,
+   "attack": 3,
+   "health": 4,
    "tribe": "Beast",
-   "text": "Whenever a friendly Beast dies, gain +2/+3 permanently."
+   "text": "Whenever a friendly Beast dies, gain +3/+4 permanently."
   },
   {
    "id": "BG34_Giant_066",
@@ -992,7 +992,7 @@
    "attack": 3,
    "health": 6,
    "tribe": null,
-   "text": "Activate (4): Discover a 2-Cost minion from the Minor Timewarp."
+   "text": "Activate (2): Discover a 2-Cost minion from the Minor Timewarp."
   },
   {
    "id": "BG37_170",
@@ -1002,8 +1002,8 @@
    "layout": "minion",
    "tier": 3,
    "cost": 1,
-   "attack": 4,
-   "health": 4,
+   "attack": 6,
+   "health": 6,
    "tribe": "Mech",
    "text": "Mission: Magnetize 3 Mechs to this to double this minion's stats. (3 left!)"
   },
@@ -1018,7 +1018,7 @@
    "attack": 5,
    "health": 7,
    "tribe": "Murloc",
-   "text": "Activate (1): Discover a Tavern spell and get a 1/1 Murloc to teach that spell."
+   "text": "Activate (2): Discover a Tavern spell and get a 1/1 Murloc to teach that spell."
   },
   {
    "id": "BG37_Giant_520",
@@ -1027,7 +1027,7 @@
    "pool": "minor",
    "layout": "minion",
    "tier": 3,
-   "cost": 1,
+   "cost": 2,
    "attack": 4,
    "health": 2,
    "tribe": "Aberration",
@@ -1053,7 +1053,7 @@
    "pool": "minor",
    "layout": "minion",
    "tier": 3,
-   "cost": 2,
+   "cost": 1,
    "attack": 3,
    "health": 3,
    "tribe": "Demon",
@@ -1093,10 +1093,10 @@
    "layout": "minion",
    "tier": 3,
    "cost": 2,
-   "attack": 8,
-   "health": 10,
+   "attack": 6,
+   "health": 8,
    "tribe": "Mech",
-   "text": "When you sell this, get a Magnetic Satellite with this minion's Bonus Keywords and stats."
+   "text": "When you sell this, get 2 Magnetic Satellites with this minion's Bonus Keywords and stats."
   },
   {
    "id": "BG37_Giant_896",
@@ -1118,7 +1118,7 @@
    "pool": "minor",
    "layout": "minion",
    "tier": 3,
-   "cost": 2,
+   "cost": 1,
    "attack": 4,
    "health": 4,
    "tribe": "Dragon",
@@ -1132,8 +1132,8 @@
    "layout": "minion",
    "tier": 3,
    "cost": 2,
-   "attack": 5,
-   "health": 6,
+   "attack": 3,
+   "health": 4,
    "tribe": "Aberration",
    "text": "After you cast a spell on this, get a Growing Ooze. (2 times per turn.)"
   },
@@ -1158,10 +1158,10 @@
    "layout": "minion",
    "tier": 3,
    "cost": null,
-   "attack": null,
-   "health": null,
+   "attack": 5,
+   "health": 4,
    "tribe": "Beast",
-   "text": "After you trigger a Deathrattle, gain +4/+3 permanently."
+   "text": "After you trigger a Deathrattle, gain +5/+4 permanently."
   },
   {
    "id": "BG37_Giant_816",
@@ -1170,7 +1170,7 @@
    "pool": "minor",
    "layout": "minion",
    "tier": 3,
-   "cost": 1,
+   "cost": 2,
    "attack": 7,
    "health": 3,
    "tribe": "Quilboar",
@@ -1196,11 +1196,11 @@
    "pool": "minor",
    "layout": "minion",
    "tier": 3,
-   "cost": 1,
-   "attack": 4,
-   "health": 6,
+   "cost": 2,
+   "attack": 5,
+   "health": 7,
    "tribe": "Aberration",
-   "text": "Whenever this gains stats, also give the stats to your Deity."
+   "text": "Whenever this gains stats outside combat, also give the stats to your Deity."
   },
   {
    "id": "BG37_Giant_895",
@@ -1248,7 +1248,7 @@
    "pool": "minor",
    "layout": "minion",
    "tier": 3,
-   "cost": 1,
+   "cost": 2,
    "attack": 6,
    "health": 8,
    "tribe": "Dragon",
@@ -1261,7 +1261,7 @@
    "pool": "minor",
    "layout": "minion",
    "tier": 3,
-   "cost": 2,
+   "cost": 1,
    "attack": 2,
    "health": 8,
    "tribe": "Aberration",
@@ -1274,7 +1274,7 @@
    "pool": "minor",
    "layout": "minion",
    "tier": 3,
-   "cost": null,
+   "cost": 1,
    "attack": null,
    "health": null,
    "tribe": null,

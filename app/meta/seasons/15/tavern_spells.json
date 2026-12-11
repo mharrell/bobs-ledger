@@ -228,7 +228,7 @@
   "id": "BG37_900",
   "name": "Unholy Ritual",
   "cost": 1,
-  "text": "Give an Undead \"Deathrattle: Summon two 1/1 Skeletons.\""
+  "text": "Give an Undead \"Deathrattle: Summon one 1/1 Skeleton.\""
  },
  {
   "tier": 3,
@@ -263,7 +263,7 @@
   "id": "BG34_444",
   "name": "Easterly Winds",
   "cost": 1,
-  "text": "[x]After the Tavern\nis Refreshed this game,\ngive a random minion\nin it +9/+9."
+  "text": "After the Tavern is Refreshed this game, give a random minion in it +10/+10."
  },
  {
   "tier": 4,
@@ -284,7 +284,7 @@
   "id": "BG37_320",
   "name": "Goldrinn's Blessing",
   "cost": 1,
-  "text": "Your Beasts have +1/+1 this game (wherever they are)."
+  "text": "Your Beasts have +2/+2 this game (wherever they are)."
  },
  {
   "tier": 4,
@@ -319,7 +319,7 @@
   "id": "BG33_817",
   "name": "Sanctify",
   "cost": 1,
-  "text": "Give your minions with Divine Shield +4 Attack."
+  "text": "Give your minions with Divine Shield +4/+2."
  },
  {
   "tier": 4,
@@ -472,7 +472,7 @@
   "tier": 6,
   "id": "EBG_Spell_017",
   "name": "Eyes of the Earth Mother",
-  "cost": 4,
+  "cost": 5,
   "text": "Choose a friendly minion from Tier 4 or below. Make it Golden."
  },
  {
@@ -516,5 +516,12 @@
   "name": "Sharing is Caring",
   "cost": 2,
   "text": "Start of Combat: Your left-most minion gains stats equal to the nearest enemy minion's."
+ },
+ {
+  "tier": 4,
+  "id": "BG35_911",
+  "name": "Arcane Absorption",
+  "cost": 1,
+  "text": "Give a friendly Elemental half the stats of the highest-Health minion in the Tavern."
  }
 ]

@@ -1,14 +1,15 @@
 {
-  "schema": 1,
-  "season": 15,
-  "label": "Season 15 — Warped Empire",
-  "patch": "37.2.1",
-  "started": "2026-12-01",
-  "ended": null,
-  "mechanics": [
-    "timewarp"
-  ],
-  "source": "nomi.gg structured 37.2 patch data + hsreplay meta-period 37.2.1 + hearthstonejson; comps scraped from the live tier list",
-  "created": "2026-12-09",
-  "notes": "Pool, Timewarped Tavern (99 cards, minor/major), the two new heroes, the 37.2 out-of-play registry, the pool roster, 14 comps and the 37.2 change-list audit are in. Still pending: comp guides/how_to_play, the engines/effects pass, the season-aware test pass and the Timewarp/new-keyword code. NOT committed as current."
+ "schema": 1,
+ "season": 15,
+ "label": "Season 15 — Warped Empire",
+ "patch": "37.2.2",
+ "started": "2026-12-01",
+ "ended": null,
+ "mechanics": [
+  "timewarp"
+ ],
+ "source": "nomi.gg structured 37.2.2 patch data + hsreplay meta-period 37.2.2 + hearthstonejson; comps scraped from the live tier list",
+ "created": "2026-12-09",
+ "notes": "Balance patch 37.2.2 applied: 105 nomi changes (51 pool minions + 34 solo Timewarped applied; 20 Duos-only Timewarped deferred), 6 tavern spells, Reno Jackson rework, 3 returning cards (2 minions + 1 spell, 0 removed), 21 hero-armor values changed (Aranna Starseeker is not in the hero table) and the Timewarped hero-power bans. Timewarped Tavern (99) and the 3 Deities are unchanged except the 54 Timewarped stat/text updates.",
+ "updated": "2026-12-10"
 }

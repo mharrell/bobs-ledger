@@ -1248,5 +1248,15 @@
   "id": "TB_BaconUps_251",
   "name": "Deadly Spore",
   "base": "BGS_131"
+ },
+ "BG35_881_G": {
+  "id": "BG35_881_G",
+  "name": "Leyline Surfacer",
+  "base": "BG35_881"
+ },
+ "BG36_181_G": {
+  "id": "BG36_181_G",
+  "name": "Air Baller",
+  "base": "BG36_181"
  }
 }

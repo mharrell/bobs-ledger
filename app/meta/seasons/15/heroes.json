@@ -17,7 +17,9 @@
  {
   "name": "A. F. Kay",
   "hero_power": "Skip your first two turns, then Discover a minion from Tier 3 and Tier 4.",
-  "pick_rate": 65.7
+  "pick_rate": 65.7,
+  "armor": 13,
+  "armor_duos": 11
  },
  {
   "name": "Genn, Worgen King",
@@ -27,7 +29,9 @@
  {
   "name": "Morchie",
   "hero_power": "On Turn 5, visit the Minor Timewarp. (4 turns left!)",
-  "pick_rate": 62.4
+  "pick_rate": 62.4,
+  "armor": 7,
+  "armor_duos": 5
  },
  {
   "name": "Buttons",
@@ -42,7 +46,9 @@
  {
   "name": "Reno Jackson",
   "hero_power": "Once per game, make a friendly minion Golden.",
-  "pick_rate": 60.2
+  "pick_rate": 60.2,
+  "armor": 10,
+  "armor_duos": 8
  },
  {
   "name": "Tras'tath, Soul Parasite",
@@ -62,7 +68,9 @@
  {
   "name": "Forest Lord Cenarius",
   "hero_power": "Increase your maximum Gold by 1.",
-  "pick_rate": 56.8
+  "pick_rate": 56.8,
+  "armor": 17,
+  "armor_duos": 15
  },
  {
   "name": "Murozond, Unbounded",
@@ -72,7 +80,9 @@
  {
   "name": "Sylvanas Windrunner",
   "hero_power": "Discover a plain copy of a minion that died last combat. (Unlocks on Turn 3.)",
-  "pick_rate": 54.2
+  "pick_rate": 54.2,
+  "armor": 8,
+  "armor_duos": 6
  },
  {
   "name": "Zerek, Master Cloner",
@@ -92,12 +102,16 @@
  {
   "name": "Thorim, Stormlord",
   "hero_power": "Passive:. At the start of the game, Discover a Tier 7 minion to get after you spend 60 Gold. (60 left!)",
-  "pick_rate": 49.6
+  "pick_rate": 49.6,
+  "armor": 15,
+  "armor_duos": 12
  },
  {
   "name": "Galakrond",
   "hero_power": "Choose a minion in the Tavern. Then choose a higher Tier minion to replace it.",
-  "pick_rate": 48.8
+  "pick_rate": 48.8,
+  "armor": 16,
+  "armor_duos": 14
  },
  {
   "name": "Teron Gorefiend",
@@ -282,7 +296,9 @@
  {
   "name": "Greybough",
   "hero_power": "Give +1/+2 and Taunt to minions you summon during combat.",
-  "pick_rate": 26.5
+  "pick_rate": 26.5,
+  "armor": 18,
+  "armor_duos": 16
  },
  {
   "name": "Murloc Holmes",
@@ -292,7 +308,9 @@
  {
   "name": "Alexstrasza",
   "hero_power": "Discover a Dragon. (Unlocks at Tier 4.)",
-  "pick_rate": 26.3
+  "pick_rate": 26.3,
+  "armor": 10,
+  "armor_duos": 8
  },
  {
   "name": "The Great Akazamzarak",
@@ -447,7 +465,9 @@
  {
   "name": "Jim Raynor",
   "hero_power": "Start the game with a 2/2 Battlecruiser. Whenever the Tavern is Refreshed, add a Battlecruiser Upgrade to it.",
-  "pick_rate": 16.3
+  "pick_rate": 16.3,
+  "armor": 20,
+  "armor_duos": 18
  },
  {
   "name": "Dancin' Deryl",
@@ -467,7 +487,9 @@
  {
   "name": "Artanis",
   "hero_power": "At the start of the game, choose from 2 Protoss minions to get after you buy 14 cards. (14 left!)",
-  "pick_rate": 14.6
+  "pick_rate": 14.6,
+  "armor": 20,
+  "armor_duos": 18
  },
  {
   "name": "Maiev Shadowsong",
@@ -482,7 +504,9 @@
  {
   "name": "Lich Baz'hial",
   "hero_power": "Steal a card from the Tavern. Take 2 damage.",
-  "pick_rate": 13.9
+  "pick_rate": 13.9,
+  "armor": 20,
+  "armor_duos": 18
  },
  {
   "name": "Kael'thas Sunstrider",
@@ -522,12 +546,16 @@
  {
   "name": "Onyxia",
   "hero_power": "Avenge (4): Summon a 1/1 Whelp that attacks immediately. Improve this by +1/+1.",
-  "pick_rate": 11.7
+  "pick_rate": 11.7,
+  "armor": 15,
+  "armor_duos": 13
  },
  {
   "name": "Pyramad",
   "hero_power": "Steal a random minion from the Tavern. Double its Health.",
-  "pick_rate": 11.5
+  "pick_rate": 11.5,
+  "armor": 18,
+  "armor_duos": 16
  },
  {
   "name": "Tae'thelan Bloodwatcher",
@@ -537,7 +565,9 @@
  {
   "name": "Tamsin Roame",
   "hero_power": "Start of Combat: Give your lowest-Attack minion \"Deathrattle: Give your other minions this minion's stats.\"",
-  "pick_rate": 10.2
+  "pick_rate": 10.2,
+  "armor": 15,
+  "armor_duos": 13
  },
  {
   "name": "Ragnaros the Firelord",
@@ -552,17 +582,23 @@
  {
   "name": "Rokara",
   "hero_power": "After a friendly minion kills an enemy, give it +1 Attack permanently.",
-  "pick_rate": 7.9
+  "pick_rate": 7.9,
+  "armor": 20,
+  "armor_duos": 18
  },
  {
   "name": "C'Thun",
   "hero_power": "At end of turn, give a friendly minion +1/+1. Repeat 0 times. (Improves each turn!)",
-  "pick_rate": 6.6
+  "pick_rate": 6.6,
+  "armor": 10,
+  "armor_duos": 8
  },
  {
   "name": "Kerrigan, Queen of Blades",
   "hero_power": "Unlock Tier 2 Zerg. Costs (1) less each turn. Passive: Start the game with a 2/2 Larva.",
-  "pick_rate": 6.6
+  "pick_rate": 6.6,
+  "armor": 18,
+  "armor_duos": 16
  },
  {
   "name": "Deathwing",
@@ -572,13 +608,17 @@
  {
   "name": "Edwin VanCleef",
   "hero_power": "Give a minion +2/+2. Improves after you buy 4 cards. (4 left!)",
-  "pick_rate": 6.1
+  "pick_rate": 6.1,
+  "armor": 18,
+  "armor_duos": 16
  },
  {
   "name": "Drest'agath",
   "hero_power": "Discard a card to get a random Aberration.",
   "pick_rate": null,
-  "note": "New in 36.6.1 (2026-09-22). Guaranteed in EVERY game until 2026-10-06, so the pick panel will offer it constantly; no population pick data exists yet, so it is left unranked rather than given an invented rate."
+  "note": "New in 36.6.1 (2026-09-22). Guaranteed in EVERY game until 2026-10-06, so the pick panel will offer it constantly; no population pick data exists yet, so it is left unranked rather than given an invented rate.",
+  "armor": 10,
+  "armor_duos": 8
  },
  {
   "name": "Kith'ix",
@@ -589,7 +629,9 @@
  {
   "name": "Eternus",
   "hero_power": "Replace your first shop with the Major Timewarp. Lock cards you buy until you spend 45 Gold. (45 left!)",
-  "pick_rate": 0.0
+  "pick_rate": 0.0,
+  "armor": 15,
+  "armor_duos": 13
  },
  {
   "name": "Vanessa the Ringleader",
