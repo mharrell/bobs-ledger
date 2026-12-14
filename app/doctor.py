@@ -196,6 +196,8 @@ def check_unrecorded_trinkets():
         return WARN, f"trinket coverage skipped ({type(exc).__name__}: {exc})"
     if not logs:
         return OK, "no Power.log on this machine to compare against"
+    if not os.path.exists(os.path.join(meta.season_dir(), "trinkets.json")):
+        return OK, "no trinket table in this season (retired with 15)"
     try:
         recorded = {t["id"] for t in (meta._raw("trinkets.json") or [])
                     if t.get("id")}

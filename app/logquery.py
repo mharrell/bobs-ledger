@@ -99,13 +99,39 @@ class Session:
         return dict(_NAMES)
 
 
+def _table_rows(name):
+    """Rows from a list table or a dict-wrapped one ({'cards': [...]})."""
+    data = meta._raw(name)
+    if isinstance(data, dict):
+        for val in data.values():
+            if isinstance(val, list):
+                for row in val:
+                    yield row
+            elif isinstance(val, dict):
+                yield val
+    elif isinstance(data, list):
+        for row in data:
+            yield row
+
+
 def _load_names():
     names = {}
-    for f, key in (("minions.json", "id"), ("tavern_spells.json", "id"),
-                   ("trinkets.json", "id")):
-        for row in meta._raw(f) or []:
-            if row.get(key) and row.get("name"):
-                names.setdefault(row[key], row["name"])
+    for f in ("minions.json", "tavern_spells.json", "trinkets.json",
+              "tokens.json", "timewarp.json", "deities.json"):
+        for row in _table_rows(f):
+            if row.get("id") and row.get("name"):
+                names.setdefault(row["id"], row["name"])
+    cards = meta._raw("cards.json") or {}
+    if isinstance(cards, dict):
+        for cid, row in cards.items():
+            if isinstance(row, dict) and row.get("name"):
+                names.setdefault(cid, row["name"])
+    for row in _table_rows("premium_minions.json"):
+        if row.get("name"):
+            if row.get("id"):
+                names.setdefault(row["id"], row["name"])
+            if row.get("base"):
+                names.setdefault(row["base"], row["name"])
     for row in meta._raw("heroes.json") or []:
         names.setdefault(row.get("name"), row.get("name"))
     return names
@@ -353,7 +379,12 @@ def _meta_ids():
     def add(data):
         if isinstance(data, dict):
             ids.update(k for k in data if isinstance(k, str))
-            rows = list(data.values())
+            rows = []
+            for val in data.values():
+                if isinstance(val, list):
+                    rows.extend(val)
+                elif isinstance(val, dict):
+                    rows.append(val)
         else:
             rows = data or []
         for row in rows:

@@ -63,3 +63,28 @@ class TestSeason15Data(unittest.TestCase):
                 [sys.executable, "check_patch_db.py", "--season", "15"],
                 cwd=HERE, capture_output=True, text=True, encoding="utf-8")
             self.assertEqual(r.returncode, 0, r.stderr + r.stdout)
+
+    def test_discard_deity_engine_present(self):
+        eng = meta._raw("engines.json", season=15) or {}
+        self.assertIn("aberrations-discard-deity", eng)
+
+    def test_timewarped_cards_are_nameable(self):
+        import logquery
+        old_local = getattr(meta._LOCAL, "season", None)
+        old_names = logquery._NAMES
+        meta._LOCAL.season = 15
+        try:
+            names = logquery._load_names()
+            ids = logquery._meta_ids()
+        finally:
+            logquery._NAMES = old_names
+            if old_local is None:
+                try:
+                    delattr(meta._LOCAL, "season")
+                except AttributeError:
+                    pass
+            else:
+                meta._LOCAL.season = old_local
+        self.assertEqual(names.get("BG37_Giant_880"),
+                         "Timewarped Piggy Bank")
+        self.assertIn("BG37_Giant_880", ids)

@@ -209,6 +209,9 @@ def main():
                     help="report without writing")
     args = ap.parse_args()
 
+    if not os.path.exists(TRINKETS_PATH):
+        print(f"no trinkets table for this season: {TRINKETS_PATH}")
+        return 0
     with open(TRINKETS_PATH, encoding="utf-8") as f:
         old_db = json.load(f)
     old_by_name = {r["name"]: r for r in old_db if r.get("name")}
