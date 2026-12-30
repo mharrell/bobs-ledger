@@ -11,5 +11,5 @@
  "source": "nomi.gg structured 37.2.2 patch data + hsreplay meta-period 37.2.2 + hearthstonejson; comps scraped from the live tier list",
  "created": "2026-12-09",
  "notes": "Balance patch 37.2.2 applied: 105 nomi changes (51 pool minions + 34 solo Timewarped applied; 20 Duos-only Timewarped deferred), 6 tavern spells, Reno Jackson rework, 3 returning cards (2 minions + 1 spell, 0 removed), 21 hero-armor values changed (Aranna Starseeker is not in the hero table) and the Timewarped hero-power bans. Timewarped Tavern (99) and the 3 Deities are unchanged except the 54 Timewarped stat/text updates.",
- "updated": "2026-12-10"
+ "updated": "2026-12-30"
 }
