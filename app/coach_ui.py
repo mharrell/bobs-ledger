@@ -1849,8 +1849,6 @@ _HTML = r"""<!doctype html>
      stays the tribe. */
   .tavern.live .lv-crowtribeline { display:flex; align-items:baseline;
                                    min-width:0; }
-  .tavern.live .lv-crowtribe .lv-uncf { color:var(--tmute);
-                                        font-style:normal; }
   /* Two lines at most, then it ellipses (round 3 item 2) — a comp name is two
      words and a hyphen, and a third line pushed the slots out of line. */
   .tavern.live .lv-copen { cursor:pointer; text-decoration:none;
@@ -2964,10 +2962,10 @@ function lvOwned(cards) {
 //:     lobby, and a list headed "N in this lobby" cannot carry it: it is not
 //:     listed at all, and the count of what that costs is stated in the note
 //:     (silently shortening the list is what round 4 item 1 objected to);
-//:   * everything else STAYS, which is the whole point of the middle bucket's
-//:     opposite: while the 5/5 set is still streaming in, an unconfirmed tribe
-//:     is not a banned one (`live_coach.available_tribes` fails OPEN for
-//:     exactly that reason), so every tribe stays until the lobby rules it out.
+//:   * everything else STAYS. Since 2026-12-30 the producer only marks a comp
+//:     available when EVERY tribe it needs is confirmed (its own tribe and each
+//:     core card's), so while the 5/5 set streams in the list grows as tribes
+//:     confirm; an unconfirmed tribe's comps are simply not listed yet.
 //: Out of play is asked FIRST: such a comp is also `tribe_available === false`,
 //: and the block it belongs in is the one that says WHY.
 function lvOutOfPlay(c, oop) {
@@ -2981,16 +2979,6 @@ function lvInLobby(a) {
 function lvOutOfPlayComps(a) {
   const oop = a.out_of_pool || [];
   return (a.comps || []).filter(c => lvOutOfPlay(c, oop));
-}
-//: Is this row's tribe still UNCONFIRMED? The payload publishes the COUNT of
-//: confirmed tribes (`tribes_seen`) and the window flag (`tribes_detecting`),
-//: not WHICH ones the pool has confirmed so far, so while the window is open
-//: the honest mark is "this tribe is not confirmed yet" on every row that has a
-//: tribe — and it is the same statement for all of them, which is why the flag
-//: is the window's rather than a per-tribe guess. Mixed (no tribe) is never
-//: unconfirmed: there is no tribe to confirm.
-function lvCompUnconfirmed(c, a) {
-  return !!a.tribes_detecting && !!c.tribe;
 }
 //: THE LIST IS RECOMPUTED ON EVERY TRIBE CHANGE (item B.1). The ROWS are
 //: derived from the payload on every render, so that half is automatic; the two
@@ -3079,14 +3067,6 @@ function lvCompRow(a, c, anyAvg, bare) {
   open.onclick = () => { _liveComp = c.slug; renderLiveTavern(a); };
   name.appendChild(open);
   const tribe = el('span', 'lv-crowtribe', lvCompTribe(c));
-  // ...and the unconfirmed marker only on a MAIN-LIST row: an out-of-play row
-  // sits in a block that says its tribe is KNOWN to be out of play, which is the
-  // opposite of "not confirmed yet" (item B.1).
-  if (!bare && lvCompUnconfirmed(c, a)) {
-    tribe.appendChild(el('i', 'lv-uncf', ' · unconfirmed'));
-    tribe.title = 'The lobby has not confirmed its tribes yet (fewer than '
-                + 'five are in), so this tribe is not ruled out.';
-  }
   // THE COUNT RIDES THE TRIBE LINE, in a wrapper of its own (2026-10-16). It had
   // a 64px track after the name, worth 74px with the gap — and 74px is precisely
   // what a SECOND tier column needs, so the count moved up here and the panel's
@@ -3242,12 +3222,15 @@ function lvCompsBody(a) {
   // keeps the facts the legend cannot show: where the numbers come from, and
   // what is not in the list at all.
   p.appendChild(lvSlotLegend());
+  const whyNot = a.tribes_detecting
+    ? ' need a tribe this lobby has not confirmed yet and are not listed.'
+    : ' for tribes this lobby does not offer are not listed.';
   p.appendChild(el('p', 'lv-note',
     'Slots are the comp\'s core cards, with their art dimmed when you do not '
     + 'own them. Average placement is this project\'s own game corpus — '
     + 'observational, not causal.'
     + (dropped ? ' ' + dropped + ' comp' + (dropped === 1 ? '' : 's')
-                 + ' for tribes this lobby does not offer are not listed.' : '')));
+                 + whyNot : '')));
   if (outplay.length) p.appendChild(lvOutOfPlayBlock(a, outplay, hasAvg));
   const picked = [..._liveCompare].map(s => inplay.find(c => c.slug === s))
                                  .filter(Boolean);

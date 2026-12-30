@@ -2490,8 +2490,12 @@ class TestTheCompsScreens(_Rendered):
                 _shot("noavg", _comps_payload(corpus={}), reveal="Comps"),
                 # The detection window, marked by the PRODUCER's own rule so the
                 # "unconfirmed" reads below are about the page and not the
-                # fixture (item B.1).
-                _shot("detecting", _comps_marked(tribes_detecting=True),
+                # fixture (item B.1). One tribe confirmed so far: the panel must
+                # already list only that tribe's comps + Mixed, and hide the
+                # rest until they confirm (2026-12-30).
+                _shot("detecting", _comps_marked(
+                    available=["BEAST"], tribes_available=["BEAST"],
+                    tribes_seen=1, tribes_detecting=True),
                       reveal="Comps"),
                 # Five tribes confirmed, and this fixture's comps split three
                 # ways by them: Mech is banned this game, Naga is out of play,
@@ -2640,10 +2644,13 @@ class TestTheCompsScreens(_Rendered):
         # The harness strips values, so the leading space of the header note is
         # not part of what comes back.
         self.assertEqual(got["detecting.hnote"], "· tribes not confirmed yet")
-        self.assertGreater(got["detecting.crowrows"], 0)
+        # One tribe confirmed: the panel picks it up NOW, not at 5/5.
+        self.assertEqual(got["detecting.crowrows"], 2)
         self.assertEqual(got["detecting.maindim"], 0,
-                         "an unconfirmed tribe with fewer than five confirmed is "
-                         "AVAILABLE (item B.1), so no row dims here")
+                         "a row in the main list must be confirmed, so no row "
+                         "dims here")
+        self.assertIn("7 comps need a tribe this lobby has not confirmed yet "
+                      "and are not listed.", got["detecting.notes"])
         # The POSITIVE control: the out-of-play block's rows ARE dimmed, so the
         # zero above is a measurement rather than a read that cannot rise.
         self.assertGreaterEqual(got["browse.ooprows"], 1,
@@ -2838,30 +2845,24 @@ class TestTheCompsScreens(_Rendered):
                          "a compare box is still ticked for a comp that has left "
                          "the list")
 
-    def test_an_unconfirmed_tribe_stays_in_the_list_marked(self):
-        """Item B.1: "Tribes that are unconfirmed (fewer than 5 confirmed) stay
-        in the main list with a small 'unconfirmed' marker."
+    def test_unconfirmed_tribes_are_not_in_the_main_list(self):
+        """2026-12-30: the comps panel picks tribes up as they confirm.
 
-        The payload publishes the COUNT of confirmed tribes and the window flag,
-        not which ones — so while the window is open every tribe-bearing row is
-        marked, and the moment the five land the markers are gone. Both halves
-        are measured, because only the pair says the marker tracks the window
-        rather than being a permanent decoration.
+        With one tribe confirmed (`BEAST`) the main list is only the comps whose
+        required tribes are all available — Menagerie is Mixed, Beasts needs
+        Beast — and the Elemental/Mech comps wait. There is no per-row
+        "unconfirmed" marker any more: a listed row IS confirmed. Five confirmed
+        leaves the list exact, still with no marker.
         """
         got = self.got
-        # While the window is open every main-list row that HAS a tribe is
-        # marked; Mixed has no tribe to confirm, so it carries no marker. The
-        # tier cap means the fixture shows 8 of the 9 rows — the count comes from
-        # the rows that RENDERED, not from the payload.
-        tribes = got["detecting.tribetext"].split("|")
-        self.assertEqual(len(tribes), got["detecting.crowrows"])
-        with_tribe = [t for t in tribes if t != "Mixed"]
-        self.assertGreater(len(with_tribe), 0)
-        self.assertEqual(got["detecting.uncf"], len(with_tribe),
-                         f"the markers do not cover the tribe rows: {tribes}")
-        self.assertEqual(got["detecting.tribetext"].count("unconfirmed"),
-                         len(with_tribe))
-        # With five confirmed, the list is exact and nothing is marked.
+        names = [r.split("|")[0]
+                 for r in got["detecting.comprows"].split(" ; ")]
+        self.assertEqual(names, ["Menagerie", "Beasts"],
+                         got["detecting.comprows"])
+        self.assertNotIn("unconfirmed", got["detecting.tribetext"])
+        self.assertEqual(got["detecting.uncf"], 0)
+        self.assertIn("7 comps need a tribe this lobby has not confirmed yet "
+                      "and are not listed.", got["detecting.notes"])
         self.assertEqual(got["banned.uncf"], 0)
         self.assertNotIn("unconfirmed", got["banned.tribetext"])
 

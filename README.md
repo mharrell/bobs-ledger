@@ -47,8 +47,6 @@ counted, not guessed.
 
 ### Another Round: live reference
 
-![Another Round late in a game: the hero and trinkets with their text, the facts, and the comps this lobby can build](docs/screenshots/another-round-banner.png)
-
 A reference panel that updates as you play:
 
 - Hero and trinket pick statistics, plus tier and tribe on discover options (a
@@ -59,9 +57,6 @@ A reference panel that updates as you play:
   the last three cost, the damage cap, your board's stats against the next
   opponent's last-known board (or the lobby average), and the price of the next
   tier.
-
-![Another Round at the first shop, before the five lobby tribes are confirmed](docs/screenshots/another-round-first-shop.png)
-![Another Round late in a game: the hero and both trinkets with their text, and comps marking the core cards already owned](docs/screenshots/another-round-late-shop.png)
 
 Nothing on this tab names a move. A test in this repository checks that the live
 payload carries no plan, no named buy, and no pick.

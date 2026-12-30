@@ -438,6 +438,18 @@ class TestTheCompScreensAtSource(unittest.TestCase):
         src = _function("lvCompRow")
         self.assertIn("LIVE_COMPARE_MAX", src)
 
+    def test_unconfirmed_tribes_are_not_listed_and_carry_no_marker(self):
+        """2026-12-30: the panel filters on the tribes confirmed so far.
+
+        The list itself is the filter now, so the per-row "unconfirmed" marker
+        is gone; the body's note says why rows were left out in the window.
+        """
+        body = _function("lvCompsBody")
+        self.assertIn("need a tribe this lobby has not confirmed yet", body)
+        self.assertIn("for tribes this lobby does not offer", body)
+        self.assertNotIn("lvCompUnconfirmed", coach_ui._HTML)
+        self.assertNotIn("lv-uncf", coach_ui._HTML)
+
     def test_the_guide_is_collapsed_until_it_is_asked_for(self):
         """§4.4 Detail: "`Guide text ▸` collapsed by default", and the fetch
         waits for the expand rather than riding every redraw."""

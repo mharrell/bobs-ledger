@@ -879,10 +879,10 @@ class TestBanGate(unittest.TestCase):
         then. The advisory list (playable) therefore admits only comps
         whose tribe the pool has CONFIRMED — a seen pure tribe is
         definitely in this lobby; an unseen one might be banned. The
-        panel's game-level list (game_comps) keeps every comp, marked for
-        availability — and while fewer than five tribes are confirmed the
-        unconfirmed ones are AVAILABLE, because an unconfirmed tribe is not
-        a banned one (fix list round 4 item 1)."""
+        panel's game-level list (game_comps) keeps every comp, but since
+        2026-12-30 an unconfirmed tribe is NOT marked available: the page
+        picks each comp up as soon as the tribes it requires are confirmed,
+        rather than waiting for the full 5/5 set."""
         from unittest import mock
         from live_coach import LiveCoach
         c = LiveCoach()
@@ -904,13 +904,16 @@ class TestBanGate(unittest.TestCase):
         self.assertNotIn("_blocked_core", c.playable["beasts-x"])
         self.assertTrue(c.tribes_detecting)
         self.assertEqual(c.tribes_seen, 1)
+        self.assertEqual(c.available_tribes(), {"Beast"})
         # The panel list stays game-level: every comp listed, both marked
-        # available — one confirmed, one not yet ruled out. (Dragon, not Naga:
-        # Naga is out of play this patch, and out-of-play is never available
-        # whatever the bans say — its own test lives below.)
+        # by the confirmed set — Beast is available now, Dragon is not YET
+        # (not banned, just unconfirmed), so the page hides it until it
+        # confirms. (Dragon, not Naga: Naga is out of play this patch, and
+        # out-of-play is never available whatever the bans say — its own test
+        # lives below.)
         self.assertEqual(set(c.game_comps), {"beasts-x", "dragons-y"})
         self.assertTrue(c.game_comps["beasts-x"]["_tribe_available"])
-        self.assertTrue(c.game_comps["dragons-y"]["_tribe_available"])
+        self.assertFalse(c.game_comps["dragons-y"]["_tribe_available"])
         # The meta dicts are shared — the per-game flag must be on a copy.
         self.assertNotIn("_tribe_available", c._comps["beasts-x"])
 
@@ -940,7 +943,85 @@ class TestBanGate(unittest.TestCase):
         self.assertTrue(c.tribes_detecting)
         self.assertEqual(c.tribes_seen, 0)
         self.assertEqual(set(c.game_comps), {"beasts-x"})
-        self.assertTrue(c.game_comps["beasts-x"]["_tribe_available"])
+        self.assertEqual(c.available_tribes(), set())
+        self.assertFalse(c.game_comps["beasts-x"]["_tribe_available"])
+
+    def test_a_comp_needs_every_tribe_its_core_requires(self):
+        """2026-12-30: a comp is eligible only when every tribe it needs is
+        available. The example is an Elemental comp whose core carries a pure
+        Beast card: Elemental alone is not enough."""
+        from live_coach import LiveCoach
+        comp = {"name": "Elementals - Beast piece", "tribe": "Elemental",
+                "core": ["ELEM_PIECE", "BEAST_PIECE"]}
+        races = {"ELEM_PIECE": ["ELEMENTAL"], "BEAST_PIECE": ["BEAST"]}
+        self.assertFalse(LiveCoach.tribe_available(
+            comp, {"Elemental"}, races))
+        self.assertTrue(LiveCoach.tribe_available(
+            comp, {"Elemental", "Beast"}, races))
+        self.assertFalse(LiveCoach.tribe_available(
+            comp, {"Beast"}, races),
+            "the comp's own tribe is still a gate")
+
+    def test_unknown_neutral_amalgam_and_compound_core_cards(self):
+        """Unknown cards fail OPEN; a neutral or Amalgam card needs no tribe;
+        a compound card is available when EITHER of its halves is."""
+        from live_coach import LiveCoach
+        races = {"NEUTRAL": [], "AMALGAM": ["ALL"],
+                 "COMPOUND": ["DEMON", "DRAGON"]}
+        self.assertFalse(LiveCoach.tribe_available(
+            {"tribe": "Elemental",
+             "core": ["UNKNOWN", "NEUTRAL", "AMALGAM", "COMPOUND"]},
+            {"Elemental"}, races))
+        self.assertTrue(LiveCoach.tribe_available(
+            {"tribe": "Elemental",
+             "core": ["UNKNOWN", "NEUTRAL", "AMALGAM", "COMPOUND"]},
+            {"Elemental", "Dragon"}, races))
+        for cid in ("UNKNOWN", "NEUTRAL", "AMALGAM"):
+            self.assertTrue(LiveCoach.tribe_available(
+                {"tribe": "Elemental", "core": [cid]},
+                {"Elemental"}, races), cid)
+
+    def test_game_comps_mark_core_requirements_not_just_the_comp_tribe(self):
+        """The panel's mark uses the same all-requirements rule, while the
+        engine's majority filter keeps its own (deliberately lenient) rule."""
+        from unittest import mock
+        from live_coach import LiveCoach
+        c = LiveCoach()
+        c._comps = {
+            "elementals-pure": {"name": "Elementals - Pure",
+                                "tribe": "Elemental", "core": ["E"]},
+            "elementals-beast": {
+                "name": "Elementals - Beast piece", "tribe": "Elemental",
+                "core": ["E", "E2", "B"]},
+        }
+        c._card_races = {"E": ["ELEMENTAL"], "E2": ["ELEMENTAL"],
+                         "B": ["BEAST"]}
+        c._seed = "1"
+        c.cur_lines = ["x"]
+        allowed = ["Elemental", "Mech", "Pirate", "Undead", "Aberration"]
+        fake = [{"seed": "1", "allowed": allowed,
+                 "banned": ["Beast", "Demon", "Dragon", "Murloc",
+                            "Quilboar"],
+                 "out_of_pool": []}]
+        with mock.patch("live_coach.bans_from_log", return_value=fake):
+            c._refresh_bans()
+        self.assertTrue(c.game_comps["elementals-pure"]["_tribe_available"])
+        self.assertFalse(c.game_comps["elementals-beast"]["_tribe_available"],
+                         "a core Beast card is still required with Beast banned")
+        self.assertIn("elementals-beast", c.playable)
+        self.assertEqual(
+            c.playable["elementals-beast"].get("_blocked_core"), ["B"])
+
+    def test_season_db_card_races_fill_the_cache_gap(self):
+        """Season 15's BG37 ids were missing from .card_races.json; the season
+        snapshot fills them, keeping compounds and the Amalgam marker."""
+        from live_coach import _card_races_from_meta
+        import meta
+        with meta.use_season(15):
+            races = _card_races_from_meta()
+        self.assertEqual(races["BG37_888"], ["Elemental"])
+        self.assertEqual(races["BG34_500"], ["Elemental", "Demon"])
+        self.assertEqual(races["BG34_320"], ["ALL"])
 
     def test_five_confirmed_marks_those_tribes_and_mixed_and_drops_nothing(self):
         """The reported bug, as a test (fix list round 4 item 1).

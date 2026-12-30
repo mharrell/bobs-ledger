@@ -25,7 +25,7 @@ import pool
 import lobby
 from coach_ui import latest_manual_in_play
 from meta import hero_power as _hero_power_text
-from tribes import DISPLAY_TRIBES, matches, normalize
+from tribes import DISPLAY_TRIBES, canon, matches, normalize
 from player_actions import (
     STEP_RE, _GS, ENTITY, CHOICE,
     _load_bg_pool, _load_bg_minion_ids,
@@ -41,6 +41,57 @@ from value import (
 
 _TRIGGER_KEYS = ("cast_spell", "play_elemental", "play_mech", "play_naga",
                  "play_tier3_or_lower", "discover")
+
+
+def _races_from_card_tribe(value):
+    """A season-DB `tribe` string -> the card-race list bans.py consumes.
+
+    "All" must stay a marker (an Amalgam is available in every lobby); it is
+    the one value that is NOT a requirement.  A neutral/None card has no
+    requirement at all.
+    """
+    if not value:
+        return []
+    text = str(value).strip()
+    if text.upper() == "ALL":
+        return ["ALL"]
+    if text.upper() == "NEUTRAL":
+        return []
+    out = []
+    for part in text.replace(" ", "/").split("/"):
+        part = part.strip()
+        if not part:
+            continue
+        out.append(canon(part.upper()))
+    return list(dict.fromkeys(out))
+
+
+def _card_races_from_meta(season=None):
+    """The season snapshot's own card -> races map.
+
+    `.card_races.json` is a generated cache and can lag a new set (season 15's
+    BG37 ids were missing from it), so the comp filter would fail open on the
+    very cards a new lobby contains. The season DB ships with the cards, so
+    those rows fill the cache's gaps. A card in both keeps the cache's reading;
+    the log's own observed races are merged over it later.
+    """
+    out = {}
+    for row in (meta.minions(season) or []):
+        if not isinstance(row, dict):
+            continue
+        cid = row.get("id")
+        races = _races_from_card_tribe(row.get("tribe"))
+        if cid and races:
+            out[cid] = races
+    for cid, row in (meta.cards(season) or {}).items():
+        if not isinstance(row, dict) or cid in out:
+            continue
+        races = _races_from_card_tribe(row.get("tribe"))
+        if races:
+            out[cid] = races
+    return out
+
+
 _GAME_START = re.compile(r"GameState\.DebugPrintPower.*CREATE_GAME")
 # Current standing: PLAYER_LEADERBOARD_PLACE on a hero entity (last write
 # wins — the live leaderboard, not the game-end value).
@@ -526,6 +577,7 @@ _GAME_DEFAULTS = {
     "tribes_seen": 0,        # pure tribes the pool reveal has shown so far
     "bans_manual": False,    # the player set the tribes by hand (the 5 in play)
     "_manual_key": None,     # tuple of the applied manual in-play list
+    "_confirmed_tribes": list,  # tribes the pool has confirmed so far (partial)
     "_card_races": None,
     "_seed": None,
     "_comps": None,
@@ -557,6 +609,7 @@ class LiveCoach:
         self.allowed = None
         self.playable = None
         self.game_comps = None   # the comps panel's game-level list
+        self._confirmed_tribes = []
         # Tribes out of play entirely (rotated by a patch — Naga since 36.6.1).
         # A patch-level fact from the registry, not per-game: it keeps the
         # strip reading "Naga: out of play" instead of "Naga: banned".
@@ -1080,6 +1133,9 @@ class LiveCoach:
             self._tier_seen_turn = 0
 
         card_races = _load_card_races(os.path.join(_HERE, ".card_races.json"))
+        for cid, races in _card_races_from_meta().items():
+            if not card_races.get(cid):
+                card_races[cid] = races
         self._card_races = card_races
         seed_m = _SEED.search("".join(self.cur_lines))
         self._seed = seed_m.group(1) if seed_m else None
@@ -1089,45 +1145,65 @@ class LiveCoach:
     def available_tribes(self):
         """The tribes this game can still offer (fix list round 4 item 1).
 
-        `available = confirmed, plus the unconfirmed ones while fewer than five
-        are confirmed, minus out of play`. The middle clause is the point: an
-        UNCONFIRMED tribe is not a banned one — with fewer than five confirmed
-        the lobby may still be holding it — so it counts as reachable rather
-        than as ruled out. Once the 5/5 set lands, exactly those five are
-        available, and the rest are not.
+        Before the 5/5 set lands this is ONLY the tribes the pool has already
+        confirmed — a seen pure tribe is definitely in this lobby, and getting
+        it onto the page early is the point. An unconfirmed tribe is still not
+        called banned (the `banned` list stays empty until 5/5), but it is not
+        shown as available yet: the comps list and the chip row pick each tribe
+        up as it is confirmed, instead of waiting for all five. Once the 5/5
+        set lands, exactly those five are available, and the rest are not. A
+        non-5/5 ban mode (more than five seen) keeps the fail-open roster.
 
         Out of play is subtracted in both states: it is a PATCH-level fact
         (`bans.out_of_pool_tribes`, Naga since 36.6.1), not something this
         game's bans decide.
         """
         oop = {normalize(t) for t in (self.out_of_pool or ())}
-        if self._bans_ready and self.allowed:
-            return {normalize(t) for t in self.allowed} - oop
-        return {normalize(t) for t in DISPLAY_TRIBES} - oop
+        if self._bans_ready:
+            if self.allowed:
+                return {normalize(t) for t in self.allowed} - oop
+            return {normalize(t) for t in DISPLAY_TRIBES} - oop
+        return {normalize(t) for t in (self._confirmed_tribes or ())} - oop
 
     @staticmethod
-    def tribe_available(comp, available):
-        """Is this comp's tribe one the game can still offer?
+    def tribe_available(comp, available, card_races=None):
+        """Can this comp still be built from the available tribes?
 
         MIXED IS ALWAYS AVAILABLE (no tribe to ban — the rule as given), and an
         unknown tribe string fails OPEN, the same way `filter_comps_by_
         available_tribes` treats an unknown card: a comp must never be marked
         unreachable because a DB lacks a row. Compound races (the DB's
         `ELEMENTAL/DEMON`) are available if EITHER half is.
+
+        The comp's OWN tribe is the first gate; with `card_races` supplied,
+        EVERY core card's tribe is a gate too. A pure Beast card in an
+        Elemental comp needs Beast in the lobby, not just Elemental. Unknown
+        core cards fail open; an untribed card and an Amalgam ("ALL") need no
+        tribe. Addons are optional and are not gates.
         """
         tribe = comp.get("tribe")
-        if not tribe:
-            return True
-        norm = normalize(tribe)
-        if not norm:
-            return True
-        return bool(set(norm.split("/")) & set(available))
+        if tribe:
+            norm = normalize(tribe)
+            if norm and not (set(norm.split("/")) & set(available)):
+                return False
+        if card_races is not None:
+            avail = set(available)
+            for cid in (comp.get("core") or []):
+                races = card_races.get(cid)
+                if races is None:
+                    continue  # unknown card — fail open
+                if not races or "ALL" in races:
+                    continue  # untribed / Amalgam — no requirement
+                if not ({canon(r) for r in races} & avail):
+                    return False
+        return True
 
     def comps_marked(self):
         """The panel's list: every comp, with `_tribe_available` on each row."""
         available = self.available_tribes()
         return {slug: dict(comp,
-                           _tribe_available=self.tribe_available(comp, available))
+                           _tribe_available=self.tribe_available(
+                               comp, available, self._card_races))
                 for slug, comp in (self._comps or {}).items()}
 
     def _refresh_bans(self):
@@ -1156,17 +1232,23 @@ class LiveCoach:
 
         The comps PANEL (`self.game_comps`) is a second, game-level list
         (2026-09-11 ask), and since fix list round 4 item 1 it holds EVERY
-        comp, always, whatever the bans say. It answers "what could this lobby
-        build", so nothing is dropped for its tribe — a list that silently
-        removed the unavailable tribes' comps read as an inverted filter
-        (measured: five tribes available, only the other five's comps on
-        screen). Each row carries `_tribe_available` (see `comps_marked`), so
-        the UI MARKS what this game can still reach instead of hiding the rest.
+        comp, always, whatever the bans say — the page's filter is a separate
+        act, so the server never silently drops a row. Each row carries
+        `_tribe_available` (see `comps_marked`), which the page uses to hide
+        rows. Since 2026-12-30 that mark is per-REQUIREMENT: every core
+        card's tribe, not only the comp's own label, and during the detection
+        window only already-confirmed tribes count. A hybrid comp therefore
+        leaves the list when a tribe it needs is confirmed unavailable, and
+        appears as soon as its required tribes are confirmed; the note under
+        the list counts what is hidden and why.
 
         `self.playable` is NOT that list and must not become it: it is the
         engine's filtered set, and `comp_target` / `sell_recommendation` /
         `shop_ranking` / `comp_progress` all read it, so widening it would
         change the advice. Panel = every comp, marked. Engine = playable only.
+        The panel's all-requirements mark is deliberately stricter than the
+        engine's majority rule (`bans.filter_comps_by_available_tribes`),
+        which still lets a hybrid comp survive with `_blocked_core` pieces.
 
         Three states (2026-09-22, patch 36.6.1): in play, banned THIS game, or
         out of play entirely. Only the second is "banned", so the ban universe
@@ -1212,6 +1294,7 @@ class LiveCoach:
                 oop = set(self.out_of_pool)
                 self.allowed = sorted(t for t in DISPLAY_TRIBES
                                       if t in set(manual) and t not in oop)
+                self._confirmed_tribes = list(self.allowed)
                 self._bans_ready = True
                 self.tribes_seen = len(self.allowed)
                 self.tribes_detecting = False
@@ -1254,12 +1337,15 @@ class LiveCoach:
             # it would otherwise fail open and never show their ban mark.
             self._card_races = {**self._card_races, **observed}
         if allowed is not None and len(allowed) > 5:
+            self._confirmed_tribes = list(allowed)
             self.allowed = None  # not a 5/5 ban mode
             self._bans_ready = True
         elif allowed and len(allowed) == 5:
+            self._confirmed_tribes = list(allowed)
             self.allowed = allowed
             self._bans_ready = True
         else:
+            self._confirmed_tribes = list(allowed or ())
             self.allowed = None  # still streaming — retry next analyze
         self.tribes_seen = len(allowed) if allowed else 0
         self.tribes_detecting = not self._bans_ready
@@ -1285,9 +1371,8 @@ class LiveCoach:
 
             self.playable = {slug: comp for slug, comp in self._comps.items()
                              if window_ok(comp.get("tribe"))}
-            # The panel keeps the FULL game-level list, marked — every comp,
-            # whatever its tribe, so the list can never read as "the other
-            # tribes were filtered out" (round 4 item 1).
+            # The panel keeps the FULL game-level list, marked with the tribes
+            # confirmed SO FAR — the page hides the rest until they confirm.
             self.game_comps = self.comps_marked()
 
     def ensure_meta(self):
